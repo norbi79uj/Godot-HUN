@@ -69966,3 +69966,203 @@ msgstr "A célzósugár a néző szemétől indul, és a tekintet irányába mut
 #: modules/webxr/doc_classes/WebXRInterface.xml
 msgid "Target ray from a handheld pointer, most likely a VR touch controller."
 msgstr "A célzósugár kézben tartott mutatóeszközből indul, amely rendszerint egy VR-vezérlő."
+
+#: modules/gridmap/doc_classes/GridMap.xml
+msgid "GridMap lets you place meshes on a grid interactively. It works both from the editor and from scripts, which can help you create in-game level editors.\nGridMaps use a [MeshLibrary] which contains a list of tiles. Each tile is a mesh with materials plus optional collision and navigation shapes.\nA GridMap contains a collection of cells. Each grid cell refers to a tile in the [MeshLibrary]. All cells in the map have the same dimensions.\nInternally, a GridMap is split into a sparse collection of octants for efficient rendering and physics processing. Every octant has the same dimensions and can contain several cells.\n[b]Note:[/b] GridMap doesn't extend [VisualInstance3D] and therefore can't be hidden or cull masked based on [member VisualInstance3D.layers]. If you make a light not affect the first layer, the whole GridMap won't be lit by the light in question."
+msgstr "A GridMap segítségével hálókat helyezhetsz el egy rácson. A szerkesztőből és szkriptből is használható, így játékon belüli pályaszerkesztőt is építhetsz vele.\nA GridMap egy [MeshLibrary] erőforrásból veszi a csempéket. Minden csempe egy anyagokkal ellátott háló, amelyhez ütközési és navigációs alakzatok is tartozhatnak.\nA GridMap cellákból áll. Minden cella a [MeshLibrary] egy csempéjére hivatkozik. A térkép összes cellája azonos méretű.\nA hatékony renderelés és fizikai feldolgozás érdekében a GridMap belsőleg csak a használt térbeli blokkokat tárolja. Ezek a blokkok azonos méretűek, és több cellát is tartalmazhatnak.\n[b]Megjegyzés:[/b] A GridMap nem a [VisualInstance3D] leszármazottja, ezért a [member VisualInstance3D.layers] alapján nem rejthető el és nem szűrhető. Ha egy fényforrás nem világítja meg az első réteget, a GridMap egyetlen részét sem világítja meg."
+
+#: modules/gridmap/doc_classes/GridMap.xml
+msgid "Returns an array of [ArrayMesh]es and [Transform3D] references of all bake meshes that exist within the current GridMap. Even indices contain [ArrayMesh]es, while odd indices contain [Transform3D]s that are always equal to [constant Transform3D.IDENTITY].\nThis method relies on the output of [method make_baked_meshes], which will be called with [code]gen_lightmap_uv[/code] set to [code]true[/code] and [code]lightmap_uv_texel_size[/code] set to [code]0.1[/code] if it hasn't been called yet."
+msgstr "A jelenlegi GridMap fénytérképezéshez előkészített összes hálóját [ArrayMesh] és [Transform3D] elemekből álló tömbben adja vissza. A páros indexeken [ArrayMesh] erőforrások, a páratlan indexeken pedig [Transform3D] értékek vannak, amelyek mindig megegyeznek a [constant Transform3D.IDENTITY] értékkel.\nA metódus a [method make_baked_meshes] eredményét használja. Ha az előkészítés még nem történt meg, a metódust [code]true[/code] értékű [code]gen_lightmap_uv[/code] és [code]0.1[/code] értékű [code]lightmap_uv_texel_size[/code] beállítással hívja meg."
+
+#: modules/gridmap/doc_classes/GridMap.xml
+msgid "Always show the collisions debug shapes."
+msgstr "Mindig megjeleníti az ütközési alakzatok hibakeresési nézetét."
+
+#: modules/gridmap/doc_classes/GridMap.xml
+msgid "Always hide the collisions debug shapes."
+msgstr "Mindig elrejti az ütközési alakzatok hibakeresési nézetét."
+
+#: doc/classes/MeshLibrary.xml
+msgid "When running in the editor, returns a generated item preview (a 3D rendering in isometric perspective). When used in a running project, returns the manually-defined item preview which can be set using [method set_item_preview]. Returns an empty [Texture2D] if no preview was manually set in a running project."
+msgstr "A szerkesztőben az elem generált előnézetét adja vissza, amely egy izometrikus nézetből renderelt 3D kép. A futó projektben a [method set_item_preview] metódussal beállítható egyéni előnézetet adja vissza. Ha nincs ilyen előnézet, az eredmény üres [Texture2D]."
+
+#: modules/csg/doc_classes/CSGShape3D.xml
+msgid "This is the CSG base class that provides CSG operation support to the various CSG nodes in Godot.\n[b]Performance:[/b] CSG nodes are only intended for prototyping as they have a significant CPU performance cost. Consider baking final CSG operation results into static geometry that replaces the CSG nodes.\nIndividual CSG root node results can be baked to nodes with static resources with the editor menu that appears when a CSG root node is selected.\nIndividual CSG root nodes can also be baked to static resources with scripts by calling [method bake_static_mesh] for the visual mesh or [method bake_collision_shape] for the physics collision.\nEntire scenes of CSG nodes can be baked to static geometry and exported with the editor glTF scene exporter: [b]Scene > Export As... > glTF 2.0 Scene...[/b]"
+msgstr "Ez a CSG-alaposztály biztosítja a műveleteket a Godot különböző CSG-csomópontjaihoz.\n[b]Teljesítmény:[/b] A CSG-csomópontokat prototípusokhoz tervezték, mert jelentősen terhelik a processzort. A végleges CSG-eredményt érdemes statikus geometriává alakítani, és azzal helyettesíteni a CSG-csomópontokat.\nEgy CSG-gyökércsomópont eredményéből statikus erőforrásokat használó csomópontokat készíthetsz a gyökércsomópont kijelölésekor megjelenő szerkesztőmenüből.\nUgyanezeket a statikus erőforrásokat szkriptből is előállíthatod. A megjelenítési hálóhoz a [method bake_static_mesh], a fizikai ütközési alakzathoz a [method bake_collision_shape] metódust hívd meg.\nA CSG-csomópontokat tartalmazó teljes jelenetet statikus geometriaként exportálhatod a szerkesztő glTF-exportálójával. Ehhez válaszd a [b]Scene > Export As... > glTF 2.0 Scene...[/b] menüpontot."
+
+#: modules/csg/doc_classes/CSGShape3D.xml
+msgid "The priority used to solve colliding when occurring penetration. Only effective if [member use_collision] is [code]true[/code]. The higher the priority is, the lower the penetration into the object will be. This can for example be used to prevent the player from breaking through the boundaries of a level."
+msgstr "Az egymásba hatoló testek szétválasztásához használt prioritás. Csak akkor van hatása, ha a [member use_collision] értéke [code]true[/code]. Nagyobb prioritás esetén az ütköző test kevésbé hatolhat bele az objektumba. Ezzel például megakadályozható, hogy a játékos átjusson a pálya határán."
+
+#: modules/csg/doc_classes/CSGShape3D.xml
+msgid "This property does nothing."
+msgstr "Ez a tulajdonság nincs hatással a működésre."
+
+#: modules/csg/doc_classes/CSGShape3D.xml
+msgid "Geometry of both primitives is merged, intersecting geometry is removed."
+msgstr "Egyesíti a két primitív geometriáját, és eltávolítja a metszésnél belülre kerülő felületeket."
+
+#: modules/csg/doc_classes/CSGCombiner3D.xml
+msgid "For complex arrangements of shapes, it is sometimes needed to add structure to your CSG nodes. The CSGCombiner3D node allows you to create this structure. The node encapsulates the result of the CSG operations of its children. In this way, it is possible to do operations on one set of shapes that are children of one CSGCombiner3D node, and a set of separate operations on a second set of shapes that are children of a second CSGCombiner3D node, and then do an operation that takes the two end results as its input to create the final shape.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "Összetett alakzatoknál érdemes csoportosítani a CSG-csomópontokat. A CSGCombiner3D csomópont a gyermekei CSG-műveleteinek eredményét egyetlen alakzatként kezeli. Így két külön CSGCombiner3D csomópontban elvégezheted a két alakzatcsoport saját műveleteit. A végső alakzatot a két kapott eredményen végrehajtott újabb művelettel hozhatod létre.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: modules/csg/doc_classes/CSGBox3D.xml
+msgid "This node allows you to create a box for use with the CSG system.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "Ezzel a csomóponttal téglatestet hozhatsz létre a CSG-rendszerhez.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: modules/csg/doc_classes/CSGCylinder3D.xml
+msgid "This node allows you to create a cylinder (or cone) for use with the CSG system.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "Ezzel a csomóponttal hengert vagy kúpot hozhatsz létre a CSG-rendszerhez.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: modules/csg/doc_classes/CSGMesh3D.xml
+msgid "This CSG node allows you to use any mesh resource as a CSG shape, provided it is [i]manifold[/i]. A manifold shape is closed, does not self-intersect, does not contain internal faces and has no edges that connect to more than two faces. See also [CSGPolygon3D] for drawing 2D extruded polygons to be used as CSG nodes.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "Ezzel a CSG-csomóponttal tetszőleges hálóerőforrást használhatsz CSG-alakzatként, ha a háló [i]sokaság[/i]. Az ilyen alakzat zárt, nincs önmetszése, nem tartalmaz belső lapokat, és egyetlen éléhez sem csatlakozik kettőnél több lap. Kétdimenziós sokszögek kihúzásához használd a [CSGPolygon3D] csomópontot.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: modules/csg/doc_classes/CSGMesh3D.xml
+msgid "The [Mesh] resource to use as a CSG shape.\n[b]Note:[/b] Some [Mesh] types such as [PlaneMesh], [PointMesh], [QuadMesh], and [RibbonTrailMesh] are excluded from the type hint for this property, as these primitives are non-[i]manifold[/i] and thus not compatible with the CSG algorithm.\n[b]Note:[/b] When using an [ArrayMesh], all vertex attributes except [constant Mesh.ARRAY_VERTEX], [constant Mesh.ARRAY_NORMAL] and [constant Mesh.ARRAY_TEX_UV] are left unused. Only [constant Mesh.ARRAY_VERTEX] and [constant Mesh.ARRAY_TEX_UV] will be passed to the GPU.\n[constant Mesh.ARRAY_NORMAL] is only used to determine which faces require the use of flat shading. By default, CSGMesh will ignore the mesh's vertex normals, recalculate them for each vertex and use a smooth shader. If a flat shader is required for a face, ensure that all vertex normals of the face are approximately equal."
+msgstr "A CSG-alakzatként használandó [Mesh] erőforrás.\n[b]Megjegyzés:[/b] Egyes [Mesh] típusok, például a [PlaneMesh], a [PointMesh], a [QuadMesh] és a [RibbonTrailMesh] nem választhatók ennél a tulajdonságnál. Ezek a primitívek nem [i]sokaságok[/i], ezért a CSG-algoritmus nem tudja feldolgozni őket.\n[b]Megjegyzés:[/b] [ArrayMesh] használatakor a [constant Mesh.ARRAY_VERTEX], a [constant Mesh.ARRAY_NORMAL] és a [constant Mesh.ARRAY_TEX_UV] kivételével a csúcspontok minden más attribútuma használaton kívül marad. Az eredeti attribútumok közül csak a [constant Mesh.ARRAY_VERTEX] és a [constant Mesh.ARRAY_TEX_UV] kerül át a GPU-ra.\nA [constant Mesh.ARRAY_NORMAL] csak annak eldöntésére szolgál, hogy mely lapok igényelnek laponként egységes árnyalást. A CSGMesh alapértelmezésben újraszámítja a bemeneti háló csúcspontnormáljait, és simított árnyalást használ. Ha egy laphoz egységes árnyalás kell, a lap csúcspontnormáljai legyenek közel azonosak."
+
+#: modules/csg/doc_classes/CSGPolygon3D.xml
+msgid "An array of 2D points is extruded to quickly and easily create a variety of 3D meshes. See also [CSGMesh3D] for using 3D meshes as CSG nodes.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "A csomópont kétdimenziós pontok tömbjéből kihúzással állít elő 3D hálót. Kész 3D háló CSG-csomópontként való használatához lásd a [CSGMesh3D] osztályt.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: modules/csg/doc_classes/CSGPolygon3D.xml
+msgid "Material to use for the resulting mesh. The UV maps the top half of the material to the extruded shape (U along the length of the extrusions and V around the outline of the [member polygon]), the bottom-left quarter to the front end face, and the bottom-right quarter to the back end face."
+msgstr "A létrehozott háló anyaga. Az UV-leképezés az anyag felső felét a kihúzott palástra rendeli, ahol U a kihúzás hossza mentén, V pedig a [member polygon] körvonala mentén halad. A bal alsó negyed az elülső zárólapra, a jobb alsó a hátsó zárólapra kerül."
+
+#: modules/csg/doc_classes/CSGPolygon3D.xml
+msgid "The [member mode] used to extrude the [member polygon]."
+msgstr "A [member polygon] kihúzásához használt [member mode] beállítás."
+
+#: modules/csg/doc_classes/CSGPolygon3D.xml
+msgid "When [member mode] is [constant MODE_PATH], extrusions that are less than this angle, will be merged together to reduce polygon count."
+msgstr "Ha a [member mode] értéke [constant MODE_PATH], a megadottnál kisebb szögben találkozó kihúzási szakaszok egyesülnek, így csökken a sokszögek száma."
+
+#: modules/csg/doc_classes/CSGPolygon3D.xml
+msgid "The point array that defines the 2D polygon that is extruded. This can be a convex or concave polygon with 3 or more points. The polygon must [i]not[/i] have any intersecting edges. Otherwise, triangulation will fail and no mesh will be generated.\n[b]Note:[/b] If only 1 or 2 points are defined in [member polygon], no mesh will be generated."
+msgstr "A kihúzandó kétdimenziós sokszöget meghatározó pontok tömbje. A sokszög konvex vagy konkáv lehet, és legalább három pontból áll. Az élek [i]nem[/i] metszhetik egymást. Ellenkező esetben a háromszögekre bontás meghiúsul, és nem jön létre háló.\n[b]Megjegyzés:[/b] Ha a [member polygon] csak egy vagy két pontot tartalmaz, nem jön létre háló."
+
+#: modules/csg/doc_classes/CSGPolygon3D.xml
+msgid "When [member mode] is set to [constant MODE_PATH], [member path_interval] will subdivide the polygons along the path."
+msgstr "Ha a [member mode] értéke [constant MODE_PATH], a [member path_interval] határozza meg a sokszögek további felosztását az útvonal mentén."
+
+#: modules/csg/doc_classes/CSGPrimitive3D.xml
+msgid "Base class for CSG primitives."
+msgstr "A CSG-primitívek alaposztálya."
+
+#: modules/csg/doc_classes/CSGPrimitive3D.xml
+msgid "Parent class for various CSG primitives. It contains code and functionality that is common between them. It cannot be used directly. Instead use one of the various classes that inherit from it.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "A különböző CSG-primitívek közös alaposztálya. A közös kódot és működést tartalmazza. Közvetlenül nem példányosítható. Használd valamelyik leszármazott osztályát.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: modules/csg/doc_classes/CSGPrimitive3D.xml
+msgid "If set, the order of the vertices in each triangle are reversed resulting in the backside of the mesh being drawn."
+msgstr "Ha be van kapcsolva, minden háromszög csúcspontsorrendje megfordul, így a háló hátoldala rajzolódik ki."
+
+#: modules/csg/doc_classes/CSGSphere3D.xml
+msgid "This node allows you to create a sphere for use with the CSG system.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "Ezzel a csomóponttal gömböt hozhatsz létre a CSG-rendszerhez.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: modules/csg/doc_classes/CSGTorus3D.xml
+msgid "This node allows you to create a torus for use with the CSG system.\n[b]Note:[/b] CSG nodes are intended to be used for level prototyping. Creating CSG nodes has a significant CPU cost compared to creating a [MeshInstance3D] with a [PrimitiveMesh]. Moving a CSG node within another CSG node also has a significant CPU cost, so it should be avoided during gameplay."
+msgstr "Ezzel a csomóponttal tóruszt hozhatsz létre a CSG-rendszerhez.\n[b]Megjegyzés:[/b] A CSG-csomópontokat pályaprototípusok készítésére tervezték. Létrehozásuk jóval jobban terheli a processzort, mint egy [PrimitiveMesh] erőforrást használó [MeshInstance3D] létrehozása. Nagy terhelést okoz az is, ha egy CSG-csomópontot egy másik CSG-csomóponton belül mozgatsz, ezért ezt játék közben érdemes kerülni."
+
+#: doc/classes/TileMap.xml
+msgid "Returns the [RID] of the [NavigationServer2D] navigation map assigned to the specified TileMap layer [param layer]."
+msgstr "Visszaadja a TileMap megadott [param layer] rétegéhez rendelt [NavigationServer2D] navigációs térkép [RID] azonosítóját."
+
+#: doc/classes/TileMap.xml
+msgid "Assigns [param map] as a [NavigationServer2D] navigation map for the specified TileMap layer [param layer]."
+msgstr "A [param map] értéket rendeli a TileMap megadott [param layer] rétegéhez [NavigationServer2D] navigációs térképként."
+
+#: doc/classes/TileMap.xml
+msgid "Always hide."
+msgstr "A réteg mindig rejtett."
+
+#: doc/classes/TileMap.xml
+msgid "Always show."
+msgstr "A réteg mindig látható."
+
+#: doc/classes/Curve3D.xml
+msgid "Describes a Bézier curve in 3D space."
+msgstr "Háromdimenziós Bézier-görbét ír le."
+
+#: doc/classes/Curve3D.xml
+msgid "This class describes a Bézier curve in 3D space. It is mainly used to give a shape to a [Path3D], but can be manually sampled for other purposes.\nIt keeps a cache of precalculated points along the curve, to speed up further calculations."
+msgstr "Ez az osztály háromdimenziós Bézier-görbét ír le. Főként [Path3D] csomópontok útvonalát határozza meg, de más célokra is vehetsz mintát a görbén.\nA számítások gyorsításához előre kiszámított pontokat tárol a görbe mentén."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the cache of points as a [PackedVector3Array]."
+msgstr "A gyorsítótárazott pontokat [PackedVector3Array] tömbként adja vissza."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the cache of tilts as a [PackedFloat32Array]."
+msgstr "A gyorsítótárazott dőlésszögeket [PackedFloat32Array] tömbként adja vissza."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the cache of up vectors as a [PackedVector3Array].\nIf [member up_vector_enabled] is [code]false[/code], the cache will be empty."
+msgstr "A gyorsítótárazott felfelé mutató vektorokat [PackedVector3Array] tömbként adja vissza.\nHa a [member up_vector_enabled] értéke [code]false[/code], a gyorsítótár üres."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the closest offset to [param to_point]. This offset is meant to be used in [method sample_baked] or [method sample_baked_up_vector].\n[param to_point] must be in this curve's local space."
+msgstr "Visszaadja a görbe menti távolságot a [param to_point] ponthoz legközelebbi helyig. Az érték a [method sample_baked] vagy a [method sample_baked_up_vector] metódusnak adható át.\nA [param to_point] pontot a görbe helyi koordinátarendszerében kell megadni."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the position of the control point leading to the vertex [param idx]. The returned position is relative to the vertex [param idx]. If the index is out of bounds, the function sends an error to the console, and returns [code](0, 0, 0)[/code]."
+msgstr "Visszaadja a [param idx] csúcsba bevezető vezérlőpont helyét a [param idx] csúcshoz viszonyítva. Ha az index kívül esik a tartományon, a függvény hibát ír a konzolra, és [code](0, 0, 0)[/code] értéket ad vissza."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the position of the control point leading out of the vertex [param idx]. The returned position is relative to the vertex [param idx]. If the index is out of bounds, the function sends an error to the console, and returns [code](0, 0, 0)[/code]."
+msgstr "Visszaadja a [param idx] csúcsból kivezető vezérlőpont helyét a [param idx] csúcshoz viszonyítva. Ha az index kívül esik a tartományon, a függvény hibát ír a konzolra, és [code](0, 0, 0)[/code] értéket ad vissza."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the position of the vertex [param idx]. If the index is out of bounds, the function sends an error to the console, and returns [code](0, 0, 0)[/code]."
+msgstr "Visszaadja a [param idx] csúcspont helyét. Ha az index kívül esik a tartományon, a függvény hibát ír a konzolra, és [code](0, 0, 0)[/code] értéket ad vissza."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns the tilt angle in radians for the point [param idx]. If the index is out of bounds, the function sends an error to the console, and returns [code]0[/code]."
+msgstr "Visszaadja a [param idx] pont dőlésszögét radiánban. Ha az index kívül esik a tartományon, a függvény hibát ír a konzolra, és [code]0[/code] értéket ad vissza."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns a point within the curve at position [param offset], where [param offset] is measured as a distance in 3D units along the curve. To do that, it finds the two cached points where the [param offset] lies between, then interpolates the values. This interpolation is cubic if [param cubic] is set to [code]true[/code], or linear if set to [code]false[/code].\nCubic interpolation tends to follow the curves better, but linear is faster (and often, precise enough)."
+msgstr "Visszaadja a görbe pontját a görbe mentén mért [param offset] távolságban. A [param offset] 3D egységekben értendő. A metódus megkeresi azt a két gyorsítótárazott pontot, amelyek közé a [param offset] esik, majd interpolál közöttük. Ha a [param cubic] értéke [code]true[/code], az interpoláció köbös, ha pedig [code]false[/code], lineáris.\nA köbös interpoláció általában pontosabban követi a görbét. A lineáris interpoláció gyorsabb, és gyakran elég pontos."
+
+#: doc/classes/Curve3D.xml
+msgid "Returns an up vector within the curve at position [param offset], where [param offset] is measured as a distance in 3D units along the curve. To do that, it finds the two cached up vectors where the [param offset] lies between, then interpolates the values. If [param apply_tilt] is [code]true[/code], an interpolated tilt is applied to the interpolated up vector.\nIf the curve has no up vectors, the function sends an error to the console, and returns [code](0, 1, 0)[/code]."
+msgstr "Visszaadja a felfelé mutató vektort a görbe mentén mért [param offset] távolságnál. A [param offset] 3D egységekben értendő. A metódus a [param offset] értéket közrefogó két gyorsítótárazott vektor között interpolál. Ha a [param apply_tilt] értéke [code]true[/code], az interpolált vektorra az interpolált dőlést is alkalmazza.\nHa a görbéhez nincsenek felfelé mutató vektorok, a függvény hibát ír a konzolra, és [code](0, 1, 0)[/code] értéket ad vissza."
+
+#: doc/classes/Curve3D.xml
+msgid "Sets the tilt angle in radians for the point [param idx]. If the index is out of bounds, the function sends an error to the console.\nThe tilt controls the rotation along the look-at axis an object traveling the path would have. In the case of a curve controlling a [PathFollow3D], this tilt is an offset over the natural tilt the [PathFollow3D] calculates."
+msgstr "Beállítja a [param idx] pont dőlésszögét radiánban. Ha az index kívül esik a tartományon, a függvény hibát ír a konzolra.\nA dőlés azt szabályozza, mennyire fordul el a pályán haladó objektum a nézési iránya körül. Ha a görbe egy [PathFollow3D] csomópontot vezérel, a megadott dőlés hozzáadódik a [PathFollow3D] által kiszámított dőléshez."
+
+#: doc/classes/Curve3D.xml
+msgid "The distance in meters between two adjacent cached points. Changing it forces the cache to be recomputed the next time the [method get_baked_points] or [method get_baked_length] function is called. The smaller the distance, the more points in the cache and the more memory it will consume, so use with care."
+msgstr "Két szomszédos gyorsítótárazott pont távolsága méterben. Ha megváltoztatod, a [method get_baked_points] vagy a [method get_baked_length] következő hívásakor a gyorsítótár újraszámolódik. A kisebb távolság több tárolt pontot és nagyobb memóriaigényt jelent."
+
+#: doc/classes/Curve3D.xml
+msgid "If [code]true[/code], and the curve has more than 2 control points, the last point and the first one will be connected in a loop."
+msgstr "Ha az érték [code]true[/code], és a görbének kettőnél több vezérlőpontja van, az utolsó pont összekapcsolódik az elsővel, így a görbe bezárul."
+
+#: doc/classes/Curve3D.xml
+msgid "The tilt angle in radians for the point at [code]index[/code].\n[b]Note:[/b] [code]index[/code] is a value in the [code]0 .. point_count - 1[/code] range."
+msgstr "Az [code]index[/code] indexű pont dőlésszöge radiánban.\n[b]Megjegyzés:[/b] Az [code]index[/code] a [code]0 .. point_count - 1[/code] tartományba esik."
+
+#: doc/classes/Curve3D.xml
+msgid "If [code]true[/code], the curve will bake up vectors used for orientation. This is used when [member PathFollow3D.rotation_mode] is set to [constant PathFollow3D.ROTATION_ORIENTED]. Changing it forces the cache to be recomputed."
+msgstr "Ha az érték [code]true[/code], a görbe előre kiszámítja a tájoláshoz használt felfelé mutató vektorokat. Ezeket akkor használja az útvonalkövető, ha a [member PathFollow3D.rotation_mode] értéke [constant PathFollow3D.ROTATION_ORIENTED]. A beállítás módosítása újraszámításra jelöli a gyorsítótárat."
+
+#: doc/classes/CollisionPolygon3D.xml
+msgid "A node that provides a thickened polygon shape (a prism) to a [CollisionObject3D] parent."
+msgstr "A [CollisionObject3D] szülőcsomóponthoz vastagsággal rendelkező sokszög alakú ütközési testet, vagyis prizmát ad."
+
+#: doc/classes/CollisionPolygon3D.xml
+msgid "If [code]true[/code], no collision will be produced. This property should be changed with [method Object.set_deferred]."
+msgstr "Ha az érték [code]true[/code], az alakzat nem vesz részt az ütközésekben. A tulajdonságot a [method Object.set_deferred] metódussal módosítsd."
+
+#: doc/classes/CollisionPolygon3D.xml
+msgid "The collision margin for the generated [Shape3D]. See [member Shape3D.margin] for more details."
+msgstr "A létrehozott [Shape3D] ütközési ráhagyása. A részletekért lásd a [member Shape3D.margin] tulajdonságot."
+
+#: doc/classes/CollisionPolygon3D.xml
+msgid "Array of vertices which define the 2D polygon in the local XY plane."
+msgstr "A helyi XY síkban fekvő kétdimenziós sokszöget meghatározó csúcspontok tömbje."
