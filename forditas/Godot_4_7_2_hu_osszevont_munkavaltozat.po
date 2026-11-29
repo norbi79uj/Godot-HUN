@@ -69766,3 +69766,203 @@ msgstr "Az OpenXR referenciaterét a megadott [url=https://registry.khronos.org/
 #: modules/openxr/doc_classes/OpenXRAPIExtension.xml
 msgid "Unregisters the given extension as modifying [code]XrCompositionLayerProjection[/code].\n[b]Note:[/b] This cannot be called while the OpenXR session is still running."
 msgstr "Törli a megadott bővítmény regisztrációját az [code]XrCompositionLayerProjection[/code] struktúrát módosító bővítmények közül.\n[b]Megjegyzés:[/b] A metódus az OpenXR-munkamenet futása közben nem hívható meg."
+
+#: modules/openxr/doc_classes/OpenXRAndroidThreadSettingsExtension.xml
+msgid "Wraps the [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_KHR_android_thread_settings]XR_KHR_android_thread_settings[/url] extension."
+msgstr "A [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_KHR_android_thread_settings]XR_KHR_android_thread_settings[/url] bővítményt teszi elérhetővé."
+
+#: modules/openxr/doc_classes/OpenXRAndroidThreadSettingsExtension.xml
+msgid "For XR to be comfortable, it is important for applications to deliver frames quickly and consistently. In order to make sure the important application threads get their full share of time, these threads must be identified to the system, which will adjust their scheduling priority accordingly."
+msgstr "A kényelmes XR-élményhez az alkalmazásoknak gyorsan és egyenletes ütemben kell képkockákat küldeniük. Jelezni kell a rendszernek, mely alkalmazásszálak fontosak, így a rendszer módosíthatja az ütemezési prioritásukat, hogy elegendő futási időt kapjanak."
+
+#: modules/openxr/doc_classes/OpenXRAndroidThreadSettingsExtension.xml
+msgid "Sets the thread type of the given thread, so that the XR runtime can adjust its scheduling priority accordingly.\n[param thread_id] refers to the OS thread id (ie from [code]gettid()[/code]). When [param thread_id] is [code]0[/code], it will set the thread type of the current thread.\n[b]NOTE:[/b] The id returned by [method Thread.get_id] is incompatible with [param thread_id]."
+msgstr "Beállítja a megadott szál típusát, hogy az XR-futtatókörnyezet ehhez igazíthassa az ütemezési prioritását.\nA [param thread_id] az operációs rendszer szerinti szálazonosító, például a [code]gettid()[/code] eredménye. Ha a [param thread_id] értéke [code]0[/code], az aktuális szál típusát állítja be.\n[b]Megjegyzés:[/b] A [method Thread.get_id] által visszaadott azonosító nem használható [param thread_id] értékként."
+
+#: modules/openxr/doc_classes/OpenXRAndroidThreadSettingsExtension.xml
+msgid "Hints to the XR runtime that the thread is doing time critical CPU tasks."
+msgstr "Jelzi az XR-futtatókörnyezetnek, hogy a szál időkritikus CPU-feladatokat végez."
+
+#: modules/openxr/doc_classes/OpenXRAndroidThreadSettingsExtension.xml
+msgid "Hints to the XR runtime that the thread is doing background CPU tasks."
+msgstr "Jelzi az XR-futtatókörnyezetnek, hogy a szál háttérben futó CPU-feladatokat végez."
+
+#: modules/openxr/doc_classes/OpenXRAndroidThreadSettingsExtension.xml
+msgid "Hints to the XR runtime that the thread is doing time critical graphics device tasks."
+msgstr "Jelzi az XR-futtatókörnyezetnek, hogy a szál a grafikus eszköz időkritikus feladatait végzi."
+
+#: modules/openxr/doc_classes/OpenXRAndroidThreadSettingsExtension.xml
+msgid "Hints to the XR runtime that the thread is doing background graphics device tasks."
+msgstr "Jelzi az XR-futtatókörnyezetnek, hogy a szál a grafikus eszköz háttérfeladatait végzi."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifierEditor.xml
+msgid "Binding modifier editor."
+msgstr "Hozzárendelés-módosítók szerkesztője."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifierEditor.xml
+msgid "This is the default binding modifier editor used in the OpenXR action map."
+msgstr "Az OpenXR-művelettérkép alapértelmezett szerkesztője a hozzárendelés-módosítókhoz."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifierEditor.xml
+msgid "Returns the [OpenXRBindingModifier] currently being edited."
+msgstr "Visszaadja a jelenleg szerkesztett [OpenXRBindingModifier] objektumot."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifierEditor.xml
+msgid "Setup this editor for the provided [param action_map] and [param binding_modifier]."
+msgstr "Előkészíti a szerkesztőt a megadott [param action_map] művelettérképhez és [param binding_modifier] hozzárendelés-módosítóhoz."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifierEditor.xml
+msgid "Signal emitted when the user presses the delete binding modifier button for this modifier."
+msgstr "A jelzés akkor érkezik, amikor a felhasználó megnyomja a hozzárendelés-módosító törlésére szolgáló gombot."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Returns the number of composition layers this extension wrapper provides via [method _get_composition_layer].\nThis will only be called if the extension previously registered itself with [method OpenXRAPIExtension.register_composition_layer_provider].\n[b]Note:[/b] This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time [method _on_pre_render] runs."
+msgstr "Visszaadja, hány kompozíciós réteget biztosít a bővítményburkoló a [method _get_composition_layer] metóduson keresztül.\nA metódus csak akkor hívódik meg, ha a bővítmény már regisztrálta magát a [method OpenXRAPIExtension.register_composition_layer_provider] metódussal.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut. A visszaadott adatokat a rendszer röviddel a hívás után használja fel, ezért a következő [method _on_pre_render] hívásig érvényesnek kell maradniuk."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Returns an integer that will be used to sort the given composition layer provided via [method _get_composition_layer]. Lower numbers will move the layer to the front of the list, and higher numbers to the end. The default projection layer has an order of [code]0[/code], so layers provided by this method should probably be above or below (but not exactly) [code]0[/code].\nThis will only be called if the extension previously registered itself with [method OpenXRAPIExtension.register_composition_layer_provider].\n[b]Note:[/b] This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time [method _on_pre_render] runs."
+msgstr "Visszaadja a [method _get_composition_layer] által megadott réteg rendezési értékét. Kisebb szám esetén a réteg előrébb, nagyobb szám esetén hátrébb kerül a listában. Az alapértelmezett vetítési réteg értéke [code]0[/code], ezért itt célszerű [code]0[/code]-nál kisebb vagy nagyobb értéket választani.\nA metódus csak akkor hívódik meg, ha a bővítmény már regisztrálta magát a [method OpenXRAPIExtension.register_composition_layer_provider] metódussal.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut. A visszaadott adatokat a rendszer röviddel a hívás után használja fel, ezért a következő [method _on_pre_render] hívásig érvényesnek kell maradniuk."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapperExtension.xml
+msgid "[OpenXRExtensionWrapperExtension] allows implementing OpenXR extensions with GDExtension. The extension should be registered with [method OpenXRExtensionWrapper.register_extension_wrapper]."
+msgstr "Az [OpenXRExtensionWrapperExtension] segítségével GDExtensionben valósíthatsz meg OpenXR-bővítményeket. A bővítményt az [method OpenXRExtensionWrapper.register_extension_wrapper] metódussal regisztráld."
+
+#: modules/openxr/doc_classes/OpenXRFrameSynthesisExtension.xml
+msgid "The OpenXR Frame synthesis extension allows for advanced reprojection at low(er) framerates."
+msgstr "Az OpenXR képkockaszintézis-bővítménye alacsonyabb képkockasebességnél is fejlett újravetítést tesz lehetővé."
+
+#: modules/openxr/doc_classes/OpenXRFrameSynthesisExtension.xml
+msgid "This class implements the [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_EXT_frame_synthesis]OpenXR Frame synthesis extension[/url]. When enabled in the project settings and supported by the XR runtime in use, frame synthesis uses advanced reprojection techniques to inject additional frames so that your XR experience hits the full frame rate of the device."
+msgstr "Ez az osztály az [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_EXT_frame_synthesis]OpenXR képkockaszintézis-bővítményt[/url] valósítja meg. Ha engedélyezted a projektbeállításokban, és az XR-futtatókörnyezet támogatja, a bővítmény fejlett újravetítéssel további képkockákat illeszt be, hogy az alkalmazás elérje az eszköz teljes képkockasebességét."
+
+#: modules/openxr/doc_classes/OpenXRFrameSynthesisExtension.xml
+msgid "Returns [code]true[/code] if frame synthesis is enabled in the project settings and the current XR runtime supports frame synthesis. The value returned will only be valid once OpenXR has been initialized."
+msgstr "[code]true[/code] értéket ad vissza, ha a képkockaszintézis engedélyezve van a projektbeállításokban, és az aktuális XR-futtatókörnyezet támogatja. A visszatérési érték az OpenXR inicializálása után érvényes."
+
+#: modules/openxr/doc_classes/OpenXRFrameSynthesisExtension.xml
+msgid "Queues the next frame to be skipped when supplying motion vector and depth data. Call this after teleporting your player or a similar action has moved the player to prevent incorrect reprojection results due to this movement."
+msgstr "A következő képkockához kihagyja a mozgásvektorok és a mélységi adatok átadását az XR-futtatókörnyezetnek. A játékos teleportálása vagy hasonló áthelyezése után hívd meg, hogy a helyváltozás ne okozzon hibás újravetítést."
+
+#: modules/openxr/doc_classes/OpenXRFrameSynthesisExtension.xml
+msgid "Enable frame synthesis. When [code]true[/code] motion vector and depth data is provided to the XR runtime."
+msgstr "Engedélyezi a képkockaszintézist. Ha az érték [code]true[/code], az alkalmazás átadja a mozgásvektorokat és a mélységi adatokat az XR-futtatókörnyezetnek."
+
+#: modules/openxr/doc_classes/OpenXRFrameSynthesisExtension.xml
+msgid "If [code]true[/code] this informs the XR runtime we will be providing frames at a greatly reduced rate. Enable this when you expect your application to run at low framerates and wish to inject multiple reprojected frames."
+msgstr "Ha az érték [code]true[/code], jelzi az XR-futtatókörnyezetnek, hogy a képkockák a szokásosnál jóval ritkábban érkeznek. Engedélyezd, ha az alkalmazás várhatóan alacsony képkockasebességgel fut, és több újravetített képkockát szeretnél beilleszteni."
+
+#: modules/openxr/doc_classes/OpenXRInteractionProfileEditorBase.xml
+msgid "Base class for editing interaction profiles."
+msgstr "Az interakciósprofil-szerkesztők alaposztálya."
+
+#: modules/openxr/doc_classes/OpenXRInteractionProfileEditorBase.xml
+msgid "This is a base class for interaction profile editors used by the OpenXR action map editor. It can be used to create bespoke editors for specific interaction profiles."
+msgstr "Az OpenXR művelettérkép-szerkesztőjében használt profilszerkesztők alaposztálya. Segítségével egyedi szerkesztőket készíthetsz az egyes interakciós profilokhoz."
+
+#: modules/openxr/doc_classes/OpenXRInteractionProfileEditorBase.xml
+msgid "Setup this editor for the provided [param action_map] and [param interaction_profile]."
+msgstr "Előkészíti a szerkesztőt a megadott [param action_map] művelettérképhez és [param interaction_profile] interakciós profilhoz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationBaseHeader.xml
+msgid "Return [code]true[/code] if this object contains a valid configuration that can be retrieved when calling [method _get_configuration]."
+msgstr "Adjon vissza [code]true[/code] értéket, ha az objektum érvényes, a [method _get_configuration] metódussal lekérhető konfigurációt tartalmaz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationBaseHeader.xml
+msgid "Gets a pointer to the [code]XrSpatialCapabilityConfigurationBaseHeaderEXT[/code] struct.\n[b]Note:[/b] This method is intended to be used from GDExtensions."
+msgstr "Mutatót ad vissza a [code]XrSpatialCapabilityConfigurationBaseHeaderEXT[/code] struktúrára.\n[b]Megjegyzés:[/b] Ez a metódus GDExtension-bővítményekhez készült."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationBaseHeader.xml
+msgid "Returns [code]true[/code] if this object contains a valid configuration that can be used when calling [method OpenXRSpatialEntityExtension.create_spatial_context]."
+msgstr "[code]true[/code] értéket ad vissza, ha az objektum érvényes konfigurációt tartalmaz, amely használható az [method OpenXRSpatialEntityExtension.create_spatial_context] hívásakor."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationPlaneTracking.xml
+msgid "Configuration header for plane tracking."
+msgstr "A síkkövetés konfigurációs fejléce."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationPlaneTracking.xml
+msgid "Configuration header for plane tracking. Pass this to [method OpenXRSpatialEntityExtension.create_spatial_context] to create a spatial context with plane tracking capabilities."
+msgstr "A síkkövetés konfigurációs fejléce. Add át az [method OpenXRSpatialEntityExtension.create_spatial_context] metódusnak egy síkkövetést támogató térbeli környezet létrehozásához."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationPlaneTracking.xml
+msgid "Returns [code]true[/code] if we support the plane semantic label component (only valid after the OpenXR session has started). You can query these using the [OpenXRSpatialComponentPlaneSemanticLabelList] data object."
+msgstr "[code]true[/code] értéket ad vissza, ha a futtatókörnyezet támogatja a síkok rendeltetését jelző címkék komponensét. A visszatérési érték csak az OpenXR-munkamenet elindulása után érvényes. A címkéket [OpenXRSpatialComponentPlaneSemanticLabelList] adatobjektummal kérdezheted le."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationPlaneTracking.xml
+msgid "Returns [code]true[/code] if we support the mesh 2D component (only valid after the OpenXR session has started). You can query these using the [OpenXRSpatialComponentMesh2DList] data object."
+msgstr "[code]true[/code] értéket ad vissza, ha a futtatókörnyezet támogatja a 2D hálók komponensét. A visszatérési érték csak az OpenXR-munkamenet elindulása után érvényes. A hálókat [OpenXRSpatialComponentMesh2DList] adatobjektummal kérdezheted le."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationPlaneTracking.xml
+msgid "Returns [code]true[/code] if we support the polygon 2D component (only valid after the OpenXR session has started). You can query these using the [OpenXRSpatialComponentPolygon2DList] data object."
+msgstr "[code]true[/code] értéket ad vissza, ha a futtatókörnyezet támogatja a 2D sokszögek komponensét. A visszatérési érték csak az OpenXR-munkamenet elindulása után érvényes. A sokszögeket [OpenXRSpatialComponentPolygon2DList] adatobjektummal kérdezheted le."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "XR interface using WebXR."
+msgstr "WebXR-t használó XR-felület."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Returns display refresh rates supported by the current HMD. Only returned if this feature is supported by the web browser and after the interface has been initialized."
+msgstr "Visszaadja a jelenlegi XR-szemüveg által támogatott kijelzőfrissítési frekvenciákat. A lista az interfész inicializálása után érhető el, ha a böngésző támogatja ezt a funkciót."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Returns the display refresh rate for the current HMD. Not supported on all HMDs and browsers. It may not report an accurate value until after using [method set_display_refresh_rate]."
+msgstr "Visszaadja a jelenlegi XR-szemüveg kijelzőfrissítési frekvenciáját. Egyes XR-szemüvegek vagy böngészők nem támogatják a lekérdezést. Előfordulhat, hogy a visszaadott érték csak a [method set_display_refresh_rate] használata után lesz pontos."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Returns the target ray mode for the given [param input_source_id].\nThis can help interpret the input coming from that input source. See [url=https://developer.mozilla.org/en-US/docs/Web/API/XRInputSource/targetRayMode]XRInputSource.targetRayMode[/url] for more information."
+msgstr "Visszaadja a megadott [param input_source_id] bemeneti forrás célzósugarának módját.\nA mód segít értelmezni az adott forrásból érkező bemenetet. További részletekért lásd az [url=https://developer.mozilla.org/en-US/docs/Web/API/XRInputSource/targetRayMode]XRInputSource.targetRayMode[/url] leírását."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Returns [code]true[/code] if there is an active input source with the given [param input_source_id]."
+msgstr "[code]true[/code] értéket ad vissza, ha a megadott [param input_source_id] azonosítójú bemeneti forrás aktív."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Checks if the given [param session_mode] is supported by the user's browser.\nPossible values come from [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSessionMode]WebXR's XRSessionMode[/url], including: [code]\"immersive-vr\"[/code], [code]\"immersive-ar\"[/code], and [code]\"inline\"[/code].\nThis method returns nothing, instead it emits the [signal session_supported] signal with the result."
+msgstr "Ellenőrzi, hogy a felhasználó böngészője támogatja-e a megadott [param session_mode] munkamenetmódot.\nA lehetséges értékeket a [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSessionMode]WebXR XRSessionMode[/url] típusa határozza meg. Ilyen például a [code]\"immersive-vr\"[/code], az [code]\"immersive-ar\"[/code] és az [code]\"inline\"[/code].\nA metódus a [signal session_supported] jelzésben közli az eredményt, visszatérési értéke nincs."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Sets the display refresh rate for the current HMD. Not supported on all HMDs and browsers. It won't take effect right away until after [signal display_refresh_rate_changed] is emitted."
+msgstr "Beállítja az aktuális XR-szemüveg kijelzőfrissítési frekvenciáját. Egyes XR-szemüvegek vagy böngészők nem támogatják a beállítást. A módosítás akkor lép életbe, amikor megérkezik a [signal display_refresh_rate_changed] jelzés."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "A comma-separated list of features that were successfully enabled by [method XRInterface.initialize] when setting up the WebXR session.\nThis may include features requested by setting [member required_features] and [member optional_features], and will only be available after [signal session_started] has been emitted.\n[b]Note:[/b] This may not be support by all web browsers, in which case it will be an empty string."
+msgstr "Azoknak a funkcióknak a vesszővel elválasztott listája, amelyeket az [method XRInterface.initialize] sikeresen engedélyezett a WebXR-munkamenet létrehozásakor.\nA listában a [member required_features] és a [member optional_features] tulajdonsággal kért funkciók is szerepelhetnek. Az érték a [signal session_started] jelzés után válik elérhetővé.\n[b]Megjegyzés:[/b] Ha a böngésző nem támogatja ezt a lekérdezést, az érték üres karakterlánc."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "A comma-seperated list of optional features used by [method XRInterface.initialize] when setting up the WebXR session.\nIf a user's browser or device doesn't support one of the given features, initialization will continue, but you won't be able to use the requested feature.\nThis doesn't have any effect on the interface when already initialized.\nSee the MDN documentation on [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features]WebXR's session features[/url] for a list of possible values."
+msgstr "A WebXR-munkamenet létrehozásakor az [method XRInterface.initialize] által kért opcionális funkciók vesszővel elválasztott listája.\nHa a böngésző vagy az eszköz valamelyik funkciót nem támogatja, az inicializálás folytatódik, az adott funkció pedig nem lesz elérhető.\nA beállítás módosítása a már inicializált interfészre nincs hatással.\nA lehetséges értékek az MDN [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features]WebXR-munkamenetfunkciók[/url] leírásában találhatók."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "A comma-seperated list of required features used by [method XRInterface.initialize] when setting up the WebXR session.\nIf a user's browser or device doesn't support one of the given features, initialization will fail and [signal session_failed] will be emitted.\nThis doesn't have any effect on the interface when already initialized.\nSee the MDN documentation on [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features]WebXR's session features[/url] for a list of possible values."
+msgstr "A WebXR-munkamenet létrehozásakor az [method XRInterface.initialize] számára kötelező funkciók vesszővel elválasztott listája.\nHa a böngésző vagy az eszköz valamelyik funkciót nem támogatja, az inicializálás meghiúsul, és megérkezik a [signal session_failed] jelzés.\nA beállítás módosítása a már inicializált interfészre nincs hatással.\nA lehetséges értékek az MDN [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSystem/requestSession#session_features]WebXR-munkamenetfunkciók[/url] leírásában találhatók."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "The session mode used by [method XRInterface.initialize] when setting up the WebXR session.\nThis doesn't have any effect on the interface when already initialized.\nPossible values come from [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSessionMode]WebXR's XRSessionMode[/url], including: [code]\"immersive-vr\"[/code], [code]\"immersive-ar\"[/code], and [code]\"inline\"[/code]."
+msgstr "Az [method XRInterface.initialize] ezt a munkamenetmódot használja a WebXR-munkamenet létrehozásakor.\nA beállítás módosítása a már inicializált interfészre nincs hatással.\nA lehetséges értékeket a [url=https://developer.mozilla.org/en-US/docs/Web/API/XRSessionMode]WebXR XRSessionMode[/url] típusa határozza meg. Ilyen például a [code]\"immersive-vr\"[/code], az [code]\"immersive-ar\"[/code] és az [code]\"inline\"[/code]."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Indicates if the WebXR session's imagery is visible to the user.\nPossible values come from [url=https://developer.mozilla.org/en-US/docs/Web/API/XRVisibilityState]WebXR's XRVisibilityState[/url], including [code]\"hidden\"[/code], [code]\"visible\"[/code], and [code]\"visible-blurred\"[/code]."
+msgstr "Jelzi, hogy a felhasználó látja-e a WebXR-munkamenet képét.\nA lehetséges értékeket a [url=https://developer.mozilla.org/en-US/docs/Web/API/XRVisibilityState]WebXR XRVisibilityState[/url] típusa határozza meg. Ilyen például a [code]\"hidden\"[/code], a [code]\"visible\"[/code] és a [code]\"visible-blurred\"[/code]."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Emitted after the display's refresh rate has changed."
+msgstr "A jelzés a kijelző frissítési frekvenciájának megváltozása után érkezik."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Emitted to indicate that the reference space has been reset or reconfigured.\nWhen (or whether) this is emitted depends on the user's browser or device, but may include when the user has changed the dimensions of their play space (which you may be able to access via [method XRInterface.get_play_area]) or pressed/held a button to recenter their position.\nSee [url=https://developer.mozilla.org/en-US/docs/Web/API/XRReferenceSpace/reset_event]WebXR's XRReferenceSpace reset event[/url] for more information."
+msgstr "A jelzés azt mutatja, hogy a referenciateret alaphelyzetbe állították vagy újrakonfigurálták.\nA böngészőtől és az eszköztől függ, hogy a jelzés megérkezik-e, és ha igen, mikor. Előfordulhat például a játéktér méretének módosításakor, amelyet az [method XRInterface.get_play_area] metódussal kérdezhetsz le, vagy amikor a felhasználó egy gomb megnyomásával vagy nyomva tartásával újraközpontosítja a helyzetét.\nTovábbi részletekért lásd a [url=https://developer.mozilla.org/en-US/docs/Web/API/XRReferenceSpace/reset_event]WebXR XRReferenceSpace reset eseményének[/url] leírását."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Emitted when [member visibility_state] has changed."
+msgstr "A jelzés akkor érkezik, amikor a [member visibility_state] megváltozik."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "We don't know the target ray mode."
+msgstr "A célzósugár módja ismeretlen."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Target ray originates at the viewer's eyes and points in the direction they are looking."
+msgstr "A célzósugár a néző szemétől indul, és a tekintet irányába mutat."
+
+#: modules/webxr/doc_classes/WebXRInterface.xml
+msgid "Target ray from a handheld pointer, most likely a VR touch controller."
+msgstr "A célzósugár kézben tartott mutatóeszközből indul, amely rendszerint egy VR-vezérlő."
