@@ -69366,3 +69366,203 @@ msgstr "AprilTag-alapú jelölő."
 #: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
 msgid "Maximum value for this enum."
 msgstr "A felsorolás felső határértéke."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMesh2DList.xml
+msgid "Object for storing the queries mesh2d result data."
+msgstr "A lekérdezésben kapott 2D hálók adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMesh2DList.xml
+msgid "Object for storing the queries 2D mesh result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor kapott 2D hálók adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMesh2DList.xml
+msgid "Returns the mesh indices for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás hálójának indexeit."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMesh2DList.xml
+msgid "Returns the transform for positioning our mesh for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás hálójának elhelyezéséhez szükséges transzformációt."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMesh2DList.xml
+msgid "Returns the mesh vertices for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás hálójának csúcspontjait."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMesh3DList.xml
+msgid "Object for storing the queries mesh3d result data."
+msgstr "A lekérdezésben kapott 3D hálók adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMesh3DList.xml
+msgid "Object for storing the queries 3d mesh result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor kapott 3D hálók adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentParentList.xml
+msgid "Object for storing the queries parent result data."
+msgstr "A lekérdezésben kapott szülőentitás-adatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentParentList.xml
+msgid "Object for storing the queries parent result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor lekérdezett szülőentitás-adatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentParentList.xml
+msgid "Returns the RID for the parent entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás szülőjének RID azonosítóját."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPersistenceList.xml
+msgid "Object for storing the query persistence result data."
+msgstr "A lekérdezésben kapott adatokat tárolja az entitások tartós tárolásáról."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPersistenceList.xml
+msgid "Object for storing the query persistence result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor lekérdezett tartós tárolási adatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPersistenceList.xml
+msgid "Returns the persistent state ([code]XrSpatialPersistenceStateEXT[/code]) for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás tartós tárolási állapotát ([code]XrSpatialPersistenceStateEXT[/code])."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPersistenceList.xml
+msgid "Returns the persistent uuid for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás tartós UUID-ját."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneAlignmentList.xml
+msgid "Object for storing the queries plane alignment result data."
+msgstr "A lekérdezésben kapott síktájolási adatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneAlignmentList.xml
+msgid "Object for storing the queries plane alignment result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor kapott síktájolási adatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneAlignmentList.xml
+msgid "Plane is facing upward."
+msgstr "A vízszintes sík felfelé néz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneAlignmentList.xml
+msgid "Plane is facing downwards."
+msgstr "A vízszintes sík lefelé néz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneAlignmentList.xml
+msgid "Plane is vertically aligned."
+msgstr "A sík függőleges."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneAlignmentList.xml
+msgid "Plane has an arbitrary alignment."
+msgstr "A sík tetszőleges tájolású."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneSemanticLabelList.xml
+msgid "Object for storing the queries plane semantic label result data."
+msgstr "A lekérdezésben kapott, a síkok rendeltetését jelző címkéket tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneSemanticLabelList.xml
+msgid "Object for storing the queries plane semantic label result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor kapott, a síkok rendeltetését jelző címkéket tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneSemanticLabelList.xml
+msgid "Uncategorized plane."
+msgstr "Besorolatlan sík."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneSemanticLabelList.xml
+msgid "Plane represents a floor."
+msgstr "A sík padlót jelöl."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneSemanticLabelList.xml
+msgid "Plane represents a wall."
+msgstr "A sík falat jelöl."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneSemanticLabelList.xml
+msgid "Plane represents a ceiling."
+msgstr "A sík mennyezetet jelöl."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPlaneSemanticLabelList.xml
+msgid "Plane represents the surface of a table."
+msgstr "A sík asztallapot jelöl."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPolygon2DList.xml
+msgid "Object for storing the queries polygon2d result data."
+msgstr "A lekérdezésben kapott 2D sokszögek adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPolygon2DList.xml
+msgid "Object for storing the queries 2D polygon result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor kapott 2D sokszögek adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPolygon2DList.xml
+msgid "Returns the transform for positioning our polygon for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás sokszögének elhelyezéséhez szükséges transzformációt."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentPolygon2DList.xml
+msgid "Returns the polygon vertices for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás sokszögének csúcspontjait."
+
+#: modules/openxr/doc_classes/OpenXRRenderModel.xml
+msgid "This node will display an OpenXR render model."
+msgstr "Csomópont egy OpenXR-megjelenítési modell kirajzolásához."
+
+#: modules/openxr/doc_classes/OpenXRRenderModel.xml
+msgid "This node will display an OpenXR render model by accessing the associated GLTF and processes all animation data (if supported by the XR runtime).\nRender models were introduced to allow showing the correct model for the controller (or other device) the user has in hand, since the OpenXR action map does not provide information about the hardware used by the user. Note that while the controller (or device) can be somewhat inferred by the bound action map profile, this is a dangerous approach as the user may be using hardware not known at time of development and OpenXR will simply simulate an available interaction profile."
+msgstr "Ez a csomópont a hozzá tartozó glTF-adatokból jelenít meg egy OpenXR-modellt, és az összes animációs adatot feldolgozza, ha az XR-futtatókörnyezet támogatja ezt.\nA megjelenítési modellek segítségével a felhasználó kezében lévő vezérlő vagy más eszköz tényleges modellje jeleníthető meg. Az OpenXR művelettérképe nem ad információt a használt hardverről. A hozzárendeléshez használt interakciós profilból lehet ugyan következtetni a vezérlőre vagy az eszközre, de ez bizonytalan, mert a felhasználó olyan hardvert is használhat, amely a fejlesztéskor még ismeretlen volt, az OpenXR pedig ilyenkor egy elérhető interakciós profilt utánoz."
+
+#: modules/openxr/doc_classes/OpenXRRenderModel.xml
+msgid "Returns the top level path related to this render model."
+msgstr "Visszaadja a megjelenítési modellhez tartozó legfelső szintű útvonalat."
+
+#: modules/openxr/doc_classes/OpenXRRenderModel.xml
+msgid "The render model RID for the render model to load, as returned by [method OpenXRRenderModelExtension.render_model_create] or [method OpenXRRenderModelExtension.render_model_get_all]."
+msgstr "A betöltendő megjelenítési modell RID azonosítója, amelyet a [method OpenXRRenderModelExtension.render_model_create] vagy a [method OpenXRRenderModelExtension.render_model_get_all] ad vissza."
+
+#: modules/openxr/doc_classes/OpenXRRenderModel.xml
+msgid "Emitted when the top level path of this render model has changed."
+msgstr "A jelzés akkor érkezik, amikor a megjelenítési modell legfelső szintű útvonala megváltozik."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "This class implements the OpenXR Render Model Extension."
+msgstr "Ez az osztály az OpenXR megjelenítési modelleket kezelő bővítményét valósítja meg."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "This class implements the OpenXR Render Model Extension, if enabled it will maintain a list of active render models and provides an interface to the render model data."
+msgstr "Ez az osztály az OpenXR megjelenítési modelleket kezelő bővítményét valósítja meg. Engedélyezve nyilvántartja az aktív modelleket, és hozzáférést ad az adataikhoz."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns [code]true[/code] if OpenXR's render model extension is supported and enabled.\n[b]Note:[/b] This only returns a valid value after OpenXR has been initialized."
+msgstr "[code]true[/code] értéket ad vissza, ha az OpenXR megjelenítési modelleket kezelő bővítménye támogatott és engedélyezve van.\n[b]Megjegyzés:[/b] A visszatérési érték csak az OpenXR inicializálása után érvényes."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Creates a render model object within OpenXR using a render model id.\n[b]Note:[/b] This function is exposed for dependent OpenXR extensions that provide render model ids to be used with the render model extension."
+msgstr "A megadott modellazonosító alapján létrehoz egy megjelenítési modellt az OpenXR-ben.\n[b]Megjegyzés:[/b] A metódust azok a függő OpenXR-bővítmények használhatják, amelyek modellazonosítókat adnak át a megjelenítési modelleket kezelő bővítménynek."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Destroys a render model object within OpenXR that was previously created with [method render_model_create].\n[b]Note:[/b] This function is exposed for dependent OpenXR extensions that provide render model ids to be used with the render model extension."
+msgstr "Törli az OpenXR-ben a [method render_model_create] metódussal korábban létrehozott megjelenítési modellt.\n[b]Megjegyzés:[/b] A metódust azok a függő OpenXR-bővítmények használhatják, amelyek modellazonosítókat adnak át a megjelenítési modelleket kezelő bővítménynek."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns an array of all currently active render models registered with this extension."
+msgstr "Tömbben adja vissza a bővítménynél regisztrált összes jelenleg aktív megjelenítési modellt."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns the number of animatable nodes this render model has."
+msgstr "Visszaadja a megjelenítési modell animálható csomópontjainak számát."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns the name of the given animatable node."
+msgstr "Visszaadja a megadott animálható csomópont nevét."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns the current local transform for an animatable node. This is updated every frame."
+msgstr "Visszaadja az animálható csomópont aktuális helyi transzformációját. Az érték minden képkockánál frissül."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns the tracking confidence of the tracking data for the render model."
+msgstr "Visszaadja a megjelenítési modell követési adatainak megbízhatósági szintjét."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns the root transform of a render model. This is the tracked position relative to our [XROrigin3D] node."
+msgstr "Visszaadja a megjelenítési modell gyökértranszformációját, vagyis a modell követett pózát az [XROrigin3D] csomóponthoz viszonyítva."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns [code]true[/code] if this animatable node should be visible."
+msgstr "[code]true[/code] értéket ad vissza, ha az animálható csomópontot meg kell jeleníteni."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns an instance of a subscene that contains all [MeshInstance3D] nodes that allow you to visualize the render model."
+msgstr "A megjelenítési modell kirajzolásához szükséges összes [MeshInstance3D] csomópontot tartalmazó aljelenet egy példányát adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Emitted when a new render model is added."
+msgstr "A jelzés akkor érkezik, amikor új megjelenítési modell kerül a nyilvántartásba."
