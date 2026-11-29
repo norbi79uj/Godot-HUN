@@ -1,0 +1,43 @@
+name: Correct PR 198 snapshot translation (one time)
+on:
+  push:
+    branches:
+      - i18n/f1-openxr-terbeli-kovetes-20261129
+    paths:
+      - .github/workflows/fix-pr198-snapshot-once.yml
+permissions:
+  contents: write
+jobs:
+  fix-one-line:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: i18n/f1-openxr-terbeli-kovetes-20261129
+          persist-credentials: true
+      - name: Apply exactly one verified translation correction
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("forditas/Godot_4_7_2_hu_osszevont_munkavaltozat.po")
+          original = p.read_bytes()
+          old = 'msgstr "Pillanatképet készít a megadott entitásokról. A metódus szinkron módon fut, és közvetlenül visszaadja a pillanatképet."'.encode("utf-8")
+          new = 'msgstr "Korlátozott számú entitásról készít pillanatképet. A metódus szinkron módon működik, és azonnal visszaadja a pillanatképet."'.encode("utf-8")
+          assert original.count(old) == 1, "Expected exact source line once"
+          assert original.count(new) == 0, "Correction must not already exist"
+          updated = original.replace(old, new)
+          assert original.count(b'\nmsgid "') == updated.count(b'\nmsgid "')
+          assert original.count(b'\nmsgstr "') == updated.count(b'\nmsgstr "')
+          assert updated.count(b'\nmsgstr "') == 14056
+          assert len(updated) - len(original) == len(new) - len(old)
+          p.write_bytes(updated)
+          Path(".github/workflows/fix-pr198-snapshot-once.yml").unlink()
+          PY
+          git diff --check
+          git diff --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add forditas/Godot_4_7_2_hu_osszevont_munkavaltozat.po .github/workflows/fix-pr198-snapshot-once.yml
+          git commit -m "docs(i18n): fix synchronous OpenXR snapshot entity count"
+          git push origin HEAD:i18n/f1-openxr-terbeli-kovetes-20261129
