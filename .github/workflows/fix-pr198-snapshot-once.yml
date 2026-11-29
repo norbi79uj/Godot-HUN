@@ -5,6 +5,12 @@ on:
       - i18n/f1-openxr-terbeli-kovetes-20261129
     paths:
       - .github/workflows/fix-pr198-snapshot-once.yml
+  pull_request:
+    types: [synchronize]
+    branches:
+      - i18n/f1-openxr-api-bovitmenyek-20261129
+    paths:
+      - .github/workflows/fix-pr198-snapshot-once.yml
 permissions:
   contents: write
 jobs:
