@@ -69566,3 +69566,203 @@ msgstr "A megjelenítési modell kirajzolásához szükséges összes [MeshInsta
 #: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
 msgid "Emitted when a new render model is added."
 msgstr "A jelzés akkor érkezik, amikor új megjelenítési modell kerül a nyilvántartásba."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns a list of active subaction paths for this [param render_model].\n[b]Note:[/b] If different devices are bound to your actions than available in suggested interaction bindings, this information shows paths related to the interaction bindings being mimicked by that device."
+msgstr "Az adott [param render_model] aktív alműveleti útvonalait adja vissza.\n[b]Megjegyzés:[/b] Ha az OpenXR a javasolt interakciós hozzárendelésekben szereplő eszközöktől eltérő eszközt rendel a műveletekhez, a visszaadott útvonalak az eszköz által utánzott interakciós hozzárendelésekhez tartoznak."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Returns the top level path associated with this [param render_model]. If provided this identifies whether the render model is associated with the player's hands or other body part."
+msgstr "Visszaadja az adott [param render_model] legfelső szintű útvonalát. Ha van ilyen útvonal, az jelzi, hogy a megjelenítési modell a játékos kezéhez vagy más testrészéhez tartozik-e."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Emitted when a render model is removed."
+msgstr "A jelzés akkor érkezik, amikor eltávolítanak egy megjelenítési modellt."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelExtension.xml
+msgid "Emitted when the top level path associated with a render model changed."
+msgstr "A jelzés akkor érkezik, amikor megváltozik egy megjelenítési modellhez tartozó legfelső szintű útvonal."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "Helper node that will automatically manage displaying render models."
+msgstr "Segédcsomópont a megjelenítési modellek kirajzolásának automatikus kezeléséhez."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "This helper node will automatically manage displaying render models. It will create new [OpenXRRenderModel] nodes as controllers and other hand held devices are detected, and remove those nodes when they are deactivated.\n[b]Note:[/b] If you want more control over this logic you can alternatively call [method OpenXRRenderModelExtension.render_model_get_all] to obtain a list of active render model ids and create [OpenXRRenderModel] instances for each render model id provided."
+msgstr "Ez a segédcsomópont automatikusan kezeli a megjelenítési modelleket. Amikor vezérlőt vagy más kézben tartott eszközt észlel, létrehoz hozzá egy [OpenXRRenderModel] csomópontot. Az eszköz inaktívvá válásakor eltávolítja a csomópontot.\n[b]Megjegyzés:[/b] A modelleket magad is kezelheted. A [method OpenXRRenderModelExtension.render_model_get_all] visszaadja az aktív modellek azonosítóit, és mindegyikhez létrehozhatsz egy [OpenXRRenderModel] példányt."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "Position render models local to this pose (this will adjust the position of the render models container node)."
+msgstr "A megjelenítési modelleket a megadott pózhoz viszonyítva helyezi el. Ehhez a modelleket tartalmazó csomópont transzformációját igazítja a pózhoz."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "Limits render models to the specified tracker. Include: 0 = All render models, 1 = Render models not related to a tracker, 2 = Render models related to the left hand tracker, 3 = Render models related to the right hand tracker."
+msgstr "A megjelenítési modellek szűrése követő szerint. A 0 az összes modellt, az 1 a követőhöz nem kapcsolódó modelleket, a 2 a bal kéz követőjéhez, a 3 pedig a jobb kéz követőjéhez kapcsolódó modelleket jeleníti meg."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "All active render models are shown regardless of what tracker they relate to."
+msgstr "Minden aktív megjelenítési modell látható, függetlenül attól, melyik követőhöz tartozik."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "Only active render models are shown that are not related to any tracker we manage."
+msgstr "Csak azok az aktív megjelenítési modellek láthatók, amelyekhez nem tartozik követő."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "Only active render models are shown that are related to the left hand tracker."
+msgstr "Csak a bal kéz követőjéhez tartozó aktív megjelenítési modellek láthatók."
+
+#: modules/openxr/doc_classes/OpenXRRenderModelManager.xml
+msgid "Only active render models are shown that are related to the right hand tracker."
+msgstr "Csak a jobb kéz követőjéhez tartozó aktív megjelenítési modellek láthatók."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Node supporting hand and finger tracking in OpenXR."
+msgstr "Csomópont az OpenXR kéz- és ujjkövetéséhez."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "This node enables OpenXR's hand tracking functionality. The node should be a child node of an [XROrigin3D] node, tracking will update its position to the player's tracked hand Palm joint location (the center of the middle finger's metacarpal bone). This node also updates the skeleton of a properly skinned hand or avatar model.\nIf the skeleton is a hand (one of the hand bones is the root node of the skeleton), then the skeleton will be placed relative to the hand palm location and the hand mesh and skeleton should be children of the OpenXRHand node.\nIf the hand bones are part of a full skeleton, then the root of the hand will keep its location with the assumption that IK is used to position the hand and arm.\nBy default the skeleton hand bones are repositioned to match the size of the tracked hand. To preserve the modeled bone sizes change [member bone_update] to apply rotation only."
+msgstr "Ez a csomópont az OpenXR kézkövetési funkcióját használja. Egy [XROrigin3D] csomópont gyermekeként helyezd el. Követéskor a csomópont a játékos tenyerének követett pontjához kerül, a középső ujj kézközépcsontjának közepére. A csomópont a megfelelően súlyozott kéz- vagy avatármodell csontvázát is frissíti.\nHa a csontváz csak a kezet tartalmazza, és az egyik kézcsont a gyökércsont, a csontváz a tenyérhez viszonyítva helyezkedik el. A kéz hálója és a csontváz az OpenXRHand csomópont gyermekei legyenek.\nHa a kézcsontok egy teljes csontvázhoz tartoznak, a kéz gyökércsontja a helyén marad. A kéz és a kar elhelyezéséről ilyenkor az inverz kinematika gondoskodhat.\nAlapértelmezésben a kézcsontok helyzete a követett kéz méretéhez igazodik. A modellezett csontméretek megtartásához állítsd a [member bone_update] tulajdonságot csak forgatást alkalmazó módra."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Specify the type of updates to perform on the bone."
+msgstr "Megadja, hogyan frissüljenek a csontok."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Specifies whether this node tracks the left or right hand of the player."
+msgstr "Megadja, hogy a csomópont a játékos bal vagy jobb kezét kövesse."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Set a [Skeleton3D] node for which the pose positions will be updated."
+msgstr "Itt add meg azt a [Skeleton3D] csomópontot, amelynek csontpózait frissíteni kell."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Set the motion range (if supported) limiting the hand motion."
+msgstr "Megadja a kéz mozgástartományát, ha a futtatókörnyezet támogatja ezt a beállítást."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Set the type of skeleton rig the [member hand_skeleton] is compliant with."
+msgstr "Megadja, milyen csontvázszerkezetet használ a [member hand_skeleton]."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Tracking the player's left hand."
+msgstr "A játékos bal kezét követi."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Tracking the player's right hand."
+msgstr "A játékos jobb kezét követi."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Maximum supported hands."
+msgstr "A követhető kezek maximális száma."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Maximum supported motion ranges."
+msgstr "A kézmozgástartomány-értékek felső határa."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "An OpenXR compliant skeleton."
+msgstr "Az OpenXR-nek megfelelő csontváz."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "A [SkeletonProfileHumanoid] compliant skeleton."
+msgstr "A [SkeletonProfileHumanoid] profilnak megfelelő csontváz."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "The skeletons bones are fully updated (both position and rotation) to match the tracked bones."
+msgstr "A csontváz csontjainak helyzete és forgatása is a követett csontokhoz igazodik."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "The skeletons bones are only rotated to align with the tracked bones, preserving bone length."
+msgstr "A csontváz csontjainak csak a forgatása igazodik a követett csontokhoz. A csontok hossza változatlan marad."
+
+#: modules/openxr/doc_classes/OpenXRHand.xml
+msgid "Maximum supported bone update mode."
+msgstr "A csontfrissítési módok felső határértéke."
+
+#: modules/openxr/doc_classes/OpenXRFutureExtension.xml
+msgid "The OpenXR Future extension allows for asynchronous APIs to be used."
+msgstr "Az OpenXR Future bővítmény aszinkron API-k használatát teszi lehetővé."
+
+#: modules/openxr/doc_classes/OpenXRFutureExtension.xml
+msgid "This is a support extension in OpenXR that allows other OpenXR extensions to start asynchronous functions and get a callback after this function finishes. It is not intended for consumption within GDScript but can be accessed from GDExtension."
+msgstr "Ez az OpenXR segédbővítmény lehetővé teszi, hogy más OpenXR-bővítmények aszinkron műveleteket indítsanak, és a művelet befejezésekor visszahívást kapjanak. A bővítmény GDExtensionből érhető el, GDScriptben való használatra nem szánták."
+
+#: modules/openxr/doc_classes/OpenXRFutureExtension.xml
+msgid "Returns [code]true[/code] if futures are available in the OpenXR runtime used. This function will only return a usable result after OpenXR has been initialized."
+msgstr "[code]true[/code] értéket ad vissza, ha a használt OpenXR-futtatókörnyezet támogatja a Future bővítményt. A metódus eredménye csak az OpenXR inicializálása után érvényes."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "Result object tracking the asynchronous result of an OpenXR Future object."
+msgstr "Egy OpenXR Future művelet aszinkron eredményét követő objektum."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "Result object tracking the asynchronous result of an OpenXR Future object, you can use this object to track the result status."
+msgstr "Ez az objektum egy OpenXR Future művelet aszinkron eredményét követi. Az objektumon keresztül lekérdezhető a művelet állapota."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "Return the [code]XrFutureEXT[/code] value this result relates to."
+msgstr "Visszaadja az eredményhez tartozó [code]XrFutureEXT[/code] értéket."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "Returns the result value of our asynchronous function (if set by the extension). The type of this result value depends on the function being called. Consult the documentation of the relevant function."
+msgstr "Visszaadja az aszinkron művelet eredményét, ha a bővítmény beállította. Az eredmény típusa a meghívott függvénytől függ. A részleteket az adott függvény dokumentációja ismerteti."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "Returns the status of this result."
+msgstr "Visszaadja az eredményobjektum állapotát."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "Stores the result value we expose to the user.\n[b]Note:[/b] This method should only be called by an OpenXR extension that implements an asynchronous function."
+msgstr "Elmenti a felhasználó számára elérhető eredményértéket.\n[b]Megjegyzés:[/b] Ezt a metódust csak az aszinkron műveletet megvalósító OpenXR-bővítmény hívja meg."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "Emitted when the asynchronous function is finished or has been cancelled."
+msgstr "A jelzés akkor érkezik, ha az aszinkron művelet befejeződik vagy megszakított állapotba kerül."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "The asynchronous function is running."
+msgstr "Az aszinkron művelet folyamatban van."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "The asynchronous function has finished."
+msgstr "Az aszinkron művelet befejeződött."
+
+#: modules/openxr/doc_classes/OpenXRFutureResult.xml
+msgid "The asynchronous function has been cancelled."
+msgstr "Az aszinkron művelet megszakított állapotban van."
+
+#: modules/openxr/doc_classes/OpenXRStructureBase.xml
+msgid "Object for storing OpenXR structure data."
+msgstr "OpenXR-adatstruktúrák tárolására szolgáló objektum."
+
+#: modules/openxr/doc_classes/OpenXRStructureBase.xml
+msgid "Object for storing OpenXR structure data that is passed when calling into OpenXR APIs."
+msgstr "Az OpenXR API-hívásoknak átadott adatstruktúrákat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRStructureBase.xml
+msgid "Returns the structure type (OpenXR [code]XrStructureType[/code]) used for this structure."
+msgstr "Visszaadja a struktúra OpenXR [code]XrStructureType[/code] típusértékét."
+
+#: modules/openxr/doc_classes/OpenXRStructureBase.xml
+msgid "Setting another structure object here chains these structures together to extend the API functionality. Consult the OpenXR documentation for which structures can be used with a given API call."
+msgstr "Itt megadhatsz egy további struktúraobjektumot, amely a lánchoz kapcsolódva kiegészíti az API működését. Az OpenXR dokumentációja ismerteti, mely struktúrákat lehet egy adott API-hívásnál használni."
+
+#: modules/openxr/doc_classes/OpenXRAPIExtension.xml
+msgid "Returns [code]true[/code] if OpenXR is initialized for rendering with an XR viewport."
+msgstr "[code]true[/code] értéket ad vissza, ha az OpenXR inicializálása megtörtént az XR-nézetablakba történő rendereléshez."
+
+#: modules/openxr/doc_classes/OpenXRAPIExtension.xml
+msgid "Returns [code]true[/code] if OpenXR is running ([url=https://registry.khronos.org/OpenXR/specs/1.0/man/html/xrBeginSession.html]xrBeginSession[/url] was successfully called and the swapchains were created)."
+msgstr "[code]true[/code] értéket ad vissza, ha az OpenXR fut, vagyis az [url=https://registry.khronos.org/OpenXR/specs/1.0/man/html/xrBeginSession.html]xrBeginSession[/url] hívás sikerült, és a képcsereláncok létrejöttek."
+
+#: modules/openxr/doc_classes/OpenXRAPIExtension.xml
+msgid "Registers the given extension as modifying [code]XrCompositionLayerProjection[/code] via the [method OpenXRExtensionWrapper._set_projection_layer_and_get_next_pointer] virtual method.\n[b]Note:[/b] This cannot be called after the OpenXR session has started. However, it can be called in [method OpenXRExtensionWrapper._on_session_created]."
+msgstr "Regisztrálja a megadott bővítményt, hogy az az [method OpenXRExtensionWrapper._set_projection_layer_and_get_next_pointer] virtuális metódussal módosíthassa az [code]XrCompositionLayerProjection[/code] struktúrát.\n[b]Megjegyzés:[/b] Az OpenXR-munkamenet elindulása után ez a metódus már nem hívható meg. Az [method OpenXRExtensionWrapper._on_session_created] metódusból meghívható."
+
+#: modules/openxr/doc_classes/OpenXRAPIExtension.xml
+msgid "Sets the reference space used by OpenXR to the given [url=https://registry.khronos.org/OpenXR/specs/1.0/man/html/XrSpace.html]XrSpace[/url] (cast to a [code]void *[/code])."
+msgstr "Az OpenXR referenciaterét a megadott [url=https://registry.khronos.org/OpenXR/specs/1.0/man/html/XrSpace.html]XrSpace[/url] értékre állítja, amelyet [code]void *[/code] típusra alakítva kell átadni."
+
+#: modules/openxr/doc_classes/OpenXRAPIExtension.xml
+msgid "Unregisters the given extension as modifying [code]XrCompositionLayerProjection[/code].\n[b]Note:[/b] This cannot be called while the OpenXR session is still running."
+msgstr "Törli a megadott bővítmény regisztrációját az [code]XrCompositionLayerProjection[/code] struktúrát módosító bővítmények közül.\n[b]Megjegyzés:[/b] A metódus az OpenXR-munkamenet futása közben nem hívható meg."
