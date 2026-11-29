@@ -68966,3 +68966,203 @@ msgstr "A követőhöz tartozó térbeli entitás."
 #: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
 msgid "The spatial tracking state for this tracker."
 msgstr "A követő térbeli követésének állapota."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Emitted when the next-chain changes, from either [method add_next] or [method remove_next]."
+msgstr "A next-lánc változásakor váltódik ki, akár az [method add_next], akár az [method remove_next] módosította a láncot."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Tracking is currently paused."
+msgstr "A követés jelenleg szünetel."
+
+#: modules/openxr/doc_classes/OpenXRSpatialQueryResultData.xml
+msgid "Object for storing the main query result data."
+msgstr "A lekérdezés fő eredményadatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialQueryResultData.xml
+msgid "Object for storing the main query result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]. This must always be the first component requested."
+msgstr "Az [method OpenXRSpatialEntityExtension.query_snapshot] hívás fő eredményadatait tárolja. A kért komponensek közül mindig ennek kell az elsőnek lennie."
+
+#: modules/openxr/doc_classes/OpenXRSpatialQueryResultData.xml
+msgid "Returns the number of entities that were retrieved."
+msgstr "Visszaadja a lekért entitások számát."
+
+#: modules/openxr/doc_classes/OpenXRSpatialQueryResultData.xml
+msgid "Returns the entity id ([code]XrSpatialEntityIdEXT[/code]) for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] sorszámú entitás [code]XrSpatialEntityIdEXT[/code] azonosítóját."
+
+#: modules/openxr/doc_classes/OpenXRSpatialQueryResultData.xml
+msgid "Returns the entity state for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] sorszámú entitás állapotát."
+
+#: modules/openxr/doc_classes/OpenXRSpatialPlaneTrackingCapability.xml
+msgid "Implementation for handling spatial entity plane tracking logic."
+msgstr "A térbeli entitások síkkövetését megvalósító osztály."
+
+#: modules/openxr/doc_classes/OpenXRSpatialPlaneTrackingCapability.xml
+msgid "This class handles the OpenXR plane tracking spatial entity extension."
+msgstr "Az osztály az OpenXR térbeli entitásokhoz tartozó síkkövetési bővítményét kezeli."
+
+#: modules/openxr/doc_classes/OpenXRSpatialPlaneTrackingCapability.xml
+msgid "Returns [code]true[/code] if plane tracking is supported by the current device."
+msgstr "[code]true[/code] értéket ad vissza, ha az aktuális eszköz támogatja a síkkövetést."
+
+#: modules/openxr/doc_classes/OpenXRSpatialPlaneTrackingCapability.xml
+msgid "Calls [method OpenXRSpatialEntityExtension.discover_spatial_entities] and [method OpenXRSpatialEntityExtension.query_snapshot] with the plane entities associated with [param spatial_context].\n[param component_data] are the [OpenXRSpatialComponentData]s to discover for this plane capability.\nIf [param next_snapshot_create] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.discover_spatial_entities].\nIf [param next_snapshot_query] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.query_snapshot].\n[param user_callback], when non-null, is called with two parameters usually twice. The first parameter is the [RID] of the discovery snapshot and the second parameter is a boolean where [code]false[/code] indicates the discovery snapshot is about to be processed, and [code]true[/code] indicates the discovery snapshot has been processed and [param component_data] has valid data. The second call is skipped if an error was encountered.\nThe returned [OpenXRFutureResult] is identical to the return from [method OpenXRSpatialEntityExtension.discover_spatial_entities]."
+msgstr "Az [method OpenXRSpatialEntityExtension.discover_spatial_entities] és az [method OpenXRSpatialEntityExtension.query_snapshot] metódust használja a [param spatial_context] térbeli környezet síkjaihoz.\nA [param component_data] a felderítendő [OpenXRSpatialComponentData] komponensadatokat tartalmazza.\nA megadott [param next_snapshot_create] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.discover_spatial_entities] metódusnak.\nA megadott [param next_snapshot_query] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.query_snapshot] metódusnak.\nHa megadtad, a [param user_callback] általában kétszer fut le két argumentummal. Az első a felderítési pillanatkép [RID] azonosítója. A második logikai érték. A [code]false[/code] azt jelzi, hogy a feldolgozás hamarosan kezdődik, a [code]true[/code] pedig azt, hogy befejeződött, és a [param component_data] már érvényes adatokat tartalmaz. Hiba esetén a második hívás elmarad.\nUgyanazt az [OpenXRFutureResult] objektumot adja vissza, mint az [method OpenXRSpatialEntityExtension.discover_spatial_entities]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "Implementation for handling spatial entity marker tracking logic."
+msgstr "A térbeli entitások jelölőkövetését megvalósító osztály."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "This class handles the OpenXR marker tracking spatial entity extension."
+msgstr "Az osztály az OpenXR térbeli entitásokhoz tartozó jelölőkövetési bővítményét kezeli."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "Calls [method OpenXRSpatialEntityExtension.update_spatial_entities] and [method OpenXRSpatialEntityExtension.query_snapshot] with the marker entities associated with [param spatial_context].\n[param component_data] are the [OpenXRSpatialComponentData]s to update for this marker capability.\nIf [param next_snapshot_create] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.update_spatial_entities].\nIf [param next_snapshot_query] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "Az [method OpenXRSpatialEntityExtension.update_spatial_entities] és az [method OpenXRSpatialEntityExtension.query_snapshot] metódust hívja meg a [param spatial_context] térbeli környezet jelölőire.\nA [param component_data] a jelölőkövetéshez frissítendő [OpenXRSpatialComponentData] komponensadatokat tartalmazza.\nA megadott [param next_snapshot_create] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.update_spatial_entities] metódusnak.\nA megadott [param next_snapshot_query] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.query_snapshot] metódusnak."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "Returns [code]true[/code] if April tag marker tracking is supported by the current device."
+msgstr "[code]true[/code] értéket ad vissza, ha az aktuális eszköz támogatja az AprilTag-jelölők követését."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "Returns [code]true[/code] if Aruco marker tracking is supported by the current device."
+msgstr "[code]true[/code] értéket ad vissza, ha az aktuális eszköz támogatja az ArUco-jelölők követését."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "Returns [code]true[/code] if micro QR code marker tracking is supported by the current device."
+msgstr "[code]true[/code] értéket ad vissza, ha az aktuális eszköz támogatja a Micro QR-kódok követését."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "Returns [code]true[/code] if QR code marker tracking is supported by the current device."
+msgstr "[code]true[/code] értéket ad vissza, ha az aktuális eszköz támogatja a QR-kódok követését."
+
+#: modules/openxr/doc_classes/OpenXRSpatialMarkerTrackingCapability.xml
+msgid "Calls [method OpenXRSpatialEntityExtension.discover_spatial_entities] and [method OpenXRSpatialEntityExtension.query_snapshot] with the marker entities associated with [param spatial_context].\n[param component_data] are the [OpenXRSpatialComponentData]s to discover for this marker capability.\nIf [param next_snapshot_create] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.discover_spatial_entities].\nIf [param next_snapshot_query] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.query_snapshot].\n[param user_callback], when non-null, is called with two parameters usually twice. The first parameter is the [RID] of the discovery snapshot and the second parameter is a boolean where [code]false[/code] indicates the discovery snapshot is about to be processed, and [code]true[/code] indicates the discovery snapshot has been processed and [param component_data] has valid data. The second call is skipped if an error was encountered.\nThe returned [OpenXRFutureResult] is identical to the return from [method OpenXRSpatialEntityExtension.discover_spatial_entities]."
+msgstr "Az [method OpenXRSpatialEntityExtension.discover_spatial_entities] és az [method OpenXRSpatialEntityExtension.query_snapshot] metódust használja a [param spatial_context] térbeli környezet jelölőihez.\nA [param component_data] a felderítendő [OpenXRSpatialComponentData] komponensadatokat tartalmazza.\nA megadott [param next_snapshot_create] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.discover_spatial_entities] metódusnak.\nA megadott [param next_snapshot_query] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.query_snapshot] metódusnak.\nHa megadtad, a [param user_callback] általában kétszer fut le két argumentummal. Az első a felderítési pillanatkép [RID] azonosítója. A második logikai érték. A [code]false[/code] azt jelzi, hogy a feldolgozás hamarosan kezdődik, a [code]true[/code] pedig azt, hogy befejeződött, és a [param component_data] már érvényes adatokat tartalmaz. Hiba esetén a második hívás elmarad.\nUgyanazt az [OpenXRFutureResult] objektumot adja vissza, mint az [method OpenXRSpatialEntityExtension.discover_spatial_entities]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Implementation for handling spatial entity anchor logic."
+msgstr "A térbeli entitások horgonykezelését megvalósító osztály."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "This is an internal class that handles the OpenXR anchor spatial entity extension."
+msgstr "Belső osztály az OpenXR térbeli horgonybővítményének kezeléséhez."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Calls [method create_persistence_context] with a configuration that likely works with the XR runtime.\n[param user_callback] is called when the context is created."
+msgstr "Meghívja a [method create_persistence_context] metódust egy olyan beállítással, amely várhatóan működik az XR-futtatókörnyezetben.\nA [param user_callback] a környezet létrehozásakor fut le."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Creates a new anchor that will be tracked by the XR runtime. The [param transform] should be a transform in the local space of your [XROrigin3D] node. If [param spatial_context] is not specified the default will be used, this requires [member ProjectSettings.xr/openxr/extensions/spatial_entity/enable_builtin_anchor_detection] to be set. The returned tracker will track the location in case our reference space changes.\n[param next] must be a valid next object for the [code]XrSpatialAnchorCreateInfoEXT[/code] chain."
+msgstr "Új horgonyt hoz létre, amelyet az XR-futtatókörnyezet követni fog. A [param transform] értékét az [XROrigin3D] csomópont helyi koordinátarendszerében kell megadni. Ha nem adsz meg [param spatial_context] értéket, a metódus az alapértelmezett környezetet használja. Ehhez engedélyezni kell a [member ProjectSettings.xr/openxr/extensions/spatial_entity/enable_builtin_anchor_detection] beállítást. A visszaadott követő a referenciatér változásakor is követi a horgony helyét.\nHa megadod a [param next] paramétert, érvényes objektum legyen a [code]XrSpatialAnchorCreateInfoEXT[/code] next-láncához."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Creates a new persistence context for storing persistent data.\n[b]Note:[/b] This is an asynchronous method and returns an [OpenXRFutureResult] object with which to track the status, discarding this object will not cancel the creation process. On success [param user_callback] will be called if specified. The result value for this function is the [RID] for our persistence context."
+msgstr "Új tárolási környezetet hoz létre a tartós adatokhoz.\n[b]Megjegyzés:[/b] Ez aszinkron metódus. A visszaadott [OpenXRFutureResult] objektummal követhető a művelet állapota. Az objektum elengedése nem szakítja meg a létrehozást. Siker esetén a metódus meghívja a [param user_callback] visszahívást, ha megadtad. A művelet eredménye a tárolási környezet [RID] azonosítója."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Calls [method OpenXRSpatialEntityExtension.update_spatial_entities] and [method OpenXRSpatialEntityExtension.query_snapshot] with the anchor entities associated with [param spatial_context].\n[param component_data] are the [OpenXRSpatialComponentData]s to update for this anchor capability.\nIf [param next_snapshot_create] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.update_spatial_entities].\nIf [param next_snapshot_query] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "Az [method OpenXRSpatialEntityExtension.update_spatial_entities] és az [method OpenXRSpatialEntityExtension.query_snapshot] metódust hívja meg a [param spatial_context] térbeli környezet horgonyaira.\nA [param component_data] a horgonykövetéshez frissítendő [OpenXRSpatialComponentData] komponensadatokat tartalmazza.\nA megadott [param next_snapshot_create] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.update_spatial_entities] metódusnak.\nA megadott [param next_snapshot_query] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.query_snapshot] metódusnak."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Frees a persistence context previously created with [method create_persistence_context]."
+msgstr "Felszabadítja a [method create_persistence_context] metódussal létrehozott tárolási környezetet."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Returns the internal handle for this persistence context.\n[b]Note:[/b] For GDExtension implementations."
+msgstr "Visszaadja a tárolási környezet belső fogantyúját.\n[b]Megjegyzés:[/b] GDExtension-megvalósításokhoz készült."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Returns [code]true[/code] if this persistence scope is supported by our spatial anchor capability.\n[b]Note:[/b] Only valid after an OpenXR instance has been created."
+msgstr "[code]true[/code] értéket ad vissza, ha a térbeli horgonyok kezelésére szolgáló képesség támogatja ezt a tárolási hatókört.\n[b]Megjegyzés:[/b] Az érték csak az OpenXR-példány létrehozása után érvényes."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Returns [code]true[/code] if spatial anchors are supported by the hardware. Only returns a valid value after OpenXR has been initialized."
+msgstr "[code]true[/code] értéket ad vissza, ha a hardver támogatja a térbeli horgonyokat. Az érték csak az OpenXR inicializálása után érvényes."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Returns [code]true[/code] if persistent spatial anchors are supported by the hardware. Only returns a valid value after OpenXR has been initialized."
+msgstr "[code]true[/code] értéket ad vissza, ha a hardver támogatja a tartós térbeli horgonyokat. Az érték csak az OpenXR inicializálása után érvényes."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Remove an anchor previously created with [method create_new_anchor]. If this anchor was persistent you must first call [method unpersist_anchor] and await its callback."
+msgstr "Eltávolít egy [method create_new_anchor] metódussal korábban létrehozott horgonyt. Tartós horgony esetén előbb hívd meg az [method unpersist_anchor] metódust, és várd meg a visszahívását."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Calls [method OpenXRSpatialEntityExtension.discover_spatial_entities] and [method OpenXRSpatialEntityExtension.query_snapshot] with the anchor entities associated with [param spatial_context].\n[param component_data] are the [OpenXRSpatialComponentData]s to discover for this anchor capability.\nIf [param next_snapshot_create] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.discover_spatial_entities].\nIf [param next_snapshot_query] is non-null, then pass this to the [code]next[/code] parameter in [method OpenXRSpatialEntityExtension.query_snapshot].\n[param user_callback], when non-null, is called with two parameters usually twice. The first parameter is the [RID] of the discovery snapshot and the second parameter is a boolean where [code]false[/code] indicates the discovery snapshot is about to be processed, and [code]true[/code] indicates the discovery snapshot has been processed and [param component_data] has valid data. The second call is skipped if an error was encountered.\nThe returned [OpenXRFutureResult] is identical to the return from [method OpenXRSpatialEntityExtension.discover_spatial_entities]."
+msgstr "Az [method OpenXRSpatialEntityExtension.discover_spatial_entities] és az [method OpenXRSpatialEntityExtension.query_snapshot] metódust használja a [param spatial_context] térbeli környezet horgonyaihoz.\nA [param component_data] a felderítendő [OpenXRSpatialComponentData] komponensadatokat tartalmazza.\nA megadott [param next_snapshot_create] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.discover_spatial_entities] metódusnak.\nA megadott [param next_snapshot_query] értéket [code]next[/code] paraméterként adja át az [method OpenXRSpatialEntityExtension.query_snapshot] metódusnak.\nHa megadtad, a [param user_callback] általában kétszer fut le két argumentummal. Az első a felderítési pillanatkép [RID] azonosítója. A második logikai érték. A [code]false[/code] azt jelzi, hogy a feldolgozás hamarosan kezdődik, a [code]true[/code] pedig azt, hogy befejeződött, és a [param component_data] már érvényes adatokat tartalmaz. Hiba esetén a második hívás elmarad.\nUgyanazt az [OpenXRFutureResult] objektumot adja vissza, mint az [method OpenXRSpatialEntityExtension.discover_spatial_entities]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Provides the application with read-only access (i.e. application cannot modify this scope) to spatial entities persisted and managed by the system. The application can use the UUID in the persistence component for this scope to correlate entities across spatial contexts and device reboots."
+msgstr "Csak olvasható hozzáférést ad az alkalmazásnak a rendszer által tárolt és kezelt térbeli entitásokhoz. Az ebben a hatókörben lévő tárolási komponens UUID-ja alapján az alkalmazás különböző térbeli környezetek között, illetve újraindítás után is azonosíthatja ugyanazt az entitást."
+
+#: modules/openxr/doc_classes/OpenXRSpatialAnchorCapability.xml
+msgid "Persistence operations and data access is limited to spatial anchors, on the same device, for the same user and same app (using [method persist_anchor] and [method unpersist_anchor] functions)"
+msgstr "A tárolási műveletek és az adathozzáférés ugyanazon eszköz, felhasználó és alkalmazás térbeli horgonyaira korlátozódnak. A műveletekhez az [method persist_anchor] és az [method unpersist_anchor] metódus használható."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAnchor.xml
+msgid "Configuration header for spatial anchors."
+msgstr "A térbeli horgonyok beállítási fejléce."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAnchor.xml
+msgid "Configuration header for spatial anchors. Pass this to [method OpenXRSpatialEntityExtension.create_spatial_context] to create a spatial context with spatial anchor capabilities."
+msgstr "A térbeli horgonyok beállítási fejléce. Add át az [method OpenXRSpatialEntityExtension.create_spatial_context] metódusnak, ha térbeli horgonyokat kezelő környezetet szeretnél létrehozni."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAnchor.xml
+msgid "Returns the components enabled by this configuration.\n[b]Note:[/b] Only valid after this configuration was used to create a spatial context."
+msgstr "Visszaadja a beállításban engedélyezett komponenseket.\n[b]Megjegyzés:[/b] Az eredmény csak akkor érvényes, ha ezzel a beállítással már létrehoztál egy térbeli környezetet."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAprilTag.xml
+msgid "Configuration header for April tag markers."
+msgstr "Az AprilTag-jelölők beállítási fejléce."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAprilTag.xml
+msgid "Configuration header for April tag markers. Pass this to [method OpenXRSpatialEntityExtension.create_spatial_context] to create a spatial context that can detect April tags."
+msgstr "Az AprilTag-jelölők beállítási fejléce. Add át az [method OpenXRSpatialEntityExtension.create_spatial_context] metódusnak, ha AprilTag-jelölőket felismerő térbeli környezetet szeretnél létrehozni."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAprilTag.xml
+msgid "Dictionary to use to decode April tags.\n[b]Note:[/b] Must be set before using this configuration to create a spatial context."
+msgstr "Az AprilTag-jelölők dekódolásához használt szótár.\n[b]Megjegyzés:[/b] A beállítás használata előtt add meg az értékét, még a térbeli környezet létrehozása előtt."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAprilTag.xml
+msgid "4 by 4 bits, minimum Hamming distance between any two codes = 5, 30 codes."
+msgstr "4×4 bit, két különböző kód legkisebb Hamming-távolsága 5. A szótár 30 kódot tartalmaz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAprilTag.xml
+msgid "5 by 5 bits, minimum Hamming distance between any two codes = 9, 35 codes."
+msgstr "5×5 bit, két különböző kód legkisebb Hamming-távolsága 9. A szótár 35 kódot tartalmaz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAprilTag.xml
+msgid "6 by 6 bits, minimum Hamming distance between any two codes = 10, 2320 codes."
+msgstr "6×6 bit, két különböző kód legkisebb Hamming-távolsága 10. A szótár 2320 kódot tartalmaz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAprilTag.xml
+msgid "6 by 6 bits, minimum Hamming distance between any two codes = 11, 587 codes."
+msgstr "6×6 bit, két különböző kód legkisebb Hamming-távolsága 11. A szótár 587 kódot tartalmaz."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAruco.xml
+msgid "Configuration header for Aruco markers."
+msgstr "Az ArUco-jelölők beállítási fejléce."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAruco.xml
+msgid "Configuration header for Aruco markers. Pass this to [method OpenXRSpatialEntityExtension.create_spatial_context] to create a spatial context that can detect Aruco markers."
+msgstr "Az ArUco-jelölők beállítási fejléce. Add át az [method OpenXRSpatialEntityExtension.create_spatial_context] metódusnak, ha ArUco-jelölőket felismerő térbeli környezetet szeretnél létrehozni."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationAruco.xml
+msgid "Dictionary to use to decode Aruco markers.\n[b]Note:[/b] Must be set before using this configuration to create a spatial context."
+msgstr "Az ArUco-jelölők dekódolásához használt szótár.\n[b]Megjegyzés:[/b] A beállítás használata előtt add meg az értékét, még a térbeli környezet létrehozása előtt."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationBaseHeader.xml
+msgid "Wrapper base class for OpenXR Spatial Capability Configuration headers."
+msgstr "Az OpenXR térbeli képességeinek beállítási fejléceit kezelő alaposztály."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationBaseHeader.xml
+msgid "Wrapper base class for OpenXR Spatial Capability Configuration headers. This class needs to be implemented for each capability configuration structure usable within OpenXR's spatial entities system."
+msgstr "Az OpenXR térbeli képességeinek beállítási fejléceit kezelő alaposztály. Minden olyan képességbeállítási struktúrához meg kell valósítani, amely az OpenXR térbeli entitásainak rendszerében használható."
+
+#: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationBaseHeader.xml
+msgid "Return a pointer (encoded as an [code]int64_t[/code]) to a struct holding the spatial capability configuration data. The memory for this struct should remain accessible as long as this object remains instantiated."
+msgstr "Az [code]int64_t[/code] egész számmá alakított mutatót ad vissza a térbeli képesség beállításait tároló struktúrához. A struktúra memóriája maradjon elérhető az objektum teljes élettartama alatt."
