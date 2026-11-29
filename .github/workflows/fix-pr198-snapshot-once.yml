@@ -35,7 +35,7 @@ jobs:
           updated = original.replace(old, new)
           assert original.count(b'\nmsgid "') == updated.count(b'\nmsgid "')
           assert original.count(b'\nmsgstr "') == updated.count(b'\nmsgstr "')
-          assert updated.count(b'\nmsgstr "') == 14056
+          assert updated.count(b'\nmsgstr "') == 14057  # includes the PO header
           assert len(updated) - len(original) == len(new) - len(old)
           p.write_bytes(updated)
           Path(".github/workflows/fix-pr198-snapshot-once.yml").unlink()
