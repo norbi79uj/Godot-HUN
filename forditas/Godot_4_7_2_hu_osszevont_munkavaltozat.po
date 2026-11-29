@@ -69166,3 +69166,203 @@ msgstr "Az OpenXR térbeli képességeinek beállítási fejléceit kezelő alap
 #: modules/openxr/doc_classes/OpenXRSpatialCapabilityConfigurationBaseHeader.xml
 msgid "Return a pointer (encoded as an [code]int64_t[/code]) to a struct holding the spatial capability configuration data. The memory for this struct should remain accessible as long as this object remains instantiated."
 msgstr "Az [code]int64_t[/code] egész számmá alakított mutatót ad vissza a térbeli képesség beállításait tároló struktúrához. A struktúra memóriája maradjon elérhető az objektum teljes élettartama alatt."
+
+#: modules/openxr/doc_classes/OpenXRAnchorTracker.xml
+msgid "Positional tracker for our spatial entity anchor extension."
+msgstr "Az OpenXR térbeli horgonyokhoz használt helyzetkövetője."
+
+#: modules/openxr/doc_classes/OpenXRAnchorTracker.xml
+msgid "Positional tracker for our OpenXR spatial entity anchor extension, it tracks a user defined location in real space and maps it to our virtual space."
+msgstr "Az OpenXR térbeli horgonybővítményének helyzetkövetője. Követi a felhasználó által a valós térben kijelölt helyet, és leképezi a virtuális térbe."
+
+#: modules/openxr/doc_classes/OpenXRAnchorTracker.xml
+msgid "Returns [code]true[/code] if a non-zero UUID is set."
+msgstr "[code]true[/code] értéket ad vissza, ha nullától eltérő UUID van beállítva."
+
+#: modules/openxr/doc_classes/OpenXRAnchorTracker.xml
+msgid "The UUID provided for persistent anchors."
+msgstr "A tartósan tárolt horgonyhoz rendelt UUID."
+
+#: modules/openxr/doc_classes/OpenXRAnchorTracker.xml
+msgid "Emitted when the UUID for this anchor was changed."
+msgstr "A jelzés akkor érkezik, amikor a horgony UUID-ja megváltozik."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Spatial entity tracker for our spatial entity plane tracking extension."
+msgstr "A térbeli entitások síkkövetéséhez használt OpenXR-követő."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Spatial entity tracker for our OpenXR spatial entity plane tracking extension. These trackers identify entities in our real space such as walls, floors, tables, etc. and map their location to our virtual space."
+msgstr "Az OpenXR térbeli entitásokhoz tartozó síkkövetési bővítményének követője. Az ilyen követők felismerik a valós térben lévő sík felületeket, például a falakat, a padlót vagy az asztallapokat, és leképezik a helyüket a virtuális térbe."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Clears the mesh data for this tracker. You should only call this if you are handling your own discovery logic."
+msgstr "Törli a követő hálóadatait. Csak akkor hívd meg, ha saját felderítési eljárást használsz."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Gets a mesh created from either the mesh data or from our bounding size for this plane."
+msgstr "Visszaadja a sík hálóadataiból vagy a befoglaló téglalap méretéből létrehozott hálót."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Gets the transform by which to offset the mesh and collision shape from our pose to display these correctly."
+msgstr "Visszaadja azt a transzformációt, amellyel a hálót és az ütközési alakzatot a követő pózához képest el kell tolni és forgatni, hogy a megfelelő helyre kerüljenek."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Gets a collision shape built either from the mesh data or from our bounding size for this plane."
+msgstr "Visszaadja a sík hálóadataiból vagy a befoglaló téglalap méretéből létrehozott ütközési alakzatot."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Sets the mesh data for this plane. You should only call this if you are handling your own discovery logic."
+msgstr "Beállítja a sík hálóadatait. Csak akkor hívd meg, ha saját felderítési eljárást használsz."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "The bounding size of the plane. This is a 2D size."
+msgstr "A sík befoglaló téglalapjának kétdimenziós mérete."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "The main alignment in space of this plane."
+msgstr "A sík fő térbeli tájolása."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "The semantic label for this plane."
+msgstr "A sík rendeltetését jelző címke."
+
+#: modules/openxr/doc_classes/OpenXRPlaneTracker.xml
+msgid "Emitted when our mesh data has changed the mesh instance and collision needs to be updated."
+msgstr "A jelzés akkor érkezik, amikor a hálóadatok megváltoznak, és frissíteni kell a hálópéldányt és az ütközési alakzatot."
+
+#: modules/openxr/doc_classes/OpenXRMarkerTracker.xml
+msgid "Spatial entity tracker for our spatial entity marker tracking extension."
+msgstr "A térbeli entitások jelölőkövetéséhez használt OpenXR-követő."
+
+#: modules/openxr/doc_classes/OpenXRMarkerTracker.xml
+msgid "Spatial entity tracker for our OpenXR spatial entity marker tracking extension. These trackers identify entities in our real space detected by a visual marker such as a QRCode or Aruco code, and map their location to our virtual space."
+msgstr "Az OpenXR térbeli entitásokhoz tartozó jelölőkövetési bővítményének követője. Az ilyen követők vizuális jelölők, például QR- vagy ArUco-kódok alapján azonosítják a valós térben lévő entitásokat, és leképezik a helyüket a virtuális térbe."
+
+#: modules/openxr/doc_classes/OpenXRMarkerTracker.xml
+msgid "Returns the marker data for this marker. This can return a [String] or [PackedByteArray]. Only applicable to QR Code based markers."
+msgstr "Visszaadja a jelölő adatait [String] vagy [PackedByteArray] formájában. Csak QR-kódon alapuló jelölőknél használható."
+
+#: modules/openxr/doc_classes/OpenXRMarkerTracker.xml
+msgid "Sets the marker data for this marker.\n[b]Note:[/b] This should only be set by marker discovery logic."
+msgstr "Beállítja a jelölő adatait.\n[b]Megjegyzés:[/b] Az adatokat csak a jelölők felderítését végző kód állítsa be."
+
+#: modules/openxr/doc_classes/OpenXRMarkerTracker.xml
+msgid "The bounds size for this marker."
+msgstr "A jelölő befoglaló téglalapjának mérete."
+
+#: modules/openxr/doc_classes/OpenXRMarkerTracker.xml
+msgid "The marker ID for this marker, this is only returned for Aruco and April Tag markers. Call [method get_marker_data] for QRCode markers."
+msgstr "A jelölő azonosítója. Csak ArUco- és AprilTag-jelölőknél érhető el. QR-kódos jelölőknél a [method get_marker_data] metódust hívd meg."
+
+#: modules/openxr/doc_classes/OpenXRMarkerTracker.xml
+msgid "The type of marker."
+msgstr "A jelölő típusa."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentAnchorList.xml
+msgid "Object for storing the queries anchor result data."
+msgstr "A lekérdezésben talált horgonyok adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentAnchorList.xml
+msgid "Object for storing the queries anchor result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor lekérdezett horgonyadatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentAnchorList.xml
+msgid "Returns the transform for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás transzformációját."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded2DList.xml
+msgid "Object for storing the queries bounded2d result data."
+msgstr "A lekérdezésben kapott 2D befoglaló téglalapok adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded2DList.xml
+msgid "Object for storing the queries 2D bounding rectangle result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor kapott 2D befoglaló téglalapok adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded2DList.xml
+msgid "Returns the center of our bounding rectangle for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás befoglaló téglalapja középpontjának transzformációját."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded2DList.xml
+msgid "Returns the size of our bounding rectangle for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás befoglaló téglalapjának méretét."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded3DList.xml
+msgid "Object for storing the queries bounded3d result data."
+msgstr "A lekérdezésben kapott 3D befoglaló dobozok adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded3DList.xml
+msgid "Object for storing the queries 3d bounding box result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor kapott 3D befoglaló dobozok adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded3DList.xml
+msgid "Returns the center of our bounding box for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás befoglaló doboza középpontjának transzformációját."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentBounded3DList.xml
+msgid "Returns the size of our bounding box for the entity at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő entitás befoglaló dobozának méretét."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentData.xml
+msgid "Object for storing OpenXR spatial entity component data."
+msgstr "Az OpenXR térbeli entitásaihoz tartozó komponensadatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentData.xml
+msgid "Return the component type for the component we store data for."
+msgstr "Adja vissza annak a komponensnek a típusát, amelyhez az objektum adatokat tárol."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentData.xml
+msgid "Return a pointer to the structure data that will be submitted along with the snapshot query. This pointer must remain valid as long as this object is instantiated."
+msgstr "Adjon vissza egy mutatót arra az adatstruktúrára, amelyet a pillanatkép lekérdezésekor át kell adni. A mutatónak az objektum teljes élettartama alatt érvényesnek kell maradnia."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentData.xml
+msgid "Sets the expected capacity as provided by the spatial entities query system. Buffers should be initialized with the correct storage."
+msgstr "Beállítja a térbeli entitások lekérdezésekor megadott kapacitást. A pufferek inicializálásakor ennek megfelelő méretű tárhelyet kell lefoglalni."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentData.xml
+msgid "Gets this [OpenXRSpatialComponentData]'s [code]XrSpatialComponentTypeEXT[/code]."
+msgstr "Visszaadja az [OpenXRSpatialComponentData] objektumhoz tartozó [code]XrSpatialComponentTypeEXT[/code] komponensfajtát."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Object for storing the queries marker result data."
+msgstr "A lekérdezésben talált jelölők adatait tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Object for storing the queries marker result data when calling [method OpenXRSpatialEntityExtension.query_snapshot]."
+msgstr "A [method OpenXRSpatialEntityExtension.query_snapshot] hívásakor lekérdezett jelölőadatokat tároló objektum."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Returns either a [String] or a [PackedByteArray] buffer with data for the marker at this [param index]. Only applicable for QR code markers."
+msgstr "A megadott [param index] helyen lévő jelölő adatait adja vissza [String] vagy [PackedByteArray] formájában. Csak QR-kódos jelölőkre vonatkozik."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Returns the marker ID for the marker at this [param index]. Only applicable for Aruco or April Tag markers."
+msgstr "Visszaadja a megadott [param index] helyen lévő jelölő azonosítóját. Csak ArUco- vagy AprilTag-jelölőkre vonatkozik."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Returns the marker type for the marker at this [param index]."
+msgstr "Visszaadja a megadott [param index] helyen lévő jelölő típusát."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Unknown or unset marker type."
+msgstr "Ismeretlen vagy még be nem állított jelölőtípus."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Marker based on a QR code."
+msgstr "QR-kódon alapuló jelölő."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Marker based on a micro QR code."
+msgstr "Micro QR-kódon alapuló jelölő."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Marker based on an Aruco code."
+msgstr "ArUco-kódon alapuló jelölő."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Marker based on an April Tag."
+msgstr "AprilTag-alapú jelölő."
+
+#: modules/openxr/doc_classes/OpenXRSpatialComponentMarkerList.xml
+msgid "Maximum value for this enum."
+msgstr "A felsorolás felső határértéke."
