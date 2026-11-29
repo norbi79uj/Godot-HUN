@@ -68766,3 +68766,203 @@ msgstr "Az OpenXR haptikus visszajelzésének alaposztálya."
 #: modules/openxr/doc_classes/OpenXRHapticBase.xml
 msgid "This is a base class for haptic feedback resources."
 msgstr "A haptikus visszajelzést leíró erőforrások alaposztálya."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "OpenXR extension that handles spatial entities."
+msgstr "Térbeli entitásokat kezelő OpenXR-bővítmény."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "OpenXR extension that handles spatial entities and, when enabled, allows querying those spatial entities. This extension will also automatically manage [XRTracker] objects for static entities."
+msgstr "A bővítmény térbeli entitásokat kezel, és engedélyezve lehetővé teszi a lekérdezésüket. A helyhez kötött entitásokhoz tartozó [XRTracker] objektumokat is automatikusan kezeli."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Registers an entity that was created directly on the OpenXR runtime."
+msgstr "Regisztrál egy közvetlenül az OpenXR-futtatókörnyezetben létrehozott entitást."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Creates a new spatial context that handles entities for the provided capability configurations. [param capability_configurations] is an array of [OpenXRSpatialCapabilityConfigurationBaseHeader] with the needed capability configuration data.\n[param next] is an optional parameter that can contain additional information for creating our spatial context.\n[b]Note:[/b] This is an asynchronous method and returns an [OpenXRFutureResult] object with which to track the status, discarding this object will not cancel the creation process. On success [param user_callback] will be called if specified. The result data for this function is the [RID] for our spatial context."
+msgstr "A megadott képességbeállítások alapján új térbeli környezetet hoz létre az entitások kezeléséhez. A [param capability_configurations] egy [OpenXRSpatialCapabilityConfigurationBaseHeader] objektumokból álló tömb, amely a szükséges képességbeállításokat adja meg.\nAz opcionális [param next] paraméter további adatokat adhat át a térbeli környezet létrehozásához.\n[b]Megjegyzés:[/b] Ez aszinkron metódus. A visszaadott [OpenXRFutureResult] objektummal követhető a művelet állapota. Az objektum elengedése nem szakítja meg a létrehozást. Siker esetén a metódus meghívja a [param user_callback] visszahívást, ha megadtad. A művelet eredménye a térbeli környezet [RID] azonosítója."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Starts a new discovery query, this will gather all objects tracked by the [param spatial_context] that have at least one of the component types specified in [param component_types].\n[param next] is an optional parameter that can contain additional information for executing the discovery query.\n[b]Note:[/b] This is an asynchronous method and returns an [OpenXRFutureResult] object with which to track the status, discarding this object will not cancel the discovery process. On success [param user_callback] will be called if specified. The result data for this function is the [RID] for our snapshot."
+msgstr "Felderítési lekérdezést indít. Összegyűjti a [param spatial_context] által követett azon objektumokat, amelyek rendelkeznek a [param component_types] típusok legalább egyikével.\nAz opcionális [param next] paraméter további adatokat adhat át a lekérdezés végrehajtásához.\n[b]Megjegyzés:[/b] Ez aszinkron metódus. A visszaadott [OpenXRFutureResult] objektummal követhető a művelet állapota. Az objektum elengedése nem szakítja meg a felderítést. Siker esetén a metódus meghívja a [param user_callback] visszahívást, ha megadtad. A művelet eredménye a pillanatkép [RID] azonosítója."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Convenience method when the caller only has an [Array] of [OpenXRSpatialComponentData] and needs to discover spatial entities."
+msgstr "Segédmetódus térbeli entitások felderítéséhez, amikor a hívó csak [OpenXRSpatialComponentData] objektumokból álló [Array] tömbbel rendelkezik."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns the [RID] for the specified spatial entity ID."
+msgstr "Visszaadja a megadott azonosítójú térbeli entitás [RID] azonosítóját."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Frees an entity previously created when calling [method add_spatial_entity] or [method make_spatial_entity]."
+msgstr "Felszabadítja az [method add_spatial_entity] vagy az [method make_spatial_entity] hívással korábban felvett entitást."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns a buffer with floats from a buffer that was retrieved when taking a snapshot."
+msgstr "A pillanatkép készítésekor kapott puffer lebegőpontos értékeit adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns [code]true[/code] if the spatial context finished its creation and is ready to be used."
+msgstr "[code]true[/code] értéket ad vissza, ha a térbeli környezet létrejött és használatra kész."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns the spatial context for this entity."
+msgstr "Visszaadja az entitáshoz tartozó térbeli környezetet."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns the internal [code]XrSpatialEntityIdEXT[/code] associated with the entity."
+msgstr "Visszaadja az entitáshoz rendelt belső [code]XrSpatialEntityIdEXT[/code] azonosítót."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns the spatial context related to this spatial snapshot."
+msgstr "Visszaadja a térbeli pillanatképhez tartozó térbeli környezetet."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns the OpenXR spatial snapshot handle for this snapshot.\n[b]Note:[/b] This method is intended to be used from GDExtensions that implement spatial entity capability handlers."
+msgstr "Visszaadja a pillanatkép OpenXR-fogantyúját.\n[b]Megjegyzés:[/b] Ezt a metódust a térbeli entitások képességkezelőit megvalósító GDExtension-bővítmények használhatják."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns a string from a buffer that was retrieved when taking a snapshot."
+msgstr "A pillanatkép készítésekor kapott pufferből ad vissza egy karakterláncot."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns a buffer with 8 bit ints from a buffer that was retrieved when taking a snapshot."
+msgstr "A pillanatkép készítésekor kapott puffer 8 bites, előjel nélküli egész értékeit adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns a buffer with 16 bit ints from a buffer that was retrieved when taking a snapshot."
+msgstr "A pillanatkép készítésekor kapott puffer 16 bites, előjel nélküli egész értékeit adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns a buffer with [Vector2] entries from a buffer that was retrieved when taking a snapshot."
+msgstr "A pillanatkép készítésekor kapott puffer [Vector2] bejegyzéseit adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns a buffer with [Vector3] entries from a buffer that was retrieved when taking a snapshot."
+msgstr "A pillanatkép készítésekor kapott puffer [Vector3] bejegyzéseit adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Creates a new entity for this [param entity_id]. The [param spatial_context] should match the context that discovered the entity."
+msgstr "A [param entity_id] azonosítóhoz új entitást hoz létre. A [param spatial_context] annak a térbeli környezetnek feleljen meg, amely felderítette az entitást."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Queries the snapshot data. This will find all entities in the snapshot that contain all requested components in [param component_data]. The objects held within [param component_data] will then be populated with the queried data. [param component_data] must always have an object of [OpenXRSpatialQueryResultData] as the first entry.\n[param next] is an optional parameter that can contain additional information passed when setting our query conditions."
+msgstr "Lekérdezi a pillanatkép adatait. Megkeresi a pillanatkép azon entitásait, amelyek a [param component_data] által kért összes komponenssel rendelkeznek. A lekérdezett adatok a [param component_data] objektumaiba kerülnek. A [param component_data] első eleme mindig egy [OpenXRSpatialQueryResultData] objektum legyen.\nAz opcionális [param next] paraméter további adatokat adhat át a lekérdezési feltételek beállításához."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns [code]true[/code] if this spatial entity [param capability] is supported by the hardware used."
+msgstr "[code]true[/code] értéket ad vissza, ha a használt XR-rendszer támogatja a térbeli entitások megadott [param capability] képességét."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Returns [code]true[/code] if this [param capability] supports the [param component_type]."
+msgstr "[code]true[/code] értéket ad vissza, ha a [param capability] képesség támogatja a [param component_type] komponenstípust."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Performs a snapshot for a limited number of entities. This is NOT an asynchronous method and will return the snapshot immediately."
+msgstr "Pillanatképet készít a megadott entitásokról. A metódus szinkron módon fut, és közvetlenül visszaadja a pillanatképet."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Emitted when OpenXR recommends running a discovery query because entities managed by this spatial context have (likely) changed."
+msgstr "Akkor váltódik ki, amikor az OpenXR felderítési lekérdezést javasol, mert a térbeli környezet által kezelt entitások valószínűleg megváltoztak."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Plane tracking capability."
+msgstr "Síkkövetési képesség."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "QR code based marker tracking capability."
+msgstr "QR-kódok követésére szolgáló képesség."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Micro QR code based marker tracking capability."
+msgstr "Micro QR-kódok követésére szolgáló képesség."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Aruco marker based marker tracking capability."
+msgstr "ArUco-jelölők követésére szolgáló képesség."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "April tag based marker tracking capability."
+msgstr "AprilTag-jelölők követésére szolgáló képesség."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Anchor capability."
+msgstr "Térbeli horgonyok kezelésére szolgáló képesség."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides the 2D bounds for a spatial entity. The corresponding list structure is [code]XrSpatialComponentBounded2DListEXT[/code]; the corresponding data structure is [code]XrSpatialBounded2DDataEXT[/code]."
+msgstr "A térbeli entitás 2D határait megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentBounded2DListEXT[/code], az adatstruktúra pedig [code]XrSpatialBounded2DDataEXT[/code]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides the 3D bounds for a spatial entity. The corresponding list structure is [code]XrSpatialComponentBounded3DListEXT[/code]; the corresponding data structure is [code]XrBoxf[/code]."
+msgstr "A térbeli entitás 3D határait megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentBounded3DListEXT[/code], az adatstruktúra pedig [code]XrBoxf[/code]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides the XrSpatialEntityIdEXT of the parent for a spatial entity. The corresponding list structure is [code]XrSpatialComponentParentListEXT[/code]; the corresponding data structure is [code]XrSpatialEntityIdEXT[/code]."
+msgstr "A térbeli entitás szülőjének XrSpatialEntityIdEXT azonosítóját megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentParentListEXT[/code], az adatstruktúra pedig [code]XrSpatialEntityIdEXT[/code]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides a 3D mesh for a spatial entity. The corresponding list structure is [code]XrSpatialComponentMesh3DListEXT[/code]; the corresponding data structure is [code]XrSpatialMeshDataEXT[/code]."
+msgstr "A térbeli entitás 3D hálóját megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentMesh3DListEXT[/code], az adatstruktúra pedig [code]XrSpatialMeshDataEXT[/code]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides the plane alignment enum for a spatial entity. The corresponding list structure is [code]XrSpatialComponentPlaneAlignmentListEXT[/code]; the corresponding data structure is [code]XrSpatialPlaneAlignmentEXT[/code] (Added by the [code]XR_EXT_spatial_plane_tracking[/code] extension)."
+msgstr "A térbeli entitás síkjának tájolási kategóriáját megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentPlaneAlignmentListEXT[/code], az adattípus pedig [code]XrSpatialPlaneAlignmentEXT[/code]. A [code]XR_EXT_spatial_plane_tracking[/code] bővítmény biztosítja."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides a 2D mesh for a spatial entity. The corresponding list structure is [code]XrSpatialComponentMesh2DListEXT[/code]; the corresponding data structure is [code]XrSpatialMeshDataEXT[/code] (Added by the [code]XR_EXT_spatial_plane_tracking[/code] extension)."
+msgstr "A térbeli entitás 2D hálóját megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentMesh2DListEXT[/code], az adatstruktúra pedig [code]XrSpatialMeshDataEXT[/code]. A [code]XR_EXT_spatial_plane_tracking[/code] bővítmény biztosítja."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides a 2D boundary polygon for a spatial entity. The corresponding list structure is [code]XrSpatialComponentPolygon2DListEXT[/code]; the corresponding data structure is [code]XrSpatialPolygon2DDataEXT[/code] (Added by the [code]XR_EXT_spatial_plane_tracking[/code] extension)."
+msgstr "A térbeli entitás 2D határát leíró sokszöget megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentPolygon2DListEXT[/code], az adatstruktúra pedig [code]XrSpatialPolygon2DDataEXT[/code]. A [code]XR_EXT_spatial_plane_tracking[/code] bővítmény biztosítja."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides a semantic label for a plane. The corresponding list structure is [code]XrSpatialComponentPlaneSemanticLabelListEXT[/code]; the corresponding data structure is [code]XrSpatialPlaneSemanticLabelEXT[/code] (Added by the [code]XR_EXT_spatial_plane_tracking[/code] extension)."
+msgstr "A sík jelentését leíró címkét megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentPlaneSemanticLabelListEXT[/code], az adattípus pedig [code]XrSpatialPlaneSemanticLabelEXT[/code]. A [code]XR_EXT_spatial_plane_tracking[/code] bővítmény biztosítja."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "A component describing the marker type, ID and location. The corresponding list structure is [code]XrSpatialComponentMarkerListEXT[/code]; the corresponding data structure is [code]XrSpatialMarkerDataEXT[/code] (Added by the [code]XR_EXT_spatial_marker_tracking[/code] extension)."
+msgstr "A jelölő típusát, azonosítóját és helyét leíró komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentMarkerListEXT[/code], az adatstruktúra pedig [code]XrSpatialMarkerDataEXT[/code]. A [code]XR_EXT_spatial_marker_tracking[/code] bővítmény biztosítja."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityExtension.xml
+msgid "Component that provides the location for an anchor. The corresponding list structure is [code]XrSpatialComponentAnchorListEXT[/code]; the corresponding data structure is [code]XrPosef[/code] (Added by the [code]XR_EXT_spatial_anchor[/code] extension)."
+msgstr "A horgony helyét megadó komponens. A hozzá tartozó listastruktúra [code]XrSpatialComponentAnchorListEXT[/code], az adatstruktúra pedig [code]XrPosef[/code]. A [code]XR_EXT_spatial_anchor[/code] bővítmény biztosítja."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Base class for Positional trackers managed by OpenXR's spatial entity extensions."
+msgstr "Az OpenXR térbeli entitásokat kezelő bővítményei által felügyelt helyzetkövetők alaposztálya."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "These are trackers created and managed by OpenXR's spatial entity extensions that give access to specific data related to OpenXR's spatial entities. They will always be of type [code]TRACKER_ANCHOR[/code]."
+msgstr "Az OpenXR térbeli entitásokat kezelő bővítményei hozzák létre és kezelik ezeket a követőket. A követők hozzáférést adnak az OpenXR térbeli entitásainak egyes adataihoz, a típusuk pedig mindig [code]TRACKER_ANCHOR[/code]."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Adds a new [OpenXRStructureBase] to the next-chain.\n[method get_next] will return this [param next] until either [method add_next] is called again or it's removed in [method remove_next]."
+msgstr "Új [OpenXRStructureBase] objektumot ad a next-lánchoz.\nAz [method get_next] ezt a [param next] objektumot adja vissza, amíg újra meg nem hívod az [method add_next] metódust, vagy el nem távolítod az [method remove_next] metódussal."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Gets the head [OpenXRStructureBase] in the next-chain.\nSee also [method add_next] and [method remove_next]."
+msgstr "Visszaadja a next-lánc első [OpenXRStructureBase] objektumát.\nLásd még az [method add_next] és [method remove_next] metódust."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Gets the spatial context used to create this [OpenXRSpatialEntityTracker]."
+msgstr "Visszaadja az [OpenXRSpatialEntityTracker] létrehozásához használt térbeli környezetet."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Removes a [param next] object previously added in [method add_next] from the next-chain."
+msgstr "Eltávolítja a next-láncból az [method add_next] metódussal korábban hozzáadott [param next] objektumot."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "Sets the spatial context used to create this tracker."
+msgstr "Beállítja a követő létrehozásához használt térbeli környezetet."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "The spatial entity associated with this tracker."
+msgstr "A követőhöz tartozó térbeli entitás."
+
+#: modules/openxr/doc_classes/OpenXRSpatialEntityTracker.xml
+msgid "The spatial tracking state for this tracker."
+msgstr "A követő térbeli követésének állapota."
