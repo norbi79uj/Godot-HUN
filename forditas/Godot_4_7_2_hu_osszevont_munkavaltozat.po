@@ -70366,3 +70366,203 @@ msgstr "A térben megadott [param points] pontok által meghatározott térfogat
 #: doc/classes/AABB.xml
 msgid "A 3D axis-aligned bounding box."
 msgstr "A koordinátatengelyekhez igazított háromdimenziós befoglaló doboz."
+
+#: doc/classes/AABB.xml
+msgid "The [AABB] built-in [Variant] type represents an axis-aligned bounding box in a 3D space. It is defined by its [member position] and [member size], which are [Vector3]. It is frequently used for fast overlap tests (see [method intersects]). Although [AABB] itself is axis-aligned, it can be combined with [Transform3D] to represent a rotated or skewed bounding box.\nIt uses floating-point coordinates. The 2D counterpart to [AABB] is [Rect2]. There is no version of [AABB] that uses integer coordinates.\n[b]Note:[/b] Negative values for [member size] are not supported. With negative size, most [AABB] methods do not work correctly. Use [method abs] to get an equivalent [AABB] with a non-negative size.\n[b]Note:[/b] In a boolean context, an [AABB] evaluates to [code]false[/code] if both [member position] and [member size] are zero (equal to [constant Vector3.ZERO]). Otherwise, it always evaluates to [code]true[/code]."
+msgstr "Az [AABB] beépített [Variant] típus a koordinátatengelyekhez igazított háromdimenziós befoglaló dobozt jelöl. A [member position] és a [member size] tulajdonság határozza meg, mindkettő [Vector3] típusú. Gyakran használják gyors átfedésvizsgálatra (lásd [method intersects]). Maga az [AABB] a koordinátatengelyekhez igazodik, de [Transform3D] transzformációval együtt elforgatott vagy nyírt befoglaló doboz is ábrázolható vele.\nA koordinátái lebegőpontosak. Az [AABB] kétdimenziós megfelelője a [Rect2]. Az [AABB] típusnak nincs egész koordinátás változata.\n[b]Megjegyzés:[/b] A [member size] negatív komponensei nem támogatottak. Negatív méretnél az [AABB] metódusainak többsége helytelenül működik. A [method abs] egyenértékű, nemnegatív méretű [AABB] dobozt ad vissza.\n[b]Megjegyzés:[/b] Logikai értékként az [AABB] értéke [code]false[/code], ha a [member position] és a [member size] egyaránt nulla (vagyis [constant Vector3.ZERO]). Minden más esetben [code]true[/code]."
+
+#: doc/classes/AABB.xml
+msgid "Constructs an [AABB] with its [member position] and [member size] set to [constant Vector3.ZERO]."
+msgstr "Olyan [AABB] dobozt hoz létre, amelynek [member position] és [member size] tulajdonsága egyaránt [constant Vector3.ZERO]."
+
+#: doc/classes/AABB.xml
+msgid "Constructs an [AABB] as a copy of the given [AABB]."
+msgstr "A megadott [AABB] doboz másolataként hoz létre új [AABB] értéket."
+
+#: doc/classes/AABB.xml
+msgid "Constructs an [AABB] by [param position] and [param size]."
+msgstr "A megadott [param position] helyből és [param size] méretből hoz létre egy [AABB] dobozt."
+
+#: doc/classes/AABB.xml
+msgid "Returns the center point of the bounding box. This is the same as [code]position + (size / 2.0)[/code]."
+msgstr "Visszaadja a befoglaló doboz középpontját. Az eredmény [code]position + (size / 2.0)[/code]."
+
+#: doc/classes/AABB.xml
+msgid "Returns the index to the longest axis of this bounding box's [member size] (see [constant Vector3.AXIS_X], [constant Vector3.AXIS_Y], and [constant Vector3.AXIS_Z]).\nFor an example, see [method get_longest_axis]."
+msgstr "Visszaadja a befoglaló doboz [member size] értékében a leghosszabb mérethez tartozó tengely indexét (lásd [constant Vector3.AXIS_X], [constant Vector3.AXIS_Y] és [constant Vector3.AXIS_Z]).\nPélda a [method get_longest_axis] leírásában található."
+
+#: doc/classes/AABB.xml
+msgid "Returns the longest dimension of this bounding box's [member size].\nFor an example, see [method get_longest_axis]."
+msgstr "Visszaadja a befoglaló doboz [member size] értékének legnagyobb komponensét.\nA [method get_longest_axis] leírásában található példa."
+
+#: doc/classes/AABB.xml
+msgid "Returns the index to the shortest axis of this bounding box's [member size] (see [constant Vector3.AXIS_X], [constant Vector3.AXIS_Y], and [constant Vector3.AXIS_Z]).\nFor an example, see [method get_shortest_axis]."
+msgstr "Visszaadja a befoglaló doboz [member size] értékében a legrövidebb mérethez tartozó tengely indexét (lásd [constant Vector3.AXIS_X], [constant Vector3.AXIS_Y] és [constant Vector3.AXIS_Z]).\nPélda a [method get_shortest_axis] leírásában található."
+
+#: doc/classes/AABB.xml
+msgid "Returns the shortest dimension of this bounding box's [member size].\nFor an example, see [method get_shortest_axis]."
+msgstr "Visszaadja a befoglaló doboz [member size] értékének legkisebb komponensét.\nA [method get_shortest_axis] leírásában található példa."
+
+#: doc/classes/AABB.xml
+msgid "Returns the bounding box's volume. This is equivalent to [code]size.x * size.y * size.z[/code]. See also [method has_volume]."
+msgstr "Visszaadja a befoglaló doboz térfogatát, azaz a [code]size.x * size.y * size.z[/code] eredményét. Lásd még a [method has_volume] metódust."
+
+#: doc/classes/AABB.xml
+msgid "Returns [code]true[/code] if this bounding box has a surface or a length, that is, at least one component of [member size] is greater than [code]0[/code]. Otherwise, returns [code]false[/code]."
+msgstr "[code]true[/code] értéket ad vissza, ha a befoglaló doboznak van felülete vagy hossza, vagyis a [member size] legalább egy komponense nagyobb mint [code]0[/code]. Egyébként [code]false[/code] az eredmény."
+
+#: doc/classes/AABB.xml
+msgid "Returns [code]true[/code] if this bounding box's width, height, and depth are all positive. See also [method get_volume]."
+msgstr "[code]true[/code] értéket ad vissza, ha a befoglaló doboz szélessége, magassága és mélysége egyaránt pozitív. Lásd még a [method get_volume] metódust."
+
+#: doc/classes/AABB.xml
+msgid "Returns [code]true[/code] if this bounding box overlaps with the box [param with]. The edges of both boxes are [i]always[/i] excluded."
+msgstr "[code]true[/code] értéket ad vissza, ha a befoglaló doboz átfedésben van a [param with] dobozzal. A határok puszta érintkezése [i]sosem[/i] számít átfedésnek."
+
+#: doc/classes/AABB.xml
+msgid "Returns [code]true[/code] if this bounding box and [param aabb] are approximately equal, by calling [method Vector3.is_equal_approx] on the [member position] and the [member size]."
+msgstr "[code]true[/code] értéket ad vissza, ha a befoglaló doboz és a [param aabb] doboz közel egyenlő. Ehhez a [method Vector3.is_equal_approx] metódussal ellenőrzi a [member position] és a [member size] értékeket."
+
+#: doc/classes/AABB.xml
+msgid "Returns [code]true[/code] if this bounding box's values are finite, by calling [method Vector3.is_finite] on the [member position] and the [member size]."
+msgstr "[code]true[/code] értéket ad vissza, ha a befoglaló doboz értékei végesek. Ehhez a [method Vector3.is_finite] metódust hívja meg a [member position] és a [member size] értékére."
+
+#: doc/classes/AABB.xml
+msgid "Returns an [AABB] that encloses both this bounding box and [param with] around the edges. See also [method encloses]."
+msgstr "Olyan [AABB] dobozt ad vissza, amely az aktuális és a [param with] dobozt is befoglalja. Lásd még a [method encloses] metódust."
+
+#: doc/classes/AABB.xml
+msgid "Returns [code]true[/code] if the [member position] or [member size] of both bounding boxes are not equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable."
+msgstr "[code]true[/code] értéket ad vissza, ha a két befoglaló doboz [member position] vagy [member size] értéke eltér.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt megbízhatóbb lehet a [method is_equal_approx] használata."
+
+#: doc/classes/AABB.xml
+msgid "Returns [code]true[/code] if both [member position] and [member size] of the bounding boxes are exactly equal, respectively.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable."
+msgstr "[code]true[/code] értéket ad vissza, ha a két befoglaló doboz [member position] és [member size] értéke páronként pontosan megegyezik.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt megbízhatóbb lehet a [method is_equal_approx] használata."
+
+#: doc/classes/Rect2.xml
+msgid "A 2D axis-aligned bounding box using floating-point coordinates."
+msgstr "Tengelyekhez igazított kétdimenziós befoglaló téglalap lebegőpontos koordinátákkal."
+
+#: doc/classes/Rect2.xml
+msgid "The [Rect2] built-in [Variant] type represents an axis-aligned rectangle in a 2D space. It is defined by its [member position] and [member size], which are [Vector2]. It is frequently used for fast overlap tests (see [method intersects]). Although [Rect2] itself is axis-aligned, it can be combined with [Transform2D] to represent a rotated or skewed rectangle.\nFor integer coordinates, use [Rect2i]. The 3D equivalent to [Rect2] is [AABB].\n[b]Note:[/b] Negative values for [member size] are not supported. With negative size, most [Rect2] methods do not work correctly. Use [method abs] to get an equivalent [Rect2] with a non-negative size.\n[b]Note:[/b] In a boolean context, a [Rect2] evaluates to [code]false[/code] if both [member position] and [member size] are zero (equal to [constant Vector2.ZERO]). Otherwise, it always evaluates to [code]true[/code]."
+msgstr "A [Rect2] beépített [Variant] típus tengelyekhez igazított kétdimenziós téglalapot jelöl. A [member position] és a [member size] tulajdonság határozza meg, mindkettő [Vector2] típusú. Gyakran használják gyors átfedésvizsgálatra (lásd [method intersects]). Maga a [Rect2] a koordinátatengelyekhez igazodik, de [Transform2D] transzformációval együtt elforgatott vagy nyírt téglalap is ábrázolható vele.\nEgész koordinátákhoz a [Rect2i] típust használd. A [Rect2] háromdimenziós megfelelője az [AABB].\n[b]Megjegyzés:[/b] A [member size] negatív komponensei nem támogatottak. Negatív méretnél a [Rect2] metódusainak többsége helytelenül működik. A [method abs] egyenértékű, nemnegatív méretű [Rect2] téglalapot ad vissza.\n[b]Megjegyzés:[/b] Logikai értékként a [Rect2] értéke [code]false[/code], ha a [member position] és a [member size] egyaránt nulla (vagyis [constant Vector2.ZERO]). Minden más esetben [code]true[/code]."
+
+#: doc/classes/Rect2.xml
+msgid "Constructs a [Rect2] with its [member position] and [member size] set to [constant Vector2.ZERO]."
+msgstr "Olyan [Rect2] téglalapot hoz létre, amelynek [member position] és [member size] tulajdonsága egyaránt [constant Vector2.ZERO]."
+
+#: doc/classes/Rect2.xml
+msgid "Constructs a [Rect2] as a copy of the given [Rect2]."
+msgstr "A megadott [Rect2] téglalap másolataként hoz létre új [Rect2] értéket."
+
+#: doc/classes/Rect2.xml
+msgid "Constructs a [Rect2] from a [Rect2i]."
+msgstr "Egy [Rect2i] téglalapból hoz létre [Rect2] értéket."
+
+#: doc/classes/Rect2.xml
+msgid "Constructs a [Rect2] by [param position] and [param size]."
+msgstr "A megadott [param position] helyből és [param size] méretből hoz létre egy [Rect2] téglalapot."
+
+#: doc/classes/Rect2.xml
+msgid "Constructs a [Rect2] by setting its [member position] to ([param x], [param y]), and its [member size] to ([param width], [param height])."
+msgstr "Olyan [Rect2] téglalapot hoz létre, amelynek [member position] értéke ([param x], [param y]), a [member size] értéke pedig ([param width], [param height])."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if this rectangle [i]completely[/i] encloses the [param b] rectangle."
+msgstr "[code]true[/code] értéket ad vissza, ha a téglalap [i]teljesen[/i] befoglalja a [param b] téglalapot."
+
+#: doc/classes/Rect2.xml
+msgid "Returns the rectangle's area. This is equivalent to [code]size.x * size.y[/code]. See also [method has_area]."
+msgstr "Visszaadja a téglalap területét, azaz a [code]size.x * size.y[/code] eredményét. Lásd még a [method has_area] metódust."
+
+#: doc/classes/Rect2.xml
+msgid "Returns the center point of the rectangle. This is the same as [code]position + (size / 2.0)[/code]."
+msgstr "Visszaadja a téglalap középpontját. Az eredmény [code]position + (size / 2.0)[/code]."
+
+#: doc/classes/Rect2.xml
+msgid "Returns a copy of this rectangle with its [param left], [param top], [param right], and [param bottom] sides extended by the given amounts. Negative values shrink the sides, instead. See also [method grow] and [method grow_side]."
+msgstr "A téglalap másolatát adja vissza, amelynek oldalait külön-külön növeli a [param left], [param top], [param right] és [param bottom] értékkel. A negatív értékek befelé mozgatják az oldalakat. Lásd még a [method grow] és a [method grow_side] metódust."
+
+#: doc/classes/Rect2.xml
+msgid "Returns a copy of this rectangle with its [param side] extended by the given [param amount] (see [enum Side] constants). A negative [param amount] shrinks the rectangle, instead. See also [method grow] and [method grow_individual]."
+msgstr "A téglalap másolatát adja vissza, amelynek [param side] oldalát [param amount] értékkel megnöveli (lásd a [enum Side] állandóit). Negatív [param amount] esetén a téglalap zsugorodik. Lásd még a [method grow] és a [method grow_individual] metódust."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if this rectangle has positive width and height. See also [method get_area]."
+msgstr "[code]true[/code] értéket ad vissza, ha a téglalap szélessége és magassága is pozitív. Lásd még a [method get_area] metódust."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if the rectangle contains the given [param point]. By convention, points on the right and bottom edges are [b]not[/b] included.\n[b]Note:[/b] This method is not reliable for [Rect2] with a [i]negative[/i] [member size]. Use [method abs] first to get a valid rectangle."
+msgstr "[code]true[/code] értéket ad vissza, ha a téglalap tartalmazza a [param point] pontot. A jobb és az alsó élen fekvő pontok [b]nem[/b] tartoznak a téglalaphoz.\n[b]Megjegyzés:[/b] A metódus [i]negatív[/i] [member size] értékű [Rect2] esetén nem megbízható. Érvényes téglalaphoz előbb hívd meg a [method abs] metódust."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if this rectangle overlaps with the [param b] rectangle. The edges of both rectangles are excluded, unless [param include_borders] is [code]true[/code]."
+msgstr "[code]true[/code] értéket ad vissza, ha a téglalap átfedésben van a [param b] téglalappal. A határok puszta érintkezése csak akkor számít átfedésnek, ha a [param include_borders] értéke [code]true[/code]."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if this rectangle and [param rect] are approximately equal, by calling [method Vector2.is_equal_approx] on the [member position] and the [member size]."
+msgstr "[code]true[/code] értéket ad vissza, ha a téglalap és a [param rect] téglalap közel egyenlő. Ehhez a [method Vector2.is_equal_approx] metódussal ellenőrzi a [member position] és a [member size] értékeket."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if this rectangle's values are finite, by calling [method Vector2.is_finite] on the [member position] and the [member size]."
+msgstr "[code]true[/code] értéket ad vissza, ha a téglalap értékei végesek. Ehhez a [method Vector2.is_finite] metódust hívja meg a [member position] és a [member size] értékére."
+
+#: doc/classes/Rect2.xml
+msgid "Returns a [Rect2] that encloses both this rectangle and [param b] around the edges. See also [method encloses]."
+msgstr "Olyan [Rect2] téglalapot ad vissza, amely az aktuális és a [param b] téglalapot is befoglalja. Lásd még a [method encloses] metódust."
+
+#: doc/classes/Rect2.xml
+msgid "The rectangle's width and height, starting from [member position]. Setting this value also affects the [member end] point.\n[b]Note:[/b] It's recommended setting the width and height to non-negative values, as most methods in Godot assume that the [member position] is the top-left corner, and the [member end] is the bottom-right corner. To get an equivalent rectangle with non-negative size, use [method abs]."
+msgstr "A téglalap szélessége és magassága a [member position] ponttól mérve. A méret beállítása a [member end] pontot is módosítja.\n[b]Megjegyzés:[/b] A szélességet és a magasságot érdemes nemnegatív értékre állítani. A legtöbb metódus azt feltételezi, hogy a [member position] a bal felső, a [member end] pedig a jobb alsó sarok. Egyenértékű, nemnegatív méretű téglalaphoz használd a [method abs] metódust."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if the [member position] or [member size] of both rectangles are not equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable."
+msgstr "[code]true[/code] értéket ad vissza, ha a két téglalap [member position] vagy [member size] értéke eltér.\n[b]Megjegyzés:[/b] Lebegőpontos kerekítési hibák esetén a [method is_equal_approx] megbízhatóbb eredményt adhat."
+
+#: doc/classes/Rect2.xml
+msgid "Returns [code]true[/code] if both [member position] and [member size] of the rectangles are exactly equal, respectively.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable."
+msgstr "[code]true[/code] értéket ad vissza, ha a két téglalap [member position] és [member size] értéke páronként pontosan megegyezik.\n[b]Megjegyzés:[/b] Lebegőpontos kerekítési hibák esetén a [method is_equal_approx] megbízhatóbb eredményt adhat."
+
+#: doc/classes/Rect2i.xml
+msgid "A 2D axis-aligned bounding box using integer coordinates."
+msgstr "Tengelyekhez igazított kétdimenziós befoglaló téglalap egész koordinátákkal."
+
+#: doc/classes/Rect2i.xml
+msgid "The [Rect2i] built-in [Variant] type represents an axis-aligned rectangle in a 2D space, using integer coordinates. It is defined by its [member position] and [member size], which are [Vector2i]. Because it does not rotate, it is frequently used for fast overlap tests (see [method intersects]).\nFor floating-point coordinates, see [Rect2].\n[b]Note:[/b] Negative values for [member size] are not supported. With negative size, most [Rect2i] methods do not work correctly. Use [method abs] to get an equivalent [Rect2i] with a non-negative size.\n[b]Note:[/b] In a boolean context, a [Rect2i] evaluates to [code]false[/code] if both [member position] and [member size] are zero (equal to [constant Vector2i.ZERO]). Otherwise, it always evaluates to [code]true[/code]."
+msgstr "A [Rect2i] beépített [Variant] típus tengelyekhez igazított kétdimenziós téglalapot jelöl, egész koordinátákkal. A [member position] és a [member size] tulajdonság határozza meg, mindkettő [Vector2i] típusú. Mivel tengelyekhez igazodik, gyakran használják gyors átfedésvizsgálatra (lásd [method intersects]).\nLebegőpontos koordinátákhoz lásd a [Rect2] típust.\n[b]Megjegyzés:[/b] A [member size] negatív komponensei nem támogatottak. Negatív méretnél a [Rect2i] metódusainak többsége helytelenül működik. A [method abs] egyenértékű, nemnegatív méretű [Rect2i] téglalapot ad vissza.\n[b]Megjegyzés:[/b] Logikai értékként a [Rect2i] értéke [code]false[/code], ha a [member position] és a [member size] egyaránt nulla (vagyis [constant Vector2i.ZERO]). Minden más esetben [code]true[/code]."
+
+#: doc/classes/Rect2i.xml
+msgid "Constructs a [Rect2i] with its [member position] and [member size] set to [constant Vector2i.ZERO]."
+msgstr "Olyan [Rect2i] téglalapot hoz létre, amelynek [member position] és [member size] tulajdonsága egyaránt [constant Vector2i.ZERO]."
+
+#: doc/classes/Rect2i.xml
+msgid "Constructs a [Rect2i] as a copy of the given [Rect2i]."
+msgstr "A megadott [Rect2i] téglalap másolataként hoz létre új [Rect2i] értéket."
+
+#: doc/classes/Rect2i.xml
+msgid "Constructs a [Rect2i] from a [Rect2]. The floating-point coordinates are truncated."
+msgstr "Egy [Rect2] téglalapból hoz létre [Rect2i] értéket. A lebegőpontos koordináták törtrésze elvész."
+
+#: doc/classes/Rect2i.xml
+msgid "Constructs a [Rect2i] by [param position] and [param size]."
+msgstr "A megadott [param position] helyből és [param size] méretből hoz létre egy [Rect2i] téglalapot."
+
+#: doc/classes/Rect2i.xml
+msgid "Constructs a [Rect2i] by setting its [member position] to ([param x], [param y]), and its [member size] to ([param width], [param height])."
+msgstr "Olyan [Rect2i] téglalapot hoz létre, amelynek [member position] értéke ([param x], [param y]), a [member size] értéke pedig ([param width], [param height])."
+
+#: doc/classes/Rect2i.xml
+msgid "Returns [code]true[/code] if this [Rect2i] completely encloses another one."
+msgstr "[code]true[/code] értéket ad vissza, ha ez a [Rect2i] téglalap teljesen befoglalja a másikat."
+
+#: doc/classes/Rect2i.xml
+msgid "Returns a [Rect2i] that encloses both this rectangle and [param b] around the edges. See also [method encloses]."
+msgstr "Olyan [Rect2i] téglalapot ad vissza, amely az aktuális és a [param b] téglalapot is befoglalja. Lásd még a [method encloses] metódust."
+
+#: doc/classes/Rect2i.xml
+msgid "Returns [code]true[/code] if the [member position] or [member size] of both rectangles are not equal."
+msgstr "[code]true[/code] értéket ad vissza, ha a két egész koordinátás téglalap [member position] vagy [member size] értéke eltér."
+
+#: doc/classes/Rect2i.xml
+msgid "Returns [code]true[/code] if both [member position] and [member size] of the rectangles are equal, respectively."
+msgstr "[code]true[/code] értéket ad vissza, ha a két egész koordinátás téglalap [member position] és [member size] értéke páronként megegyezik."
