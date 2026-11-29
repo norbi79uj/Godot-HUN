@@ -70166,3 +70166,203 @@ msgstr "A létrehozott [Shape3D] ütközési ráhagyása. A részletekért lásd
 #: doc/classes/CollisionPolygon3D.xml
 msgid "Array of vertices which define the 2D polygon in the local XY plane."
 msgstr "A helyi XY síkban fekvő kétdimenziós sokszöget meghatározó csúcspontok tömbje."
+
+#: doc/classes/Geometry2D.xml
+msgid "Provides methods for some common 2D geometric operations."
+msgstr "Gyakori kétdimenziós geometriai műveletekhez ad metódusokat."
+
+#: doc/classes/Geometry2D.xml
+msgid "Provides a set of helper functions to create geometric shapes, compute intersections between shapes, and process various other geometric operations in 2D."
+msgstr "Segédmetódusokat ad kétdimenziós alakzatok létrehozásához, metszetek kiszámításához és egyéb geometriai műveletekhez."
+
+#: doc/classes/Geometry2D.xml
+msgid "Clips [param polygon_a] against [param polygon_b] and returns an array of clipped polygons. This performs [constant OPERATION_DIFFERENCE] between polygons. Returns an empty array if [param polygon_b] completely overlaps [param polygon_a].\nIf [param polygon_b] is enclosed by [param polygon_a], returns an outer polygon (boundary) and inner polygon (hole) which could be distinguished by calling [method is_polygon_clockwise]."
+msgstr "Kivágja a [param polygon_b] által lefedett részt a [param polygon_a] sokszögből, és tömbben adja vissza a megmaradt sokszögeket. A művelet a két sokszög [constant OPERATION_DIFFERENCE] különbsége. Ha a [param polygon_b] teljesen lefedi a [param polygon_a] sokszöget, az eredmény üres tömb.\nHa a [param polygon_b] teljesen a [param polygon_a] belsejében van, az eredmény egy külső határvonal és egy belső sokszög, amely a lyukat határolja. A kettőt a [method is_polygon_clockwise] metódussal különböztetheted meg."
+
+#: doc/classes/Geometry2D.xml
+msgid "Clips [param polyline] against [param polygon] and returns an array of clipped polylines. This performs [constant OPERATION_DIFFERENCE] between the polyline and the polygon. This operation can be thought of as cutting a line with a closed shape."
+msgstr "Kivágja a [param polygon] belsejébe eső részeket a [param polyline] töröttvonalból, és tömbben adja vissza a megmaradt töröttvonalakat. A művelet a töröttvonal és a sokszög [constant OPERATION_DIFFERENCE] különbsége. Úgy képzelhető el, mintha egy zárt alakzattal vágnád el a vonalat."
+
+#: doc/classes/Geometry2D.xml
+msgid "Given an array of [Vector2]s, returns the convex hull as a list of points in counterclockwise order. The last point is the same as the first one."
+msgstr "A megadott [Vector2] pontok konvex burkát adja vissza, az óramutató járásával ellentétes sorrendben. Az utolsó pont megegyezik az elsővel."
+
+#: doc/classes/Geometry2D.xml
+msgid "Decomposes the [param polygon] into multiple convex hulls and returns an array of [PackedVector2Array]."
+msgstr "A [param polygon] sokszöget konvex részekre bontja, és [PackedVector2Array] elemekből álló tömbben adja vissza őket."
+
+#: doc/classes/Geometry2D.xml
+msgid "Mutually excludes common area defined by intersection of [param polygon_a] and [param polygon_b] (see [method intersect_polygons]) and returns an array of excluded polygons. This performs [constant OPERATION_XOR] between polygons. In other words, returns all but common area between polygons.\nThe operation may result in an outer polygon (boundary) and inner polygon (hole) produced which could be distinguished by calling [method is_polygon_clockwise]."
+msgstr "Eltávolítja a [param polygon_a] és a [param polygon_b] közös területét (lásd [method intersect_polygons]), és tömbben adja vissza az eredményül kapott sokszögeket. Ez a két sokszög [constant OPERATION_XOR] művelete. Azok a területek maradnak meg, amelyek pontosan az egyik sokszöghöz tartoznak.\nA művelet eredménye külső határvonalat és egy lyukat határoló belső sokszöget is tartalmazhat. A kettőt a [method is_polygon_clockwise] metódussal különböztetheted meg."
+
+#: doc/classes/Geometry2D.xml
+msgid "Returns the 2D point on the 2D segment ([param s1], [param s2]) that is closest to [param point]. The returned point will always be inside the specified segment."
+msgstr "Visszaadja a kétdimenziós, [param s1] és [param s2] végpontok közötti szakasz [param point] ponthoz legközelebbi pontját. Az eredmény mindig a megadott szakaszra esik."
+
+#: doc/classes/Geometry2D.xml
+msgid "Returns the 2D point on the 2D line defined by ([param s1], [param s2]) that is closest to [param point]. The returned point can be inside the segment ([param s1], [param s2]) or outside of it, i.e. somewhere on the line extending from the segment."
+msgstr "Visszaadja a [param s1] és [param s2] által meghatározott kétdimenziós egyenes [param point] ponthoz legközelebbi pontját. Az eredmény a [param s1] és [param s2] közötti szakaszra vagy annak meghosszabbítására eshet."
+
+#: doc/classes/Geometry2D.xml
+msgid "Given the two 2D segments ([param p1], [param q1]) and ([param p2], [param q2]), finds those two points on the two segments that are closest to each other. Returns a [PackedVector2Array] that contains this point on ([param p1], [param q1]) as well the accompanying point on ([param p2], [param q2])."
+msgstr "Megkeresi a két kétdimenziós szakasz ([param p1], [param q1]) és ([param p2], [param q2]) egymáshoz legközelebbi pontjait. Az eredmény egy [PackedVector2Array], amely az első szakasz ([param p1], [param q1]) pontját, majd a második szakasz ([param p2], [param q2]) hozzá tartozó pontját tartalmazza."
+
+#: doc/classes/Geometry2D.xml
+msgid "Intersects [param polygon_a] with [param polygon_b] and returns an array of intersected polygons. This performs [constant OPERATION_INTERSECTION] between polygons. In other words, returns common area shared by polygons. Returns an empty array if no intersection occurs.\nThe operation may result in an outer polygon (boundary) and inner polygon (hole) produced which could be distinguished by calling [method is_polygon_clockwise]."
+msgstr "Kiszámítja a [param polygon_a] és a [param polygon_b] metszetét, és tömbben adja vissza a kapott sokszögeket. Ez a két sokszög [constant OPERATION_INTERSECTION] művelete, vagyis a közös területük marad meg. Ha nincs metszet, az eredmény üres tömb.\nA művelet eredménye külső határvonalat és egy lyukat határoló belső sokszöget is tartalmazhat. A kettőt a [method is_polygon_clockwise] metódussal különböztetheted meg."
+
+#: doc/classes/Geometry2D.xml
+msgid "Intersects [param polyline] with [param polygon] and returns an array of intersected polylines. This performs [constant OPERATION_INTERSECTION] between the polyline and the polygon. This operation can be thought of as chopping a line with a closed shape."
+msgstr "Kiszámítja a [param polyline] töröttvonal és a [param polygon] sokszög metszetét, és tömbben adja vissza a kapott töröttvonalakat. Ez a töröttvonal és a sokszög [constant OPERATION_INTERSECTION] művelete. Úgy képzelhető el, mintha a zárt alakzattal kivágnád a vonal belülre eső részeit."
+
+#: doc/classes/Geometry2D.xml
+msgid "Returns [code]true[/code] if [param point] is inside the circle or if it's located exactly [i]on[/i] the circle's boundary, otherwise returns [code]false[/code]."
+msgstr "[code]true[/code] értéket ad vissza, ha a [param point] a kör belsejében vagy pontosan a kerületén [i]rajta[/i] van. Egyébként [code]false[/code] értéket ad vissza."
+
+#: doc/classes/Geometry2D.xml
+msgid "Returns [code]true[/code] if [param point] is inside [param polygon] or if it's located exactly [i]on[/i] polygon's boundary, otherwise returns [code]false[/code]."
+msgstr "[code]true[/code] értéket ad vissza, ha a [param point] a [param polygon] belsejében vagy pontosan a határvonalán [i]rajta[/i] van. Egyébként [code]false[/code] értéket ad vissza."
+
+#: doc/classes/Geometry2D.xml
+msgid "Returns [code]true[/code] if [param polygon]'s vertices are ordered in clockwise order, otherwise returns [code]false[/code].\n[b]Note:[/b] Assumes a Cartesian coordinate system where [code]+x[/code] is right and [code]+y[/code] is up. If using screen coordinates ([code]+y[/code] is down), the result will need to be flipped (i.e. a [code]true[/code] result will indicate counter-clockwise)."
+msgstr "[code]true[/code] értéket ad vissza, ha a [param polygon] csúcspontjai az óramutató járásával megegyező sorrendben követik egymást. Egyébként [code]false[/code] értéket ad vissza.\n[b]Megjegyzés:[/b] A metódus olyan derékszögű koordinátarendszert feltételez, amelyben [code]+x[/code] jobbra, [code]+y[/code] pedig felfelé mutat. Képernyő-koordinátáknál [code]+y[/code] lefelé mutat, így az eredmény fordított. A [code]true[/code] ilyenkor az óramutató járásával ellentétes sorrendet jelenti."
+
+#: doc/classes/Geometry2D.xml
+msgid "Given an array of [Vector2]s representing tiles, builds an atlas. The returned dictionary has two keys: [code]points[/code] is a [PackedVector2Array] that specifies the positions of each tile, [code]size[/code] contains the overall size of the whole atlas as [Vector2i]."
+msgstr "Atlaszt állít össze a csempéket leíró [Vector2] értékek tömbjéből. A visszaadott szótár két kulcsot tartalmaz. A [code]points[/code] az egyes csempék helyét megadó [PackedVector2Array], a [code]size[/code] pedig az egész atlasz mérete [Vector2i] értékként."
+
+#: doc/classes/Geometry2D.xml
+msgid "Merges (combines) [param polygon_a] and [param polygon_b] and returns an array of merged polygons. This performs [constant OPERATION_UNION] between polygons.\nThe operation may result in an outer polygon (boundary) and multiple inner polygons (holes) produced which could be distinguished by calling [method is_polygon_clockwise]."
+msgstr "Egyesíti a [param polygon_a] és a [param polygon_b] sokszöget, és tömbben adja vissza az eredményt. Ez a két sokszög [constant OPERATION_UNION] művelete.\nAz eredmény tartalmazhat külső határvonalat és több, lyukat határoló belső sokszöget. Ezeket a [method is_polygon_clockwise] metódussal különböztetheted meg."
+
+#: doc/classes/Geometry2D.xml
+msgid "Returns if [param point] is inside the triangle specified by [param a], [param b] and [param c]."
+msgstr "Megadja, hogy a [param point] az [param a], [param b] és [param c] pontok által meghatározott háromszög belsejébe esik-e."
+
+#: doc/classes/Geometry2D.xml
+msgid "Given the 2D segment ([param segment_from], [param segment_to]), returns the position on the segment (as a number between 0 and 1) at which the segment hits the circle that is located at position [param circle_position] and has radius [param circle_radius]. If the segment does not intersect the circle, -1 is returned (this is also the case if the line extending the segment would intersect the circle, but the segment does not)."
+msgstr "A [param segment_from] és [param segment_to] közötti kétdimenziós szakasz és a [param circle_position] középpontú, [param circle_radius] sugarú kör metszéspontjának helyét adja meg a szakaszon, 0 és 1 közötti értékkel. Ha a szakasz nem metszi a kört, az eredmény -1. Ez akkor is igaz, ha csak a szakasz meghosszabbítása metszené a kört."
+
+#: doc/classes/Geometry2D.xml
+msgid "Checks if two line segments intersect, with line [code]a[/code] between [param from_a] and [param to_a] and line [code]b[/code] between [param from_b] and [param to_b]. If the line segments intersect, the point of intersection is returned as a [Vector2]. If no intersection takes place, [code]null[/code] is returned."
+msgstr "Ellenőrzi, hogy a [param from_a] és [param to_a] végpontú [code]a[/code] szakasz metszi-e a [param from_b] és [param to_b] végpontú [code]b[/code] szakaszt. Ha van metszéspont, [Vector2] értékként adja vissza, egyébként [code]null[/code] az eredmény."
+
+#: doc/classes/Geometry2D.xml
+msgid "Triangulates the area specified by discrete set of [param points] such that no point is inside the circumcircle of any resulting triangle. Returns a [PackedInt32Array] where each triangle consists of three consecutive point indices into [param points] (i.e. the returned array will have [code]n * 3[/code] elements, with [code]n[/code] being the number of found triangles). If the triangulation did not succeed, an empty [PackedInt32Array] is returned."
+msgstr "A [param points] pontok által kijelölt területet úgy bontja háromszögekre, hogy egyik megadott pont se essen a kapott háromszögek köré írt körök belsejébe. A visszaadott [PackedInt32Array] tömbben minden háromszöget három egymást követő, a [param points] tömbre mutató index jelöl. A tömb [code]n * 3[/code] elemet tartalmaz, ahol [code]n[/code] a megtalált háromszögek száma. Sikertelen felbontás esetén üres [PackedInt32Array] az eredmény."
+
+#: doc/classes/Geometry2D.xml
+msgid "Triangulates the polygon specified by the points in [param polygon]. Returns a [PackedInt32Array] where each triangle consists of three consecutive point indices into [param polygon] (i.e. the returned array will have [code]n * 3[/code] elements, with [code]n[/code] being the number of found triangles). Output triangles will always be counter clockwise, and the contour will be flipped if it's clockwise. If the triangulation did not succeed, an empty [PackedInt32Array] is returned."
+msgstr "A [param polygon] pontjai által meghatározott sokszöget háromszögekre bontja. A visszaadott [PackedInt32Array] tömbben minden háromszöget három egymást követő, a [param polygon] pontjaira mutató index jelöl. A tömb [code]n * 3[/code] elemet tartalmaz, ahol [code]n[/code] a megtalált háromszögek száma. Az eredmény háromszögeinek csúcsai mindig az óramutató járásával ellentétes sorrendűek. A metódus megfordítja a bemeneti körvonal bejárási irányát, ha az az óramutató járásával megegyező. Sikertelen felbontás esetén üres [PackedInt32Array] az eredmény."
+
+#: doc/classes/Geometry2D.xml
+msgid "Create regions where either subject or clip polygons (or both) are filled."
+msgstr "Azokat a területeket tartja meg, amelyek legalább az egyik bemeneti sokszöghöz tartoznak."
+
+#: doc/classes/Geometry2D.xml
+msgid "Create regions where subject polygons are filled except where clip polygons are filled."
+msgstr "Kivonja a kivágó sokszögek területét a művelet alapjául szolgáló sokszögekből."
+
+#: doc/classes/Geometry2D.xml
+msgid "Create regions where both subject and clip polygons are filled."
+msgstr "Csak a két bemenet közös területeit tartja meg."
+
+#: doc/classes/Geometry2D.xml
+msgid "Create regions where either subject or clip polygons are filled but not where both are filled."
+msgstr "Azokat a területeket tartja meg, amelyek a művelet alapjául szolgáló vagy a kivágó sokszögekhez tartoznak, a közös részeket kihagyva."
+
+#: doc/classes/Geometry2D.xml
+msgid "Squaring is applied uniformally at all convex edge joins at [code]1 * delta[/code]."
+msgstr "Minden konvex sarokillesztést egyenletesen, [code]1 * delta[/code] távolságnál vág le."
+
+#: doc/classes/Geometry2D.xml
+msgid "While flattened paths can never perfectly trace an arc, they are approximated by a series of arc chords."
+msgstr "A szakaszokból álló útvonal az ívet az ív húrjainak sorozatával közelíti."
+
+#: doc/classes/Geometry2D.xml
+msgid "There's a necessary limit to mitered joins since offsetting edges that join at very acute angles will produce excessively long and narrow \"spikes\". For any given edge join, when miter offsetting would exceed that maximum distance, \"square\" joining is applied."
+msgstr "A hegyes szögben találkozó élek eltolása rendkívül hosszú és keskeny csúcsokat eredményezhet, ezért a hegyes sarokillesztés hosszát korlátozni kell. Ha egy sarok túllépné ezt a határt, a metódus levágott sarokillesztést alkalmaz."
+
+#: doc/classes/Geometry2D.xml
+msgid "Endpoints are joined using the [enum PolyJoinType] value and the path filled as a polygon."
+msgstr "A végpontokat a megadott [enum PolyJoinType] szerinti illesztéssel összeköti, és az útvonalat kitöltött sokszögként kezeli."
+
+#: doc/classes/Geometry2D.xml
+msgid "Endpoints are joined using the [enum PolyJoinType] value and the path filled as a polyline."
+msgstr "A végpontokat a megadott [enum PolyJoinType] szerinti illesztéssel összeköti, és az útvonalat kitöltött töröttvonalként kezeli."
+
+#: doc/classes/Geometry2D.xml
+msgid "Endpoints are squared off with no extension."
+msgstr "A vonalvégeket egyenesen levágja, meghosszabbítás nélkül."
+
+#: doc/classes/Geometry2D.xml
+msgid "Endpoints are squared off and extended by [code]delta[/code] units."
+msgstr "A vonalvégeket egyenesen lezárja és [code]delta[/code] egységgel meghosszabbítja."
+
+#: doc/classes/Geometry2D.xml
+msgid "Endpoints are rounded off and extended by [code]delta[/code] units."
+msgstr "A vonalvégeket lekerekíti és [code]delta[/code] egységgel meghosszabbítja."
+
+#: doc/classes/Geometry3D.xml
+msgid "Provides methods for some common 3D geometric operations."
+msgstr "Gyakori háromdimenziós geometriai műveletekhez ad metódusokat."
+
+#: doc/classes/Geometry3D.xml
+msgid "Provides a set of helper functions to create geometric shapes, compute intersections between shapes, and process various other geometric operations in 3D."
+msgstr "Segédmetódusokat ad háromdimenziós alakzatok létrehozásához, metszetek kiszámításához és egyéb geometriai műveletekhez."
+
+#: doc/classes/Geometry3D.xml
+msgid "Returns an array with 6 [Plane]s that describe the sides of a box centered at the origin. The box size is defined by [param extents], which represents one (positive) corner of the box (i.e. half its actual size)."
+msgstr "Hat [Plane] elemből álló tömböt ad vissza. A síkok az origó középpontú téglatest oldalait írják le. A méretet a pozitív sarok koordinátáit megadó [param extents] határozza meg, vagyis a téglatest mérete tengelyenként ennek a kétszerese."
+
+#: doc/classes/Geometry3D.xml
+msgid "Returns an array of [Plane]s closely bounding a faceted cylinder centered at the origin with radius [param radius] and height [param height]. The parameter [param sides] defines how many planes will be generated for the round part of the cylinder. The parameter [param axis] describes the axis along which the cylinder is oriented (0 for X, 1 for Y, 2 for Z)."
+msgstr "Olyan [Plane] tömböt ad vissza, amelynek síkjai szorosan határolnak egy origó középpontú, [param radius] sugarú és [param height] magasságú, síklapokkal közelített hengert. A [param sides] a henger palástját határoló síkok számát adja meg. A [param axis] határozza meg a henger tengelyét (0 az X, 1 az Y és 2 a Z tengely)."
+
+#: doc/classes/Geometry3D.xml
+msgid "Clips the polygon defined by the points in [param points] against the [param plane] and returns the points of the clipped polygon."
+msgstr "A [param plane] síkkal levágja a [param points] pontok által meghatározott sokszöget, és a megmaradt sokszög pontjait adja vissza."
+
+#: doc/classes/Geometry3D.xml
+msgid "Calculates and returns all the vertex points of a convex shape defined by an array of [param planes]."
+msgstr "Kiszámítja és visszaadja a [param planes] síktömb által határolt konvex alakzat összes csúcspontját."
+
+#: doc/classes/Geometry3D.xml
+msgid "Returns the 3D point on the 3D segment ([param s1], [param s2]) that is closest to [param point]. The returned point will always be inside the specified segment."
+msgstr "Visszaadja a háromdimenziós, [param s1] és [param s2] végpontok közötti szakasz [param point] ponthoz legközelebbi pontját. Az eredmény mindig a megadott szakaszra esik."
+
+#: doc/classes/Geometry3D.xml
+msgid "Returns the 3D point on the 3D line defined by ([param s1], [param s2]) that is closest to [param point]. The returned point can be inside the segment ([param s1], [param s2]) or outside of it, i.e. somewhere on the line extending from the segment."
+msgstr "Visszaadja a [param s1] és [param s2] által meghatározott háromdimenziós egyenes [param point] ponthoz legközelebbi pontját. Az eredmény a [param s1] és [param s2] közötti szakaszra vagy annak meghosszabbítására eshet."
+
+#: doc/classes/Geometry3D.xml
+msgid "Given the two 3D segments ([param p1], [param p2]) and ([param q1], [param q2]), finds those two points on the two segments that are closest to each other. Returns a [PackedVector3Array] that contains this point on ([param p1], [param p2]) as well the accompanying point on ([param q1], [param q2])."
+msgstr "Megkeresi a két háromdimenziós szakasz ([param p1], [param p2]) és ([param q1], [param q2]) egymáshoz legközelebbi pontjait. Az eredmény egy [PackedVector3Array], amely az első szakasz ([param p1], [param p2]) pontját, majd a második szakasz ([param q1], [param q2]) hozzá tartozó pontját tartalmazza."
+
+#: doc/classes/Geometry3D.xml
+msgid "Tests if the 3D ray starting at [param from] with the direction of [param dir] intersects the triangle specified by [param a], [param b] and [param c]. If yes, returns the point of intersection as [Vector3]. If no intersection takes place, returns [code]null[/code]."
+msgstr "Ellenőrzi, hogy a [param from] pontból [param dir] irányban induló térbeli sugár metszi-e a [param a], [param b] és [param c] csúcspontú háromszöget. Ha van metszéspont, [Vector3] értékként adja vissza, egyébként [code]null[/code] az eredmény."
+
+#: doc/classes/Geometry3D.xml
+msgid "Given a convex hull defined though the [Plane]s in the array [param planes], tests if the segment ([param from], [param to]) intersects with that hull. If an intersection is found, returns a [PackedVector3Array] containing the point the intersection and the hull's normal. Otherwise, returns an empty array."
+msgstr "Ellenőrzi, hogy a [param from] és [param to] végpontú szakasz metszi-e a [param planes] tömbben lévő [Plane] síkok által határolt konvex testet. Ha van metszéspont, a visszaadott [PackedVector3Array] a metszéspontot és a test azon a ponton vett normálvektorát tartalmazza. Egyébként üres tömböt ad vissza."
+
+#: doc/classes/Geometry3D.xml
+msgid "Checks if the segment ([param from], [param to]) intersects the cylinder with height [param height] that is centered at the origin and has radius [param radius]. If no, returns an empty [PackedVector3Array]. If an intersection takes place, the returned array contains the point of intersection and the cylinder's normal at the point of intersection."
+msgstr "Ellenőrzi, hogy a [param from] és [param to] végpontú szakasz metszi-e az origó középpontú, [param height] magasságú és [param radius] sugarú hengert. Ha nincs metszet, üres [PackedVector3Array] az eredmény. Metszés esetén a tömb a metszéspontot és a henger azon a ponton vett normálvektorát tartalmazza."
+
+#: doc/classes/Geometry3D.xml
+msgid "Checks if the segment ([param from], [param to]) intersects the sphere that is located at [param sphere_position] and has radius [param sphere_radius]. If no, returns an empty [PackedVector3Array]. If yes, returns a [PackedVector3Array] containing the point of intersection and the sphere's normal at the point of intersection."
+msgstr "Ellenőrzi, hogy a [param from] és [param to] végpontú szakasz metszi-e a [param sphere_position] középpontú, [param sphere_radius] sugarú gömböt. Ha nincs metszet, üres [PackedVector3Array] az eredmény. Metszés esetén olyan [PackedVector3Array] tömböt ad vissza, amely a metszéspontot és a gömb azon a ponton vett normálvektorát tartalmazza."
+
+#: doc/classes/Geometry3D.xml
+msgid "Tests if the segment ([param from], [param to]) intersects the triangle [param a], [param b], [param c]. If yes, returns the point of intersection as [Vector3]. If no intersection takes place, returns [code]null[/code]."
+msgstr "Ellenőrzi, hogy a [param from] és [param to] végpontú szakasz metszi-e a [param a], [param b] és [param c] csúcspontú háromszöget. Ha van metszéspont, [Vector3] értékként adja vissza, egyébként [code]null[/code] az eredmény."
+
+#: doc/classes/Geometry3D.xml
+msgid "Tetrahedralizes the volume specified by a discrete set of [param points] in 3D space, ensuring that no point lies within the circumsphere of any resulting tetrahedron. The method returns a [PackedInt32Array] where each tetrahedron consists of four consecutive point indices into the [param points] array (resulting in an array with [code]n * 4[/code] elements, where [code]n[/code] is the number of tetrahedra found). If the tetrahedralization is unsuccessful, an empty [PackedInt32Array] is returned."
+msgstr "A térben megadott [param points] pontok által meghatározott térfogatot úgy bontja tetraéderekre, hogy egyik megadott pont se essen a kapott tetraéderek köré írt gömbök belsejébe. A visszaadott [PackedInt32Array] tömbben minden tetraédert négy egymást követő, a [param points] tömbre mutató index jelöl. A tömb [code]n * 4[/code] elemet tartalmaz, ahol [code]n[/code] a megtalált tetraéderek száma. Sikertelen felbontás esetén üres [PackedInt32Array] az eredmény."
+
+#: doc/classes/AABB.xml
+msgid "A 3D axis-aligned bounding box."
+msgstr "A koordinátatengelyekhez igazított háromdimenziós befoglaló doboz."
