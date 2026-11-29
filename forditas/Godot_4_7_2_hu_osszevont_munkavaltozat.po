@@ -70566,3 +70566,203 @@ msgstr "[code]true[/code] értéket ad vissza, ha a két egész koordinátás t�
 #: doc/classes/Rect2i.xml
 msgid "Returns [code]true[/code] if both [member position] and [member size] of the rectangles are equal, respectively."
 msgstr "[code]true[/code] értéket ad vissza, ha a két egész koordinátás téglalap [member position] és [member size] értéke páronként megegyezik."
+
+#: doc/classes/Plane.xml
+msgid "A plane in Hessian normal form."
+msgstr "Sík Hesse-féle normálalakban."
+
+#: doc/classes/Plane.xml
+msgid "Constructs a default-initialized [Plane] with all components set to [code]0[/code]."
+msgstr "Olyan alapértelmezett [Plane] értéket hoz létre, amelynek minden komponense [code]0[/code]."
+
+#: doc/classes/Plane.xml
+msgid "Constructs a [Plane] as a copy of the given [Plane]."
+msgstr "A megadott [Plane] másolataként hoz létre új [Plane] értéket."
+
+#: doc/classes/Plane.xml
+msgid "Creates a plane from the normal vector. The plane will intersect the origin.\nThe [param normal] of the plane must be a unit vector."
+msgstr "A megadott normálvektorból hoz létre síkot. A sík áthalad az origón.\nA sík [param normal] vektora egységvektor legyen."
+
+#: doc/classes/Plane.xml
+msgid "Creates a plane from the normal vector and a point on the plane.\nThe [param normal] of the plane must be a unit vector."
+msgstr "A normálvektorból és a sík egy pontjából hozza létre a síkot.\nA [param normal] egységvektor legyen."
+
+#: doc/classes/Plane.xml
+msgid "Creates a plane from the three points, given in clockwise order."
+msgstr "Három, az óramutató járásával megegyező sorrendben megadott pontból hoz létre síkot."
+
+#: doc/classes/Plane.xml
+msgid "Returns the intersection point of the three planes [param b], [param c] and this plane. If no intersection is found, [code]null[/code] is returned."
+msgstr "Visszaadja ennek a síknak, valamint a [param b] és a [param c] síknak a közös metszéspontját. Ha nincs ilyen pont, [code]null[/code] értéket ad vissza."
+
+#: doc/classes/Plane.xml
+msgid "Returns the intersection point of a segment from position [param from] to position [param to] with this plane. If no intersection is found, [code]null[/code] is returned."
+msgstr "Visszaadja a [param from] pontból a [param to] pontba tartó szakasz és a sík metszéspontját. Ha nincs metszéspont, [code]null[/code] értéket ad vissza."
+
+#: doc/classes/Plane.xml
+msgid "Returns [code]true[/code] if this plane is finite, by calling [method @GlobalScope.is_finite] on each component."
+msgstr "[code]true[/code] értéket ad vissza, ha a sík minden komponense véges. Ehhez mindegyikre meghívja az [method @GlobalScope.is_finite] függvényt."
+
+#: doc/classes/Plane.xml
+msgid "Returns a copy of the plane, with normalized [member normal] (so it's a unit vector). Returns [code]Plane(0, 0, 0, 0)[/code] if [member normal] can't be normalized (it has zero length)."
+msgstr "A sík olyan másolatát adja vissza, amelynek [member normal] vektora egységnyi hosszúságú. Ha a [member normal] hossza nulla, és ezért nem normalizálható, [code]Plane(0, 0, 0, 0)[/code] az eredmény."
+
+#: doc/classes/Plane.xml
+msgid "The distance from the origin to the plane, expressed in terms of [member normal] (according to its direction and magnitude). Actual absolute distance from the origin to the plane can be calculated as [code]abs(d) / normal.length()[/code] (if [member normal] has zero length then this [Plane] does not represent a valid plane).\nIn the scalar equation of the plane [code]ax + by + cz = d[/code], this is [code skip-lint]d[/code], while the [code](a, b, c)[/code] coordinates are represented by the [member normal] property."
+msgstr "A sík origótól való távolságát a [member normal] vektor iránya és hossza szerint kifejező érték. A tényleges, előjel nélküli távolság [code]abs(d) / normal.length()[/code]. Ha a [member normal] hossza nulla, ez a [Plane] érték érvénytelen.\nA sík [code]ax + by + cz = d[/code] egyenletében ez a [code skip-lint]d[/code] érték. Az [code](a, b, c)[/code] összetevőket a [member normal] tulajdonság tartalmazza."
+
+#: doc/classes/Plane.xml
+msgid "The normal of the plane, typically a unit vector. Shouldn't be a zero vector as [Plane] with such [member normal] does not represent a valid plane.\nIn the scalar equation of the plane [code]ax + by + cz = d[/code], this is the vector [code](a, b, c)[/code], where [code skip-lint]d[/code] is the [member d] property."
+msgstr "A sík rendszerint egységnyi hosszúságú normálvektora. Nulla hosszúságú [member normal] esetén a [Plane] érték érvénytelen.\nA sík [code]ax + by + cz = d[/code] egyenletében ez az [code](a, b, c)[/code] vektor. Az egyenlet [code skip-lint]d[/code] értékét a [member d] tulajdonság tárolja."
+
+#: doc/classes/Plane.xml
+msgid "The X component of the plane's [member normal] vector."
+msgstr "A sík [member normal] vektorának X komponense."
+
+#: doc/classes/Plane.xml
+msgid "The Y component of the plane's [member normal] vector."
+msgstr "A sík [member normal] vektorának Y komponense."
+
+#: doc/classes/Plane.xml
+msgid "The Z component of the plane's [member normal] vector."
+msgstr "A sík [member normal] vektorának Z komponense."
+
+#: doc/classes/Plane.xml
+msgid "A plane that extends in the Y and Z axes (normal vector points +X)."
+msgstr "Az Y és Z tengelyt tartalmazó sík. A normálvektora a pozitív X irányba mutat."
+
+#: doc/classes/Plane.xml
+msgid "A plane that extends in the X and Z axes (normal vector points +Y)."
+msgstr "Az X és Z tengelyt tartalmazó sík. A normálvektora a pozitív Y irányba mutat."
+
+#: doc/classes/Plane.xml
+msgid "A plane that extends in the X and Y axes (normal vector points +Z)."
+msgstr "Az X és Y tengelyt tartalmazó sík. A normálvektora a pozitív Z irányba mutat."
+
+#: doc/classes/Plane.xml
+msgid "Returns [code]true[/code] if the planes are not equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable."
+msgstr "[code]true[/code] értéket ad vissza, ha a két sík értéke eltér.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt megbízhatóbb lehet a síkok [method is_equal_approx] metódussal való összehasonlítása."
+
+#: doc/classes/Plane.xml
+msgid "Inversely transforms (multiplies) the [Plane] by the given [Transform3D] transformation matrix.\n[code]plane * transform[/code] is equivalent to [code]transform.affine_inverse() * plane[/code]. See [method Transform3D.affine_inverse]."
+msgstr "A megadott [Transform3D] mátrix inverzével transzformálja a [Plane] síkot.\nA [code]plane * transform[/code] kifejezés egyenértékű a [code]transform.affine_inverse() * plane[/code] kifejezéssel. Lásd még a [method Transform3D.affine_inverse] metódust."
+
+#: doc/classes/Plane.xml
+msgid "Returns [code]true[/code] if the planes are exactly equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable."
+msgstr "[code]true[/code] értéket ad vissza, ha a két sík értéke pontosan megegyezik.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt megbízhatóbb lehet a síkok [method is_equal_approx] metódussal való összehasonlítása."
+
+#: doc/classes/Plane.xml
+msgid "Returns the same value as if the [code]+[/code] was not there. Unary [code]+[/code] does nothing, but sometimes it can make your code more readable."
+msgstr "Ugyanazt az értéket adja vissza, mintha nem szerepelne a [code]+[/code] jel. Az egyoperandusú [code]+[/code] értéket nem változtat, de olykor olvashatóbbá teszi a kódot."
+
+#: doc/classes/Plane.xml
+msgid "Returns the negative value of the [Plane]. This is the same as writing [code]Plane(-p.normal, -p.d)[/code]. This operation flips the direction of the normal vector and also flips the distance value, resulting in a Plane that is in the same place, but facing the opposite direction."
+msgstr "A [Plane] érték ellentettjét adja vissza, ami egyenértékű a [code]Plane(-p.normal, -p.d)[/code] kifejezéssel. Megfordítja a normálvektor irányát és a távolság előjelét, így a sík ugyanott marad, de az ellenkező irányba néz."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns the inverted version of this transform. Unlike [method inverse], this method works with almost any basis, including non-uniform ones, but is slower.\n[b]Note:[/b] For this method to return correctly, the transform's basis needs to have a determinant that is not exactly [code]0.0[/code] (see [method determinant])."
+msgstr "A transzformáció inverzét adja vissza. A [method inverse] metódusnál lassabb, viszont szinte bármilyen bázissal működik, akár tengelyenként eltérő skálázással is.\n[b]Megjegyzés:[/b] A helyes eredményhez a bázis determinánsa nem lehet pontosan [code]0.0[/code] (lásd [method determinant])."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns a copy of the [param v] vector, transformed (multiplied) by the inverse transform basis's matrix (see [method inverse]). This method ignores the [member origin].\n[b]Note:[/b] This method assumes that this transform's basis is [i]orthonormal[/i] (see [method orthonormalized]). If the basis is not orthonormal, [code]transform.affine_inverse().basis_xform(vector)[/code] should be used instead (see [method affine_inverse])."
+msgstr "A [param v] vektor másolatát adja vissza a transzformáció inverz bázismátrixával megszorozva (lásd [method inverse]). A [member origin] eltolást figyelmen kívül hagyja.\n[b]Megjegyzés:[/b] A metódus [i]ortonormált[/i] bázist feltételez (lásd [method orthonormalized]). Más bázis esetén a [code]transform.affine_inverse().basis_xform(vector)[/code] kifejezést használd (lásd [method affine_inverse])."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns [code]true[/code] if this transform's basis is conformal. A conformal basis is both [i]orthogonal[/i] (the axes are perpendicular to each other) and [i]uniform[/i] (the axes share the same length). This method can be especially useful during physics calculations."
+msgstr "[code]true[/code] értéket ad vissza, ha a transzformáció bázisa konform. A konform bázis [i]ortogonális[/i] (a tengelyek merőlegesek egymásra), és [i]egyenletes[/i] (a tengelyvektorok egyforma hosszúak). Ez különösen a fizikai számításoknál lehet hasznos."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns a copy of this transform rotated by the given [param angle] (in radians).\nIf [param angle] is positive, the transform is rotated clockwise.\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding rotation transform [code]R[/code] from the left, i.e., [code]R * X[/code].\nThis can be seen as transforming with respect to the global/parent frame."
+msgstr "A transzformáció [param angle] szöggel elforgatott másolatát adja vissza. A szög radiánban értendő.\nPozitív [param angle] esetén az elforgatás iránya az óramutató járásával megegyező.\nA metódus balról szorozza a megadott [code]X[/code] transzformációt a megfelelő [code]R[/code] forgatással, azaz hatékonyan számítja ki az [code]R * X[/code] szorzatot.\nAz elforgatás a globális vagy a szülő koordinátarendszerében történik."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns a copy of the transform rotated by the given [param angle] (in radians).\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding rotation transform [code]R[/code] from the right, i.e., [code]X * R[/code].\nThis can be seen as transforming with respect to the local frame."
+msgstr "A transzformáció másolatát adja vissza a megadott [param angle] szöggel elforgatva. A szög radiánban értendő.\nA metódus jobbról szorozza a megadott [code]X[/code] transzformációt a megfelelő [code]R[/code] forgatással, azaz hatékonyan számítja ki az [code]X * R[/code] szorzatot.\nAz elforgatás a helyi koordinátarendszerben történik."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns a copy of the transform scaled by the given [param scale] factor.\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding scaling transform [code]S[/code] from the left, i.e., [code]S * X[/code].\nThis can be seen as transforming with respect to the global/parent frame."
+msgstr "A transzformáció másolatát adja vissza a megadott [param scale] tényezővel skálázva.\nA metódus balról szorozza a megadott [code]X[/code] transzformációt a megfelelő [code]S[/code] skálázással, azaz hatékonyan számítja ki az [code]S * X[/code] szorzatot.\nA skálázás a globális vagy a szülő koordinátarendszerében történik."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns a copy of the transform scaled by the given [param scale] factor.\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding scaling transform [code]S[/code] from the right, i.e., [code]X * S[/code].\nThis can be seen as transforming with respect to the local frame."
+msgstr "A transzformáció [param scale] tényezővel skálázott másolatát adja vissza.\nA metódus jobbról szorozza a megadott [code]X[/code] transzformációt a megfelelő [code]S[/code] skálázással, azaz hatékonyan számítja ki az [code]X * S[/code] szorzatot.\nA skálázás a helyi koordinátarendszerben történik."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns a copy of the transform translated by the given [param offset].\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding translation transform [code]T[/code] from the left, i.e., [code]T * X[/code].\nThis can be seen as transforming with respect to the global/parent frame."
+msgstr "A transzformáció másolatát adja vissza a megadott [param offset] vektorral eltolva.\nA metódus balról szorozza a megadott [code]X[/code] transzformációt a megfelelő [code]T[/code] eltolással, azaz hatékonyan számítja ki a [code]T * X[/code] szorzatot.\nAz eltolás a globális vagy a szülő koordinátarendszerében történik."
+
+#: doc/classes/Transform2D.xml
+msgid "Returns a copy of the transform translated by the given [param offset].\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding translation transform [code]T[/code] from the right, i.e., [code]X * T[/code].\nThis can be seen as transforming with respect to the local frame."
+msgstr "A transzformáció [param offset] vektorral eltolt másolatát adja vissza.\nA metódus jobbról szorozza a megadott [code]X[/code] transzformációt a megfelelő [code]T[/code] eltolással, azaz hatékonyan számítja ki az [code]X * T[/code] szorzatot.\nAz eltolás a helyi koordinátarendszerben történik."
+
+#: doc/classes/Transform2D.xml
+msgid "Transforms (multiplies) this transform by the [param right] transform.\nThis is the operation performed between parent and child [CanvasItem] nodes.\n[b]Note:[/b] If you need to only modify one attribute of this transform, consider using one of the following methods, instead:\n- For translation, see [method translated] or [method translated_local].\n- For rotation, see [method rotated] or [method rotated_local].\n- For scale, see [method scaled] or [method scaled_local]."
+msgstr "Megszorozza ezt a transzformációt a jobb oldali [param right] transzformációval.\nEz a szülő és a gyermek [CanvasItem] csomópont közötti transzformációs művelet.\n[b]Megjegyzés:[/b] Egyetlen tulajdonság módosításához használhatod a következő metódusokat is.\n- Eltoláshoz lásd a [method translated] vagy a [method translated_local] metódust.\n- Forgatáshoz lásd a [method rotated] vagy a [method rotated_local] metódust.\n- Skálázáshoz lásd a [method scaled] vagy a [method scaled_local] metódust."
+
+#: doc/classes/Transform3D.xml
+msgid "The [Transform3D] built-in [Variant] type is a 3×4 matrix representing a transformation in 3D space. It contains a [Basis], which on its own can represent rotation, scale, and shear. Additionally, combined with its own [member origin], the transform can also represent a translation.\nFor a general introduction, see the [url=$DOCS_URL/tutorials/math/matrices_and_transforms.html]Matrices and transforms[/url] tutorial.\n[b]Note:[/b] Godot uses a [url=https://en.wikipedia.org/wiki/Right-hand_rule]right-handed coordinate system[/url], which is a common standard. For directions, the convention for built-in types like [Camera3D] is for -Z to point forward (+X is right, +Y is up, and +Z is back). Other objects may use different direction conventions. For more information, see the [url=$DOCS_URL/tutorials/assets_pipeline/importing_3d_scenes/model_export_considerations.html#d-asset-direction-conventions]3D asset direction conventions[/url] tutorial.\n[b]Note:[/b] In a boolean context, a Transform3D will evaluate to [code]false[/code] if it's equal to [constant IDENTITY]. Otherwise, a Transform3D will always evaluate to [code]true[/code]."
+msgstr "A [Transform3D] beépített [Variant] típus egy térbeli transzformációt ábrázoló 3×4-es mátrix. A benne foglalt [Basis] bázis forgatást, skálázást és nyírást tárolhat. A [member origin] értékkel együtt a transzformáció eltolást is leírhat.\nÁltalános bevezetésként lásd a [url=$DOCS_URL/tutorials/math/matrices_and_transforms.html]Mátrixok és transzformációk[/url] útmutatót.\n[b]Megjegyzés:[/b] A Godot a széles körben használt [url=https://en.wikipedia.org/wiki/Right-hand_rule]jobbkezes koordinátarendszert[/url] használja. A beépített típusoknál, például a [Camera3D] esetén, a −Z előre mutat, a +X jobbra, a +Y felfelé, a +Z pedig hátrafelé. Más objektumok eltérő iránykonvenciókat használhatnak. A részleteket a [url=$DOCS_URL/tutorials/assets_pipeline/importing_3d_scenes/model_export_considerations.html#d-asset-direction-conventions]3D erőforrások iránykonvenciói[/url] útmutató ismerteti.\n[b]Megjegyzés:[/b] Logikai értékként a Transform3D [code]false[/code], ha megegyezik a [constant IDENTITY] értékkel. Minden más esetben [code]true[/code]."
+
+#: doc/classes/Transform3D.xml
+msgid "Constructs a [Transform3D] from a [Projection]. Because [Transform3D] is a 3×4 matrix and [Projection] is a 4×4 matrix, this operation trims the last row of the projection matrix ([code]from.x.w[/code], [code]from.y.w[/code], [code]from.z.w[/code], and [code]from.w.w[/code] are not included in the new transform)."
+msgstr "Egy [Projection] mátrixból hoz létre [Transform3D] értéket. Mivel a [Transform3D] mátrix 3×4-es, a [Projection] pedig 4×4-es, a művelet elhagyja a vetítési mátrix utolsó sorát. A [code]from.x.w[/code], [code]from.y.w[/code], [code]from.z.w[/code] és [code]from.w.w[/code] komponensek nem kerülnek át az új transzformációba."
+
+#: doc/classes/Transform3D.xml
+msgid "Returns the inverted version of this transform. Unlike [method inverse], this method works with almost any [member basis], including non-uniform ones, but is slower. See also [method Basis.inverse].\n[b]Note:[/b] For this method to return correctly, the transform's [member basis] needs to have a determinant that is not exactly [code]0.0[/code] (see [method Basis.determinant])."
+msgstr "Visszaadja a térbeli transzformáció inverzét. A [method inverse] metódusnál lassabb, viszont szinte bármilyen [member basis] bázissal működik, akár tengelyenként eltérő skálázással is. Lásd még a [method Basis.inverse] metódust.\n[b]Megjegyzés:[/b] A helyes eredményhez a transzformáció [member basis] bázisának determinánsa nem lehet pontosan [code]0.0[/code] (lásd [method Basis.determinant])."
+
+#: doc/classes/Transform3D.xml
+msgid "Returns a copy of this transform rotated around the given [param axis] by the given [param angle] (in radians).\nThe [param axis] must be a normalized vector (see [method Vector3.normalized]). If [param angle] is positive, the basis is rotated counter-clockwise around the axis.\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding rotation transform [code]R[/code] from the left, i.e., [code]R * X[/code].\nThis can be seen as transforming with respect to the global/parent frame."
+msgstr "A transzformáció másolatát adja vissza a [param axis] tengely körül [param angle] radiánnal elforgatva.\nA [param axis] egységvektor legyen (lásd [method Vector3.normalized]). Pozitív [param angle] esetén a bázis az óramutató járásával ellentétes irányban fordul el a tengely körül.\nA metódus balról szorozza a megadott [code]X[/code] térbeli transzformációt a megfelelő [code]R[/code] forgatással, azaz hatékonyan számítja ki az [code]R * X[/code] szorzatot.\nA térbeli elforgatás a globális vagy a szülő koordinátarendszerében történik."
+
+#: doc/classes/Transform3D.xml
+msgid "Returns a copy of this transform rotated around the given [param axis] by the given [param angle] (in radians).\nThe [param axis] must be a normalized vector in the transform's local coordinate system. For example, to rotate around the local X-axis, use [constant Vector3.RIGHT].\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding rotation transform [code]R[/code] from the right, i.e., [code]X * R[/code].\nThis can be seen as transforming with respect to the local frame."
+msgstr "A transzformáció [param axis] tengely körül [param angle] radiánnal elforgatott másolatát adja vissza.\nA [param axis] a transzformáció helyi koordinátarendszerében megadott egységvektor legyen. A helyi X tengely körüli forgatáshoz például a [constant Vector3.RIGHT] állandót használhatod.\nA metódus jobbról szorozza a megadott [code]X[/code] térbeli transzformációt a megfelelő [code]R[/code] forgatással, azaz hatékonyan számítja ki az [code]X * R[/code] szorzatot.\nA térbeli elforgatás a helyi koordinátarendszerben történik."
+
+#: doc/classes/Transform3D.xml
+msgid "Returns a copy of this transform scaled by the given [param scale] factor.\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding scaling transform [code]S[/code] from the left, i.e., [code]S * X[/code].\nThis can be seen as transforming with respect to the global/parent frame."
+msgstr "A térbeli transzformáció másolatát adja vissza a megadott [param scale] tényezővel skálázva.\nA metódus balról szorozza a megadott [code]X[/code] térbeli transzformációt a megfelelő [code]S[/code] skálázással, azaz hatékonyan számítja ki az [code]S * X[/code] szorzatot.\nA térbeli skálázás a globális vagy a szülő koordinátarendszerében történik."
+
+#: doc/classes/Transform3D.xml
+msgid "Returns a copy of this transform scaled by the given [param scale] factor.\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding scaling transform [code]S[/code] from the right, i.e., [code]X * S[/code].\nThis can be seen as transforming with respect to the local frame."
+msgstr "A térbeli transzformáció [param scale] tényezővel skálázott másolatát adja vissza.\nA metódus jobbról szorozza a megadott [code]X[/code] térbeli transzformációt a megfelelő [code]S[/code] skálázással, azaz hatékonyan számítja ki az [code]X * S[/code] szorzatot.\nA térbeli skálázás a helyi koordinátarendszerben történik."
+
+#: doc/classes/Transform3D.xml
+msgid "Returns a copy of this transform translated by the given [param offset].\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding translation transform [code]T[/code] from the left, i.e., [code]T * X[/code].\nThis can be seen as transforming with respect to the global/parent frame."
+msgstr "A térbeli transzformáció másolatát adja vissza a megadott [param offset] vektorral eltolva.\nA metódus balról szorozza a megadott [code]X[/code] térbeli transzformációt a megfelelő [code]T[/code] eltolással, azaz hatékonyan számítja ki a [code]T * X[/code] szorzatot.\nA térbeli eltolás a globális vagy a szülő koordinátarendszerében történik."
+
+#: doc/classes/Transform3D.xml
+msgid "Returns a copy of this transform translated by the given [param offset].\nThis method is an optimized version of multiplying the given transform [code]X[/code] with a corresponding translation transform [code]T[/code] from the right, i.e., [code]X * T[/code].\nThis can be seen as transforming with respect to the local frame."
+msgstr "A térbeli transzformáció [param offset] vektorral eltolt másolatát adja vissza.\nA metódus jobbról szorozza a megadott [code]X[/code] térbeli transzformációt a megfelelő [code]T[/code] eltolással, azaz hatékonyan számítja ki az [code]X * T[/code] szorzatot.\nA térbeli eltolás a helyi koordinátarendszerben történik."
+
+#: doc/classes/Transform3D.xml
+msgid "Transforms (multiplies) this transform by the [param right] transform.\nThis is the operation performed between parent and child [Node3D]s.\n[b]Note:[/b] If you need to only modify one attribute of this transform, consider using one of the following methods, instead:\n- For translation, see [method translated] or [method translated_local].\n- For rotation, see [method rotated] or [method rotated_local].\n- For scale, see [method scaled] or [method scaled_local]."
+msgstr "Megszorozza ezt a térbeli transzformációt a jobb oldali [param right] transzformációval.\nEz a szülő és a gyermek [Node3D] csomópont közötti transzformációs művelet.\n[b]Megjegyzés:[/b] Egyetlen tulajdonság módosításához használhatod a következő metódusokat is.\n- Eltoláshoz lásd a [method translated] vagy a [method translated_local] metódust.\n- Forgatáshoz lásd a [method rotated] vagy a [method rotated_local] metódust.\n- Skálázáshoz lásd a [method scaled] vagy a [method scaled_local] metódust."
+
+#: doc/classes/Basis.xml
+msgid "Constructs a [Basis] that only represents rotation, rotated around the [param axis] by the given [param angle], in radians. The axis must be a normalized vector.\n[b]Note:[/b] This is the same as using [method rotated] on the [constant IDENTITY] basis. With more than one angle consider using [method from_euler], instead."
+msgstr "Olyan [Basis] bázist hoz létre, amely kizárólag a [param axis] tengely körüli, [param angle] radiánnyi forgatást ábrázolja. A tengelynek egységvektornak kell lennie.\n[b]Megjegyzés:[/b] Egyenértékű a [method rotated] metódus használatával a [constant IDENTITY] bázison. Több forgatási szöghöz a [method from_euler] metódust használhatod."
+
+#: doc/classes/Basis.xml
+msgid "Returns [code]true[/code] if this basis is orthonormal. An orthonormal basis is both [i]orthogonal[/i] (the axes are perpendicular to each other) and [i]normalized[/i] (the length of every axis is [code]1.0[/code]). This method can be especially useful during physics calculations."
+msgstr "[code]true[/code] értéket ad vissza, ha a bázis ortonormált. Az ortonormált bázis [i]ortogonális[/i] (a tengelyek merőlegesek egymásra) és [i]normalizált[/i] (minden tengelyvektor hossza [code]1.0[/code]). Ez különösen fizikai számításoknál lehet hasznos."
+
+#: doc/classes/Basis.xml
+msgid "Returns the transposed dot product between [param with] and the [member x] axis (see [method transposed]).\nThis is equivalent to [code]basis.x.dot(vector)[/code]."
+msgstr "A transzponált bázismátrixszal történő szorzás X komponensét adja meg. Ez a [param with] vektor és a [member x] tengely skaláris szorzata (lásd [method transposed]).\nEgyenértékű a [code]basis.x.dot(vector)[/code] kifejezéssel."
+
+#: doc/classes/Basis.xml
+msgid "Returns the transposed dot product between [param with] and the [member y] axis (see [method transposed]).\nThis is equivalent to [code]basis.y.dot(vector)[/code]."
+msgstr "A transzponált bázismátrixszal történő szorzás Y komponensét adja meg. Ez a [param with] vektor és a [member y] tengely skaláris szorzata (lásd [method transposed]).\nEgyenértékű a [code]basis.y.dot(vector)[/code] kifejezéssel."
+
+#: doc/classes/Basis.xml
+msgid "Returns the transposed dot product between [param with] and the [member z] axis (see [method transposed]).\nThis is equivalent to [code]basis.z.dot(vector)[/code]."
+msgstr "A transzponált bázismátrixszal történő szorzás Z komponensét adja meg. Ez a [param with] vektor és a [member z] tengely skaláris szorzata (lásd [method transposed]).\nEgyenértékű a [code]basis.z.dot(vector)[/code] kifejezéssel."
+
+#: doc/classes/Basis.xml
+msgid "Returns [code]true[/code] if the components of both [Basis] matrices are not equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable."
+msgstr "[code]true[/code] értéket ad vissza, ha a két [Basis] mátrix legalább egy megfelelő komponense eltér.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt megbízhatóbb lehet a bázisok [method is_equal_approx] metódussal való összehasonlítása."
+
+#: doc/classes/Basis.xml
+msgid "Accesses each axis (column) of this basis by their index. Index [code]0[/code] is the same as [member x], index [code]1[/code] is the same as [member y], and index [code]2[/code] is the same as [member z].\n[b]Note:[/b] In C++, this operator accesses the rows of the basis matrix, [i]not[/i] the columns. For the same behavior as scripting languages, use the [code]set_column[/code] and [code]get_column[/code] methods."
+msgstr "A bázis tengelyeit, vagyis a mátrix oszlopait index alapján éri el. A [code]0[/code] a [member x], az [code]1[/code] a [member y], a [code]2[/code] pedig a [member z] tengelynek felel meg.\n[b]Megjegyzés:[/b] C++-ban ez az operátor a bázismátrix sorait éri el, az oszlopokat [i]nem[/i]. A szkriptnyelvekkel egyező működéshez a [code]set_column[/code] és [code]get_column[/code] metódust használd."
