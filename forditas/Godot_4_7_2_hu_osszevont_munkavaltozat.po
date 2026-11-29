@@ -68166,3 +68166,203 @@ msgstr "Az ízület helyzetadata érvényes."
 #: doc/classes/XRBodyTracker.xml
 msgid "The joint's position is actively tracked. May not be set if tracking has been temporarily lost."
 msgstr "A rendszer aktívan követi az ízület helyzetét. A követés átmeneti elvesztésekor a bitjelző törlődhet."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifier.xml
+msgid "Binding modifier base class."
+msgstr "A hozzárendelés-módosítók alaposztálya."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifier.xml
+msgid "Binding modifier base class. Subclasses implement various modifiers that alter how an OpenXR runtime processes inputs."
+msgstr "A hozzárendelés-módosítók alaposztálya. A származtatott osztályok különféle módosítókat valósítanak meg, amelyek megváltoztatják, hogyan dolgozza fel a bemeneteket az OpenXR-futtatókörnyezet."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifier.xml
+msgid "Return the description of this class that is used for the title bar of the binding modifier editor."
+msgstr "Visszaadja az osztály leírását, amely a hozzárendelés-módosító szerkesztőjének címsorában jelenik meg."
+
+#: modules/openxr/doc_classes/OpenXRBindingModifier.xml
+msgid "Returns the data that is sent to OpenXR when submitting the suggested interacting bindings this modifier is a part of.\n[b]Note:[/b] This must be data compatible with an [code]XrBindingModificationBaseHeaderKHR[/code] structure."
+msgstr "Visszaadja a módosító adatait. A Godot ezeket akkor adja át az OpenXR-nek, amikor beküldi a módosítót tartalmazó javasolt interakciós hozzárendeléseket.\n[b]Megjegyzés:[/b] Az adatoknak kompatibilisnek kell lenniük az [code]XrBindingModificationBaseHeaderKHR[/code] struktúrával."
+
+#: modules/openxr/doc_classes/OpenXRIPBindingModifier.xml
+msgid "Binding modifier that applies directly on an interaction profile."
+msgstr "Közvetlenül egy interakciós profilra alkalmazott hozzárendelés-módosító."
+
+#: modules/openxr/doc_classes/OpenXRActionBindingModifier.xml
+msgid "Binding modifier that applies on individual actions related to an interaction profile."
+msgstr "Egy interakciós profilhoz tartozó egyedi műveletekre alkalmazott hozzárendelés-módosító."
+
+#: modules/openxr/doc_classes/OpenXRAnalogThresholdModifier.xml
+msgid "The analog threshold binding modifier can modify a float input to a boolean input with specified thresholds."
+msgstr "Az analóg küszöbértéket használó hozzárendelés-módosító a megadott küszöbértékekkel alakítja logikai értékké a lebegőpontos bemenetet."
+
+#: modules/openxr/doc_classes/OpenXRAnalogThresholdModifier.xml
+msgid "The analog threshold binding modifier can modify a float input to a boolean input with specified thresholds.\nSee [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_VALVE_analog_threshold]XR_VALVE_analog_threshold[/url] for in-depth details."
+msgstr "Az analóg küszöbértéket használó hozzárendelés-módosító a megadott küszöbértékekkel alakítja logikai értékké a lebegőpontos bemenetet.\nA részleteket az [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_VALVE_analog_threshold]XR_VALVE_analog_threshold[/url] bővítmény leírása ismerteti."
+
+#: modules/openxr/doc_classes/OpenXRAnalogThresholdModifier.xml
+msgid "Haptic pulse to emit when the user releases the input."
+msgstr "A bemenet felengedésekor kiváltott haptikus impulzus."
+
+#: modules/openxr/doc_classes/OpenXRAnalogThresholdModifier.xml
+msgid "When our input value falls below this, our output becomes [code]false[/code]."
+msgstr "Ha a bemeneti érték e küszöb alá esik, a kimenet [code]false[/code] lesz."
+
+#: modules/openxr/doc_classes/OpenXRAnalogThresholdModifier.xml
+msgid "Haptic pulse to emit when the user presses the input."
+msgstr "A bemenet lenyomásakor kiváltott haptikus impulzus."
+
+#: modules/openxr/doc_classes/OpenXRAnalogThresholdModifier.xml
+msgid "When our input value is equal or larger than this value, our output becomes [code]true[/code]. It stays [code]true[/code] until it falls under the [member off_threshold] value."
+msgstr "Ha a bemeneti érték eléri vagy meghaladja ezt a küszöböt, a kimenet [code]true[/code] lesz. A kimenet addig marad [code]true[/code], amíg a bemeneti érték az [member off_threshold] küszöb alá nem esik."
+
+#: modules/openxr/doc_classes/OpenXRDpadBindingModifier.xml
+msgid "The DPad binding modifier converts an axis input to a dpad output."
+msgstr "A D-pad hozzárendelés-módosító a tengelybemenetből iránygombjeleket állít elő."
+
+#: modules/openxr/doc_classes/OpenXRDpadBindingModifier.xml
+msgid "The DPad binding modifier converts an axis input to a dpad output, emulating a DPad. New input paths for each dpad direction will be added to the interaction profile. When bound to actions the DPad emulation will be activated. You should [b]not[/b] combine dpad inputs with normal inputs in the same action set for the same control, this will result in an error being returned when suggested bindings are submitted to OpenXR.\nSee [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_EXT_dpad_binding]XR_EXT_dpad_binding[/url] for in-depth details.\n[b]Note:[/b] If the DPad binding modifier extension is enabled, all dpad binding paths will be available in the action map. Adding the modifier to an interaction profile allows you to further customize the behavior."
+msgstr "A D-pad hozzárendelés-módosító a tengelybemenetből iránygombokat emulál. Minden irányhoz új bemeneti útvonal kerül az interakciós profilba. Az emuláció akkor aktiválódik, amikor ezeket az útvonalakat műveletekhez rendeljük. Ugyanazon vezérlőelemhez és műveletkészlethez tartozó D-pad-bemeneteket [b]tilos[/b] a normál bemenetekkel együtt használni. Ilyenkor az OpenXR hibát jelez a javasolt hozzárendelések beküldésekor.\nA részleteket az [url=https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_EXT_dpad_binding]XR_EXT_dpad_binding[/url] bővítmény leírása ismerteti.\n[b]Megjegyzés:[/b] A D-pad hozzárendelés-módosító bővítmény engedélyezésekor a művelettérképen minden D-pad-hozzárendelési útvonal elérhető. A működés tovább szabályozható, ha a módosítót hozzáadjuk egy interakciós profilhoz."
+
+#: modules/openxr/doc_classes/OpenXRDpadBindingModifier.xml
+msgid "Action set for which this dpad binding modifier is active."
+msgstr "A műveletkészlet, amelyben ez a D-pad hozzárendelés-módosító aktív."
+
+#: modules/openxr/doc_classes/OpenXRDpadBindingModifier.xml
+msgid "Input path for this dpad binding modifier."
+msgstr "A D-pad hozzárendelés-módosító bemeneti útvonala."
+
+#: modules/openxr/doc_classes/OpenXRDpadBindingModifier.xml
+msgid "The angle of each wedge that identifies the 4 directions of the emulated dpad."
+msgstr "Az emulált D-pad négy irányához tartozó körcikkek szöge."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Base class for XR interface extensions (plugins)."
+msgstr "Az XR-interfészek bővítményeinek alaposztálya."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "External XR interface plugins should inherit from this class."
+msgstr "A külső XR-interfészbővítményeket ebből az osztályból kell származtatni."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Called if interface is active and queues have been submitted."
+msgstr "Aktív interfész esetén a motor a grafikus parancsok beküldése után hívja meg."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Return [code]true[/code] if anchor detection is enabled for this interface."
+msgstr "[code]true[/code] értéket ad vissza, ha az interfész horgonyészlelése engedélyezve van."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the camera feed ID for the [CameraFeed] registered with the [CameraServer] that should be presented as the background on an AR capable device (if applicable)."
+msgstr "A [CameraServer] kiszolgálónál regisztrált [CameraFeed] azonosítóját adja vissza. AR-t támogató eszközön ez a kamera élőképét adja a háttérhez, ha a funkció használható."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the [Transform3D] that positions the [XRCamera3D] in the world."
+msgstr "Visszaadja azt a [Transform3D] transzformációt, amely az [XRCamera3D] csomópontot elhelyezi a világban."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the capabilities of this interface."
+msgstr "Visszaadja az interfész képességeit."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Return color texture into which to render (if applicable)."
+msgstr "Visszaadja azt a színtextúrát, amelyre renderelni kell, ha ilyen textúra rendelkezésre áll."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Return depth texture into which to render (if applicable)."
+msgstr "Visszaadja azt a mélységtextúrát, amelyre renderelni kell, ha ilyen textúra rendelkezésre áll."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the name of this interface."
+msgstr "Visszaadja az interfész nevét."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns a [PackedVector3Array] that represents the play areas boundaries (if applicable)."
+msgstr "A játéktér határát leíró [PackedVector3Array] tömböt ad vissza, ha a játéktér határa lekérdezhető."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the play area mode that sets up our play area."
+msgstr "Visszaadja a játéktér kialakításához használt üzemmódot."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the projection matrix for the given view as a [PackedFloat64Array]."
+msgstr "A megadott nézet vetítési mátrixát [PackedFloat64Array] formájában adja vissza."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the size of our render target for this interface, this overrides the size of the [Viewport] marked as the xr viewport."
+msgstr "Visszaadja az interfész renderelési céljának méretét, amely felülírja az XR-nézetablakként megjelölt [Viewport] méretét."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns a [PackedStringArray] with pose names configured by this interface. Note that user configuration can override this list."
+msgstr "Az interfész által beállított pózneveket egy [PackedStringArray] tömbben adja vissza. A felhasználói beállítások felülírhatják a listát."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns a [PackedStringArray] with tracker names configured by this interface. Note that user configuration can override this list."
+msgstr "Az interfész által beállított követőneveket egy [PackedStringArray] tömbben adja vissza. A felhasználói beállítások felülírhatják a listát."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns a [Dictionary] with system information related to this interface."
+msgstr "Az interfész rendszeradatait egy [Dictionary] formájában adja vissza."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the current status of our tracking."
+msgstr "Visszaadja a követés aktuális állapotát."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns a [Transform3D] for a given view."
+msgstr "A megadott nézet [Transform3D] transzformációját adja vissza."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Return velocity texture into which to render (if applicable)."
+msgstr "Visszaadja azt a sebességtextúrát, amelyre renderelni kell, ha ilyen textúra rendelkezésre áll."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the number of views this interface requires, 1 for mono, 2 for stereoscopic."
+msgstr "Visszaadja az interfészhez szükséges nézetek számát. Monoszkopikus megjelenítésnél 1, sztereoszkopikus megjelenítésnél 2."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns the format of the texture returned by [method _get_vrs_texture]."
+msgstr "Visszaadja az [method _get_vrs_texture] által visszaadott textúra formátumát."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Initializes the interface, returns [code]true[/code] on success."
+msgstr "Inicializálja az interfészt. Siker esetén [code]true[/code] értéket ad vissza."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Called after the XR [Viewport] draw logic has completed."
+msgstr "Az XR [Viewport] kirajzolásának befejezése után hívódik meg."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Called if this is our primary [XRInterfaceExtension] before we start processing a [Viewport] for every active XR [Viewport], returns [code]true[/code] if that viewport should be rendered. An XR interface may return [code]false[/code] if the user has taken off their headset and we can pause rendering."
+msgstr "Az elsődleges [XRInterfaceExtension] ezen metódusát a motor minden aktív XR [Viewport] esetén, az adott [Viewport] feldolgozása előtt hívja meg. [code]true[/code] értéket ad vissza, ha a nézetablakot renderelni kell. Az XR-interfész például [code]false[/code] értéket adhat vissza, ha a felhasználó levette a fejszettet, és a renderelés szüneteltethető."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Called if this [XRInterfaceExtension] is active before rendering starts. Most XR interfaces will sync tracking at this point in time."
+msgstr "A motor a renderelés megkezdése előtt hívja meg, ha ez az [XRInterfaceExtension] aktív. A legtöbb XR-interfész ekkor szinkronizálja a követési adatokat."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Called if this [XRInterfaceExtension] is active before our physics and game process is called. Most XR interfaces will update its [XRPositionalTracker]s at this point in time."
+msgstr "Ha ez az [XRInterfaceExtension] aktív, a motor a fizikai és játékbeli feldolgozás előtt hívja meg. A legtöbb XR-interfész ekkor frissíti a hozzá tartozó [XRPositionalTracker] objektumokat."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Enables anchor detection on this interface if supported."
+msgstr "Engedélyezi az interfész horgonyészlelését, ha az támogatott."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Set the play area mode for this interface."
+msgstr "Beállítja az interfész játéktérmódját."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns [code]true[/code] if this interface supports this play area mode."
+msgstr "[code]true[/code] értéket ad vissza, ha az interfész támogatja a megadott játéktérmódot."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Triggers a haptic pulse to be emitted on the specified tracker."
+msgstr "Haptikus impulzust vált ki a megadott követőn."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Uninitialize the interface."
+msgstr "Leállítja az interfészt és megszünteti az inicializált állapotát."
+
+#: modules/openxr/doc_classes/OpenXRAPIExtension.xml
+msgid "Makes the OpenXR API available for GDExtension."
+msgstr "Hozzáférést biztosít az OpenXR API-hoz a GDExtension számára."
