@@ -68566,3 +68566,203 @@ msgstr "Lehetővé teszi az OpenXR-bővítmények megvalósítását GDExtension
 #: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
 msgid "[OpenXRExtensionWrapper] allows implementing OpenXR extensions with GDExtension. The extension should be registered with [method register_extension_wrapper].\nWhen [OpenXRInterface] is initialized as the primary interface and any [Viewport] has [member Viewport.use_xr] set to [code]true[/code], OpenXR will become involved in Godot's rendering process. If [member ProjectSettings.rendering/driver/threads/thread_model] is set to \"Separate\", Godot's renderer will run on its own thread, and special care must be taken in all [OpenXRExtensionWrapper]s in order to prevent crashes or unexpected behavior. Some virtual methods will be called on the render thread, and any data they access should not be directly written to on the main thread. This is to prevent two potential issues:\n1. Changes intended for the next frame, taking effect on the current frame. When using the \"Separate\" thread model, the main thread will immediately start working on the next frame while the render thread may still be rendering the current frame. If the main thread changes anything used by the render thread directly, the change could end up being used one frame earlier than intended.\n2. Reading and writing to the same data at the same time from different threads can lead to the render thread using data in an invalid state.\nIn most cases, the solution is to use [method RenderingServer.call_on_render_thread] to schedule [Callable]s to write to any data used on the render thread. When using the \"Separate\" thread model, these [Callable]s will run after the renderer finishes the current frame and before it starts rendering the next frame. When not using this mode, they'll run immediately, so it's recommended to always use [method RenderingServer.call_on_render_thread] in these cases, which will allow your code to do the right thing regardless of the thread model.\nAny virtual methods that run on the render thread will be noted below."
 msgstr "Az [OpenXRExtensionWrapper] lehetővé teszi az OpenXR-bővítmények megvalósítását GDExtensionnel. A bővítményt a [method register_extension_wrapper] metódussal kell regisztrálni.\nHa az [OpenXRInterface] elsődleges interfészként inicializálva van, és bármely [Viewport] [member Viewport.use_xr] tulajdonságának értéke [code]true[/code], az OpenXR részt vesz a Godot renderelésében. Ha a [member ProjectSettings.rendering/driver/threads/thread_model] értéke \"Separate\", a Godot renderelője külön szálon fut. Ilyenkor az [OpenXRExtensionWrapper] példányoknál külön figyelni kell az összeomlások és a váratlan működés elkerülésére. Egyes virtuális metódusok a renderelési szálon futnak. Az általuk használt adatokat a főszálról nem szabad közvetlenül módosítani, mert ez kétféle problémát okozhat:\n1. A következő képkockához szánt módosítás már az aktuális képkockában érvényesülhet. \"Separate\" módban a főszál rögtön nekilát a következő képkocka feldolgozásának, miközben a renderelési szál még az aktuálisat renderelheti. Ha a főszál közvetlenül módosítja a renderelési szál adatait, a módosítás egy képkockával korábban érvényesülhet.\n2. Ha különböző szálak egyszerre olvassák és írják ugyanazt az adatot, a renderelési szál érvénytelen állapotban érheti el az adatot.\nA legtöbb esetben a [method RenderingServer.call_on_render_thread] metódussal érdemes ütemezni a [Callable] objektumokat, amelyek a renderelési szál adatait módosítják. \"Separate\" módban ezek a [Callable] objektumok az aktuális képkocka renderelésének befejezése után, de a következő renderelése előtt futnak le. Más üzemmódban azonnal lefutnak. Ezért ilyen helyzetekben érdemes mindig a [method RenderingServer.call_on_render_thread] metódust használni, hogy a kód a szálkezelési módtól függetlenül megfelelően fusson.\nA lenti leírások jelzik, mely virtuális metódusok futnak a renderelési szálon."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Returns a pointer to an [code]XrCompositionLayerBaseHeader[/code] struct to provide the given composition layer.\nThis will only be called if the extension previously registered itself with [method OpenXRAPIExtension.register_composition_layer_provider].\n[b]Note:[/b] This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time [method _on_pre_render] runs."
+msgstr "A megadott kompozíciós réteg [code]XrCompositionLayerBaseHeader[/code] struktúrájának címét adja vissza.\nA motor csak akkor hívja meg, ha a bővítmény előzőleg regisztrálta magát az [method OpenXRAPIExtension.register_composition_layer_provider] metódussal.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut. A motor röviddel a hívás után használja a visszaadott adatokat, ezért azoknak az [method _on_pre_render] következő hívásáig érvényesnek kell maradniuk."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Returns a [Dictionary] of OpenXR extensions related to this extension. [param xr_version] specifies the OpenXR version we're instantiating. This will be zero if the editor requests this list to flag supported features. The [Dictionary] should contain the name of the extension, mapped to a [code]bool *[/code] cast to an integer:\n- If the [code]bool *[/code] is a [code]nullptr[/code] this extension is mandatory.\n- If the [code]bool *[/code] points to a boolean, the boolean will be updated to [code]true[/code] if the extension is enabled."
+msgstr "A hozzá kapcsolódó OpenXR-bővítményeket [Dictionary] formájában adja vissza. Az [param xr_version] a létrehozandó OpenXR-példány verziója. Értéke nulla, ha a szerkesztő a támogatott funkciók jelöléséhez kéri a listát. A [Dictionary] kulcsai a bővítmények nevei, az értékek pedig egész számmá alakított [code]bool *[/code] mutatók:\n- Ha a [code]bool *[/code] értéke [code]nullptr[/code], a bővítmény kötelező.\n- Ha a [code]bool *[/code] egy logikai változóra mutat, annak értéke [code]true[/code] lesz, ha a bővítmény engedélyezve van."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Returns a [PackedStringArray] of positional tracker names that are used within the extension wrapper."
+msgstr "A bővítményobjektum által használt helyzetkövetők neveit [PackedStringArray] tömbben adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Gets a [Dictionary] containing the default values for the properties returned by [method _get_viewport_composition_layer_extension_properties]."
+msgstr "Az [method _get_viewport_composition_layer_extension_properties] által visszaadott tulajdonságok alapértékeit [Dictionary] formájában adja vissza."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called before the OpenXR instance is created.\n[b]Note:[/b] This virtual method will be called on the main thread, however, it will be called [i]before[/i] OpenXR becomes involved in rendering, so it is safe to write to data that will be used by the render thread."
+msgstr "Az OpenXR-példány létrehozása előtt hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a főszálon fut, [i]mielőtt[/i] az OpenXR bekapcsolódna a renderelésbe. Ekkor biztonságosan írhatók a renderelési szál által később használt adatok."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called when there is an OpenXR event to process. When implementing, return [code]true[/code] if the event was handled, return [code]false[/code] otherwise."
+msgstr "Akkor hívódik meg, amikor feldolgozandó OpenXR-esemény érkezik. A megvalósítás [code]true[/code] értéket adjon vissza, ha kezelte az eseményt, egyébként [code]false[/code] értéket."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right after the OpenXR instance is created.\n[b]Note:[/b] This virtual method will be called on the main thread, however, it will be called [i]before[/i] OpenXR becomes involved in rendering, so it is safe to write to data that will be used by the render thread."
+msgstr "Közvetlenül az OpenXR-példány létrehozása után hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a főszálon fut, [i]mielőtt[/i] az OpenXR bekapcsolódna a renderelésbe. Ekkor biztonságosan írhatók a renderelési szál által később használt adatok."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right before the OpenXR instance is destroyed.\n[b]Note:[/b] This virtual method will be called on the main thread, however, it will be called [i]after[/i] OpenXR is done being involved in rendering, so it is safe to write to data that was used by the render thread."
+msgstr "Közvetlenül az OpenXR-példány megszüntetése előtt hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a főszálon fut, [i]miután[/i] az OpenXR befejezte a renderelésben való részvételét. Ekkor biztonságosan írhatók a renderelési szál által korábban használt adatok."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right after the main swapchains are (re)created.\n[b]Note:[/b] This virtual method will be called on the render thread."
+msgstr "Közvetlenül a fő képcsereláncok létrehozása vagy újbóli létrehozása után hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right after the given viewport is rendered.\n[b]Note:[/b] The draw commands might only be queued at this point, not executed.\n[b]Note:[/b] This virtual method will be called on the render thread."
+msgstr "Közvetlenül a megadott nézetablak renderelése után hívódik meg.\n[b]Megjegyzés:[/b] A rajzolási parancsok ekkor esetleg még várólistán vannak és végrehajtásra várnak.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right before the given viewport is rendered.\n[b]Note:[/b] This virtual method will be called on the render thread."
+msgstr "Közvetlenül a megadott nézetablak renderelése előtt hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right before the XR viewports begin their rendering step.\n[b]Note:[/b] This virtual method will be called on the render thread."
+msgstr "Közvetlenül az XR-nézetablakok renderelési lépése előtt hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called as part of the OpenXR process handling. This happens right before general and physics processing steps of the main loop. During this step controller data is queried and made available to game logic."
+msgstr "Az OpenXR feldolgozási lépésében hívódik meg, közvetlenül a fő ciklus általános és fizikai feldolgozása előtt. Ekkor kérdezi le a vezérlőadatokat, hogy azok elérhetők legyenek a játéklogika számára."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Allows extensions to register additional controller metadata. This function is called even when the OpenXR API is not constructed as the metadata needs to be available to the editor.\nExtensions should also provide metadata regardless of whether they are supported on the host system. The controller data is used to setup action maps for users who may have access to the relevant hardware."
+msgstr "Lehetővé teszi, hogy a bővítmények további vezérlő-metaadatokat regisztráljanak. A metódus akkor is meghívódik, ha az OpenXR API még nem jött létre, mert a metaadatoknak elérhetőknek kell lenniük a szerkesztőben.\nA bővítmények akkor is adják meg a metaadatokat, ha az adott gép nem támogatja őket. A vezérlőadatok segítségével a felhasználók beállíthatják a művelettérképeket az általuk használt eszközökhöz."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right after the OpenXR session is created.\n[b]Note:[/b] This virtual method will be called on the main thread, however, it will be called [i]before[/i] OpenXR becomes involved in rendering, so it is safe to write to data that will be used by the render thread."
+msgstr "Közvetlenül az OpenXR-munkamenet létrehozása után hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a főszálon fut, [i]mielőtt[/i] az OpenXR bekapcsolódna a renderelésbe. Ekkor biztonságosan írhatók a renderelési szál által később használt adatok."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called right before the OpenXR session is destroyed.\n[b]Note:[/b] This virtual method will be called on the main thread, however, it will be called [i]after[/i] OpenXR is done being involved in rendering, so it is safe to write to data that was used by the render thread."
+msgstr "Közvetlenül az OpenXR-munkamenet megszüntetése előtt hívódik meg.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a főszálon fut, [i]miután[/i] az OpenXR befejezte a renderelésben való részvételét. Ekkor biztonságosan írhatók a renderelési szál által korábban használt adatok."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called when the OpenXR session state is changed to exiting."
+msgstr "Akkor hívódik meg, amikor az OpenXR-munkamenet kilépési állapotba kerül."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called when the OpenXR session state is changed to idle."
+msgstr "Akkor hívódik meg, amikor az OpenXR-munkamenet tétlen állapotba kerül."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called when the OpenXR session state is changed to loss pending."
+msgstr "Akkor hívódik meg, amikor az OpenXR-munkamenet a közelgő megszakadást jelző állapotba kerül."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called when the OpenXR session state is changed to stopping."
+msgstr "Akkor hívódik meg, amikor megkezdődik az OpenXR-munkamenet leállítása."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called when OpenXR has performed its action sync."
+msgstr "Akkor hívódik meg, amikor az OpenXR szinkronizálta a műveleteket."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called when a composition layer created via [OpenXRCompositionLayer] is destroyed.\n[param layer] is a pointer to an [code]XrCompositionLayerBaseHeader[/code] struct."
+msgstr "Akkor hívódik meg, amikor megszűnik egy [OpenXRCompositionLayer] segítségével létrehozott kompozíciós réteg.\nA [param layer] egy [code]XrCompositionLayerBaseHeader[/code] struktúrára mutat."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called before [method _set_view_configuration_and_get_next_pointer] to allow the extension to reserve data for the given number of views."
+msgstr "A [method _set_view_configuration_and_get_next_pointer] hívása előtt fut. Lehetővé teszi, hogy a bővítmény helyet foglaljon a megadott számú nézet adataihoz."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Called to allow an extension to print additional information about its view configuration, if applicable. This will only be called if verbose output is enabled."
+msgstr "Lehetővé teszi, hogy a bővítmény szükség esetén további adatokat írjon ki a nézetkonfigurációjáról. Csak részletes kimenet esetén hívódik meg."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures to Android surface swapchains created by [OpenXRCompositionLayer].\n[param property_values] contains the values of the properties returned by [method _get_viewport_composition_layer_extension_properties].\n[b]Note:[/b] This virtual method will be called on the render thread."
+msgstr "További adatstruktúrákat ad az [OpenXRCompositionLayer] által létrehozott Android-felület képcsereláncaihoz.\nA [param property_values] az [method _get_viewport_composition_layer_extension_properties] által visszaadott tulajdonságok értékeit tartalmazza.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures to [code]XrFrameEndInfo[/code].\nThis will only be called if the extension previously registered itself with [method OpenXRAPIExtension.register_frame_info_extension].\n[b]Note:[/b] This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time [method _on_pre_render] runs."
+msgstr "További adatstruktúrákat ad az [code]XrFrameEndInfo[/code] struktúrához.\nA motor csak akkor hívja meg, ha a bővítmény előzőleg regisztrálta magát az [method OpenXRAPIExtension.register_frame_info_extension] metódussal.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut. A motor röviddel a hívás után használja a visszaadott adatokat, ezért azoknak az [method _on_pre_render] következő hívásáig érvényesnek kell maradniuk."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures to [code]XrFrameWaitInfo[/code].\nThis will only be called if the extension previously registered itself with [method OpenXRAPIExtension.register_frame_info_extension].\n[b]Note:[/b] This virtual method will be called on the render thread."
+msgstr "További adatstruktúrákat ad az [code]XrFrameWaitInfo[/code] struktúrához.\nA motor csak akkor hívja meg, ha a bővítmény előzőleg regisztrálta magát az [method OpenXRAPIExtension.register_frame_info_extension] metódussal.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures when each hand tracker is created."
+msgstr "További adatstruktúrákat adhat hozzá az egyes kézkövetők létrehozásakor."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures when the OpenXR instance is created. [param xr_version] specifies the OpenXR version we're instantiating."
+msgstr "További adatstruktúrákat adhat hozzá az OpenXR-példány létrehozásakor. Az [param xr_version] a létrehozandó példány OpenXR-verzióját adja meg."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Adds additional data structures to [code]XrCompositionLayerProjection[/code].\nThis will only be called if the extension previously registered itself with [method OpenXRAPIExtension.register_projection_layer_extension]."
+msgstr "További adatstruktúrákat ad az [code]XrCompositionLayerProjection[/code] struktúrához.\nA motor csak akkor hívja meg, ha a bővítmény előzőleg regisztrálta magát az [method OpenXRAPIExtension.register_projection_layer_extension] metódussal."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures to the projection view of the given [param view_index].\n[b]Note:[/b] This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time [method _on_pre_render] runs."
+msgstr "További adatstruktúrákat ad a [param view_index] által megadott vetítési nézethez.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut. A motor röviddel a hívás után használja a visszaadott adatokat, ezért azoknak az [method _on_pre_render] következő hívásáig érvényesnek kell maradniuk."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures to [code]XrReferenceSpaceCreateInfo[/code]."
+msgstr "További adatstruktúrákat ad az [code]XrReferenceSpaceCreateInfo[/code] struktúrához."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures when the OpenXR session is created."
+msgstr "További adatstruktúrákat adhat hozzá az OpenXR-munkamenet létrehozásakor."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures when creating OpenXR swapchains."
+msgstr "További adatstruktúrákat adhat hozzá az OpenXR-képcsereláncok létrehozásakor."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures when querying OpenXR system abilities."
+msgstr "További adatstruktúrákat adhat hozzá az OpenXR-rendszer képességeinek lekérdezésekor."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures when querying OpenXR view configuration."
+msgstr "További adatstruktúrákat adhat hozzá az OpenXR nézetkonfigurációjának lekérdezésekor."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures to [code]XrViewLocateInfo[/code].\nThis will only be called if the extension previously registered itself with [method OpenXRAPIExtension.register_frame_info_extension].\n[b]Note:[/b] This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time [method _on_pre_render] runs."
+msgstr "További adatstruktúrákat ad az [code]XrViewLocateInfo[/code] struktúrához.\nA motor csak akkor hívja meg, ha a bővítmény előzőleg regisztrálta magát az [method OpenXRAPIExtension.register_frame_info_extension] metódussal.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut. A motor röviddel a hívás után használja a visszaadott adatokat, ezért azoknak az [method _on_pre_render] következő hívásáig érvényesnek kell maradniuk."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Add additional data structures to composition layers created by [OpenXRCompositionLayer].\n[param property_values] contains the values of the properties returned by [method _get_viewport_composition_layer_extension_properties].\n[param layer] is a pointer to an [code]XrCompositionLayerBaseHeader[/code] struct.\n[b]Note:[/b] This virtual method will be called on the render thread. Additionally, the data it returns will be used shortly after this method is called, so it needs to remain valid until the next time [method _on_pre_render] runs."
+msgstr "További adatstruktúrákat ad az [OpenXRCompositionLayer] által létrehozott kompozíciós rétegekhez.\nA [param property_values] az [method _get_viewport_composition_layer_extension_properties] által visszaadott tulajdonságok értékeit tartalmazza.\nA [param layer] egy [code]XrCompositionLayerBaseHeader[/code] struktúrára mutat.\n[b]Megjegyzés:[/b] Ez a virtuális metódus a renderelési szálon fut. A motor röviddel a hívás után használja a visszaadott adatokat, ezért azoknak az [method _on_pre_render] következő hívásáig érvényesnek kell maradniuk."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Returns the created [OpenXRAPIExtension], which can be used to access the OpenXR API."
+msgstr "Visszaadja a létrehozott [OpenXRAPIExtension] objektumot, amelyen keresztül elérhető az OpenXR API."
+
+#: modules/openxr/doc_classes/OpenXRExtensionWrapper.xml
+msgid "Registers the extension. This should happen at core module initialization level.\n[b]Note:[/b] This cannot be called once OpenXR has been initialized."
+msgstr "Regisztrálja a bővítményt. Ezt a modulok CORE inicializálási szintjén kell elvégezni.\n[b]Megjegyzés:[/b] Az OpenXR inicializálása után már nem hívható."
+
+#: doc/classes/XRInterfaceExtension.xml
+msgid "Returns a valid [RID] for a texture to which we should render the current frame if supported by the interface."
+msgstr "Ha az interfész támogatja, érvényes [RID] azonosítót ad vissza ahhoz a textúrához, amelyre az aktuális képkockát renderelni kell."
+
+#: doc/classes/XRVRS.xml
+msgid "Helper class for XR interfaces that generates VRS images."
+msgstr "VRS-képeket előállító segédosztály az XR-interfészekhez."
+
+#: doc/classes/XRVRS.xml
+msgid "This class is used by various XR interfaces to generate VRS textures that can be used to speed up rendering."
+msgstr "Az XR-interfészek ezzel az osztállyal állíthatnak elő VRS-textúrákat, amelyek gyorsíthatják a renderelést."
+
+#: doc/classes/XRVRS.xml
+msgid "Generates the VRS texture based on a render [param target_size] adjusted by our VRS tile size. For each eyes focal point passed in [param eye_foci] a layer is created. Focal point should be in NDC.\nThe result will be cached, requesting a VRS texture with unchanged parameters and settings will return the cached RID."
+msgstr "A renderelés [param target_size] méretéből, a VRS-csempeméretet figyelembe véve hozza létre a VRS-textúrát. A [param eye_foci] paraméterben megadott minden szemenkénti fókuszponthoz egy réteg készül. A fókuszpontot normalizált eszközkoordinátákban (NDC) kell megadni.\nAz eredmény gyorsítótárba kerül. Azonos paraméterekkel és beállításokkal ismételt lekéréskor a metódus a gyorsítótárazott RID-t adja vissza."
+
+#: doc/classes/XRVRS.xml
+msgid "The strength used to calculate the VRS density map. The greater this value, the more noticeable VRS is."
+msgstr "A VRS sűrűségtérképének számításához használt erősség. Minél nagyobb az érték, annál észrevehetőbb a VRS hatása."
+
+#: doc/classes/XRControllerTracker.xml
+msgid "A tracked controller."
+msgstr "Egy követett vezérlő."
+
+#: doc/classes/XRControllerTracker.xml
+msgid "An instance of this object represents a controller that is tracked.\nAs controllers are turned on and the [XRInterface] detects them, instances of this object are automatically added to this list of active tracking objects accessible through the [XRServer].\nThe [XRController3D] consumes objects of this type and should be used in your project."
+msgstr "Az objektum egy követett vezérlőt képvisel.\nAmikor az [XRInterface] észleli a bekapcsolt vezérlőket, az objektum példányai automatikusan bekerülnek az aktív követők [XRServer] segítségével elérhető listájába.\nA projektben az [XRController3D] csomópont használja ezeket az objektumokat."
+
+#: doc/classes/XRAnchor3D.xml
+msgid "An anchor point in AR space."
+msgstr "Egy horgonypont az AR-térben."
+
+#: modules/openxr/doc_classes/OpenXRHapticBase.xml
+msgid "OpenXR Haptic feedback base class."
+msgstr "Az OpenXR haptikus visszajelzésének alaposztálya."
+
+#: modules/openxr/doc_classes/OpenXRHapticBase.xml
+msgid "This is a base class for haptic feedback resources."
+msgstr "A haptikus visszajelzést leíró erőforrások alaposztálya."
