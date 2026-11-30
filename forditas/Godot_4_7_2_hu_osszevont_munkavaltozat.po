@@ -71966,3 +71966,203 @@ msgstr "Az S tengely, vagyis a vízszintes textúrakoordináták ismétlődési 
 #: modules/gltf/doc_classes/GLTFTextureSampler.xml
 msgid "Wrapping mode to use for T-axis (vertical) texture coordinates."
 msgstr "A T tengely, vagyis a függőleges textúrakoordináták ismétlődési módja."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Represents all data of a glTF file."
+msgstr "Egy glTF-fájl összes adatát képviseli."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Contains all nodes and resources of a glTF file. This is used by [GLTFDocument] as data storage, which allows [GLTFDocument] and all [GLTFDocumentExtension] classes to remain stateless.\nGLTFState can be populated by [GLTFDocument] reading a file or by converting a Godot scene. Then the data can either be used to create a Godot scene or save to a glTF file. The code that converts to/from a Godot scene can be intercepted at arbitrary points by [GLTFDocumentExtension] classes. This allows for custom data to be stored in the glTF file or for custom data to be converted to/from Godot nodes."
+msgstr "Egy glTF-fájl minden csomópontját és erőforrását tartalmazza. A [GLTFDocument] ebben tárolja az adatokat, így a [GLTFDocument] és az összes [GLTFDocumentExtension] osztály saját állapot tárolása nélkül működhet.\nA GLTFState adatait a [GLTFDocument] fájl beolvasásával vagy Godot-jelenet átalakításával töltheti fel. Ezekből az adatokból Godot-jelenet készíthető, vagy glTF-fájlba menthetők. A [GLTFDocumentExtension] osztályok a folyamat különböző pontjain avatkozhatnak be a Godot-jelenet átalakításába. Így egyéni adatok menthetők a glTF-fájlba, illetve alakíthatók át Godot-csomópontokká vagy nyerhetők ki belőlük."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Appends an extension to the list of extensions used by this glTF file during serialization. If [param required] is [code]true[/code], the extension will also be added to the list of required extensions. Do not run this in [method GLTFDocumentExtension._export_post], as that stage is too late to add extensions. The final list is sorted alphabetically."
+msgstr "A szerializáláskor a glTF-fájlban használt bővítmények listájához adja a bővítményt. Ha a [param required] értéke [code]true[/code], a kötelező bővítmények listájára is felkerül. A [method GLTFDocumentExtension._export_post] metódusban már túl késő bővítményt hozzáadni. A végleges lista ábécésorrendbe kerül."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Appends the given byte array [param data] to the buffers and creates a [GLTFBufferView] for it. The index of the destination [GLTFBufferView] is returned. If [param deduplication] is [code]true[/code], the buffers are first searched for duplicate data, otherwise new bytes are always appended."
+msgstr "A megadott [param data] bájttömböt a pufferekhez fűzi, és [GLTFBufferView] nézetet hoz létre hozzá. A cél [GLTFBufferView] indexét adja vissza. Ha a [param deduplication] értéke [code]true[/code], először azonos adatokat keres a meglévő puffernézetekben. Egyébként mindig új bájtokat fűz hozzá."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Gets additional arbitrary data in this [GLTFState] instance. This can be used to keep per-file state data in [GLTFDocumentExtension] classes, which is important because they are stateless.\nThe argument should be the [GLTFDocumentExtension] name (does not have to match the extension name in the glTF file), and the return value can be anything you set. If nothing was set, the return value is [code]null[/code]."
+msgstr "Visszaadja az ebben a [GLTFState] példányban tárolt kiegészítő adatot. Így a saját állapotot nem tároló [GLTFDocumentExtension] osztályok fájlonként tarthatnak fenn állapotadatokat.\nArgumentumként a [GLTFDocumentExtension] nevét add meg. Ez eltérhet a glTF-fájlban szereplő bővítménynévtől. A metódus a korábban beállított tetszőleges értéket adja vissza. Ha még nincs ilyen érték, az eredmény [code]null[/code]."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns the [AnimationPlayer] node with the given index. These nodes are only used during the export process when converting Godot [AnimationPlayer] nodes to glTF animations."
+msgstr "Visszaadja a megadott indexű [AnimationPlayer] csomópontot. Ezeket a csomópontokat csak az exportálás használja a Godot [AnimationPlayer] csomópontjainak glTF-animációkká alakításakor."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns the number of [AnimationPlayer] nodes in this [GLTFState]. These nodes are only used during the export process when converting Godot [AnimationPlayer] nodes to glTF animations."
+msgstr "Visszaadja a [GLTFState] objektumban lévő [AnimationPlayer] csomópontok számát. Ezeket a csomópontokat csak az exportálás használja a Godot [AnimationPlayer] csomópontjainak glTF-animációkká alakításakor."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of all [GLTFAnimation]s in the glTF file. When importing, these will be generated as animations in an [AnimationPlayer] node. When exporting, these will be generated from Godot [AnimationPlayer] nodes."
+msgstr "A glTF-fájl összes [GLTFAnimation] elemét tömbben adja vissza. Importáláskor ezekből animációk készülnek egy [AnimationPlayer] csomópontban. Exportáláskor a Godot [AnimationPlayer] csomópontjai szolgáltatják őket."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Deprecated untyped alias for [member handle_binary_image_mode]. When importing a glTF file with unimported raw binary images embedded inside of binary blob buffers, in data URIs, or separate files not imported by Godot, this controls how the images are handled."
+msgstr "A [member handle_binary_image_mode] típus nélküli, elavult megfelelője. A glTF-fájl importálásakor ez határozza meg a Godot által még nem importált nyers képadatok kezelését. Ilyen adat származhat bináris pufferből, adat-URI-ból vagy külön képfájlból."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Gets the images of the glTF file as an array of [Texture2D]s. These are the images that the [member GLTFTexture.src_image] index refers to."
+msgstr "A glTF-fájl képeit [Texture2D] értékekből álló tömbként adja vissza. A [member GLTFTexture.src_image] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of all [GLTFLight]s in the glTF file. These are the lights that the [member GLTFNode.light] index refers to."
+msgstr "A glTF-fájl összes [GLTFLight] elemét tömbben adja vissza. A [member GLTFNode.light] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of all [GLTFMesh]es in the glTF file. These are the meshes that the [member GLTFNode.mesh] index refers to."
+msgstr "A glTF-fájl összes [GLTFMesh] elemét tömbben adja vissza. A [member GLTFNode.mesh] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of all [GLTFNode]s in the glTF file. These are the nodes that [member GLTFNode.children] and [member root_nodes] refer to. This includes nodes that may not be generated in the Godot scene, or nodes that may generate multiple Godot scene nodes."
+msgstr "A glTF-fájl összes [GLTFNode] elemét tömbben adja vissza. A [member GLTFNode.children] és a [member root_nodes] erre a tömbre hivatkozik. A tömbben olyan elemek is lehetnek, amelyekből egyetlen Godot-csomópont sem jön létre, vagy amelyekből több is létrejön."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of all [GLTFSkeleton]s in the glTF file. These are the skeletons that the [member GLTFNode.skeleton] index refers to."
+msgstr "A glTF-fájl összes [GLTFSkeleton] elemét tömbben adja vissza. A [member GLTFNode.skeleton] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of all [GLTFSkin]s in the glTF file. These are the skins that the [member GLTFNode.skin] index refers to."
+msgstr "A glTF-fájl összes [GLTFSkin] elemét tömbben adja vissza. A [member GLTFNode.skin] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Retrieves the array of texture samplers that are used by the textures contained in the glTF."
+msgstr "Visszaadja a glTF-ben tárolt textúrák mintavételezőinek tömbjét."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of unique animation names. This is only used during the import process."
+msgstr "Az egyedi animációneveket tömbben adja vissza. Ezt a tömböt csak az importálás használja."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of unique node names. This is used in both the import process and export process."
+msgstr "Az egyedi csomópontneveket tömbben adja vissza. Ezt a tömböt az importálás és az exportálás is használja."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets additional arbitrary data in this [GLTFState] instance. This can be used to keep per-file state data in [GLTFDocumentExtension] classes, which is important because they are stateless.\nThe first argument should be the [GLTFDocumentExtension] name (does not have to match the extension name in the glTF file), and the second argument can be anything you want."
+msgstr "Kiegészítő adatot ment ebben a [GLTFState] példányban. Így a saját állapotot nem tároló [GLTFDocumentExtension] osztályok fájlonként tarthatnak fenn állapotadatokat.\nAz első argumentum a [GLTFDocumentExtension] neve, amely eltérhet a glTF-fájlban szereplő bővítménynévtől. A második argumentum tetszőleges érték lehet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the [GLTFAnimation]s in the state. When importing, these will be generated as animations in an [AnimationPlayer] node. When exporting, these will be generated from Godot [AnimationPlayer] nodes."
+msgstr "Beállítja az állapotban tárolt [GLTFAnimation] elemeket. Importáláskor ezekből animációk készülnek egy [AnimationPlayer] csomópontban. Exportáláskor a Godot [AnimationPlayer] csomópontjai szolgáltatják őket."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the [GLTFCamera]s in the state. These are the cameras that the [member GLTFNode.camera] index refers to."
+msgstr "Beállítja az állapotban tárolt [GLTFCamera] elemeket. A [member GLTFNode.camera] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the images in the state stored as an array of [Texture2D]s. This can be used during export. These are the images that the [member GLTFTexture.src_image] index refers to."
+msgstr "Beállítja az állapotban tárolt képeket [Texture2D] értékek tömbjeként. Exportáláskor használható. A [member GLTFTexture.src_image] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the [GLTFLight]s in the state. These are the lights that the [member GLTFNode.light] index refers to."
+msgstr "Beállítja az állapotban tárolt [GLTFLight] elemeket. A [member GLTFNode.light] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the [GLTFMesh]es in the state. These are the meshes that the [member GLTFNode.mesh] index refers to."
+msgstr "Beállítja az állapotban tárolt [GLTFMesh] elemeket. A [member GLTFNode.mesh] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the [GLTFNode]s in the state. These are the nodes that [member GLTFNode.children] and [member root_nodes] refer to. Some of the nodes set here may not be generated in the Godot scene, or may generate multiple Godot scene nodes."
+msgstr "Beállítja az állapotban tárolt [GLTFNode] elemeket. A [member GLTFNode.children] és a [member root_nodes] erre a tömbre hivatkozik. Egyes elemekből egyetlen Godot-csomópont sem jön létre, másokból több is létrejöhet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the [GLTFSkeleton]s in the state. These are the skeletons that the [member GLTFNode.skeleton] index refers to."
+msgstr "Beállítja az állapotban tárolt [GLTFSkeleton] elemeket. A [member GLTFNode.skeleton] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the [GLTFSkin]s in the state. These are the skins that the [member GLTFNode.skin] index refers to."
+msgstr "Beállítja az állapotban tárolt [GLTFSkin] elemeket. A [member GLTFNode.skin] ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the array of texture samplers that are used by the textures contained in the glTF."
+msgstr "Beállítja a glTF-ben tárolt textúrák mintavételezőinek tömbjét."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the unique animation names in the state. This is only used during the import process."
+msgstr "Beállítja az állapotban tárolt egyedi animációneveket, amelyeket csak az importálás használ."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Sets the unique node names in the state. This is used in both the import process and export process."
+msgstr "Beállítja az állapotban tárolt egyedi csomópontneveket, amelyeket az importálás és az exportálás is használ."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "The baking fps of the animation for either import or export."
+msgstr "Az animáció előállításakor használt képkockasebesség az importáláshoz és az exportáláshoz."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "The folder path associated with this glTF data. This is used to find other files the glTF file references, like images or binary buffers. This will be set during import when appending from a file, and will be set during export when writing to a file."
+msgstr "A glTF-adatokhoz tartozó mappa elérési útja. Innen keresi a glTF-fájlban hivatkozott képeket, bináris puffereket és más fájlokat. Importáláskor a fájl beolvasása, exportáláskor a fájlba írás állítja be."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "The copyright string in the asset header of the glTF file. This is set during import if present and export if non-empty. See the glTF asset header documentation for more information."
+msgstr "A glTF-fájl erőforrásfejlécében tárolt szerzői jogi szöveg. Importáláskor átveszi a fejlécből, ha ott szerepel, exportáláskor pedig kiírja, ha az érték nem üres. A részleteket a glTF erőforrásfejlécének dokumentációja ismerteti."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "The binary buffer attached to a .glb file."
+msgstr "A .glb fájlhoz csatolt bináris puffer."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "When importing a glTF file with unimported raw binary images embedded inside of binary blob buffers, in data URIs, or separate files not imported by Godot, this controls how the images are handled. Images can be discarded, saved as separate files, or embedded in the scene lossily or losslessly. See [enum HandleBinaryImageMode] for options.\nThis property does nothing for image files in the [code]res://[/code] folder imported by Godot, as those are handled by Godot's image importer directly, and then the Godot scene generated from the glTF file will use the images as Godot imported them."
+msgstr "A Godot által még nem importált nyers képadatok kezelését szabályozza a glTF importálásakor. Az adat származhat bináris pufferből, adat-URI-ból vagy külön képfájlból. A képek eldobhatók, külön fájlba menthetők, vagy veszteségesen, illetve veszteségmentesen beágyazhatók a jelenetbe. A lehetőségeket az [enum HandleBinaryImageMode] sorolja fel.\nEz a tulajdonság nem érinti a Godot által már importált, [code]res://[/code] mappában lévő képfájlokat. Ezeket közvetlenül a Godot képimportálója kezeli, a glTF-ből készült jelenet pedig az importált képeket használja."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "The original raw JSON document corresponding to this GLTFState."
+msgstr "A GLTFState objektumhoz tartozó eredeti nyers JSON-dokumentum."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "When importing a glTF file with embedded binary images, discards all images and uses untextured materials in their place. Images stored as separate files in the [code]res://[/code] folder are not affected by this; those will be used as Godot imported them."
+msgstr "Beágyazott bináris képeket tartalmazó glTF importálásakor eldobja az összes ilyen képet, és az érintett helyeken textúra nélküli anyagokat használ. A [code]res://[/code] mappában külön fájlként tárolt képeket a Godot által importált formában használja."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "When importing a glTF file with embedded binary images, embeds textures VRAM compressed with Basis Universal into the generated scene. Images stored as separate files in the [code]res://[/code] folder are not affected by this; those will be used as Godot imported them."
+msgstr "Beágyazott bináris képeket tartalmazó glTF importálásakor a textúrákat Basis Universal formátumban, a videomemóriához tömörítve ágyazza a létrehozott jelenetbe. A [code]res://[/code] mappában külön fájlként tárolt képeket a Godot által importált formában használja."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Discards all embedded textures and uses untextured materials."
+msgstr "Eldobja az összes beágyazott textúrát, és helyettük textúra nélküli anyagokat használ."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Extracts embedded textures to be reimported and compressed. Editor only. Acts as uncompressed at runtime."
+msgstr "Kimenti a beágyazott textúrákat újbóli importáláshoz és tömörítéshez. Csak a szerkesztőben használható. Futásidőben a tömörítetlen mód szerint működik."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Embeds textures VRAM compressed with Basis Universal into the generated scene."
+msgstr "A textúrákat Basis Universal formátumban, a videomemóriához tömörítve ágyazza a jelenetbe."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Class for importing and exporting glTF files in and out of Godot."
+msgstr "Osztály glTF-fájlok Godotba importálásához és exportálásához."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Takes a path to a glTF file and imports the data at that file path to the given [GLTFState] object through the [param state] parameter.\n[b]Note:[/b] The [param base_path] tells [method append_from_file] where to find dependencies and can be empty."
+msgstr "A megadott elérési úton található glTF-fájl adatait a [param state] paraméterben megadott [GLTFState] objektumba importálja.\n[b]Megjegyzés:[/b] A [param base_path] adja meg, hol keresse az [method append_from_file] a függőségeket. Üresen is hagyható."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Takes a Godot Engine scene node and exports it and its descendants to the given [GLTFState] object through the [param state] parameter."
+msgstr "A Godot-jelenet megadott csomópontját és annak leszármazottait a [param state] paraméterben átadott [GLTFState] objektumba exportálja."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Takes a [GLTFState] object through the [param state] parameter and returns a glTF [PackedByteArray]."
+msgstr "A [param state] paraméterben átadott [GLTFState] objektumból glTF-adatokat tartalmazó [PackedByteArray] tömböt készít."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Unregisters the given [GLTFDocumentExtension] instance."
+msgstr "Megszünteti a megadott [GLTFDocumentExtension] példány regisztrációját."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Takes a [GLTFState] object through the [param state] parameter and writes a glTF file to the filesystem.\n[b]Note:[/b] The extension of the glTF file determines if it is a .glb binary file or a .gltf text file."
+msgstr "A [param state] paraméterben átadott [GLTFState] objektum adatait glTF-fájlba írja.\n[b]Megjegyzés:[/b] A fájlkiterjesztés határozza meg, hogy bináris .glb vagy szöveges .gltf fájl készül."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "If [member image_format] is a lossy image format, this determines the lossy quality of the image. On a range of [code]0.0[/code] to [code]1.0[/code], where [code]0.0[/code] is the lowest quality and [code]1.0[/code] is the highest quality. A lossy quality of [code]1.0[/code] is not the same as lossless."
+msgstr "Ha a [member image_format] veszteséges képformátumot jelöl, ez a beállítás határozza meg a kép minőségét. A [code]0.0[/code] és [code]1.0[/code] közötti tartományban a [code]0.0[/code] jelenti a legalacsonyabb, az [code]1.0[/code] a legmagasabb minőséget. A veszteséges tömörítés [code]1.0[/code] értéknél sem válik veszteségmentessé."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "The type of data stored in the Godot property. This is the type of the property that the [member node_paths] point to."
+msgstr "A Godot-tulajdonságban tárolt adat típusa. Ez a [member node_paths] útvonalak által hivatkozott tulajdonság típusa."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "Unknown or not set object model type. If the object model type is set to this value, the real type still needs to be determined."
+msgstr "Ismeretlen vagy még be nem állított objektummodell-típus. Ennél az értéknél a tényleges típust még meg kell határozni."
