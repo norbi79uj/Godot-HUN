@@ -71566,3 +71566,203 @@ msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali [int] nagyobb a j
 #: doc/classes/int.xml
 msgid "Returns [code]true[/code] if the left [int] is greater than or equal to the right [int]."
 msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali [int] nagyobb a jobb oldali [int] értéknél vagy egyenlő vele."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Represents a glTF accessor."
+msgstr "Egy glTF-adatleírót képvisel."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "GLTFAccessor is a data structure representing a glTF [code]accessor[/code] that would be found in the [code]\"accessors\"[/code] array. A buffer is a blob of binary data. A buffer view is a slice of a buffer. An accessor is a typed interpretation of the data in a buffer view.\nMost custom data stored in glTF does not need accessors, only buffer views (see [GLTFBufferView]). Accessors are for more advanced use cases such as interleaved mesh data encoded for the GPU."
+msgstr "A GLTFAccessor olyan adatszerkezet, amely a glTF [code]\"accessors\"[/code] tömbjének egy [code]accessor[/code] elemét képviseli. A puffer bináris adatokat tartalmaz. A puffernézet a puffer egy részét jelöli ki. Az adatleíró megadja, hogyan kell a puffernézet adatait a megadott adattípus szerint értelmezni.\nA legtöbb glTF-ben tárolt egyéni adathoz elegendő egy puffernézet (lásd [GLTFBufferView]). Adatleíróra összetettebb esetekben van szükség, például amikor a GPU-nak szánt, váltakozva tárolt hálóadatokat kell értelmezni."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Creates a new GLTFAccessor instance by parsing the given [Dictionary]."
+msgstr "A megadott [Dictionary] feldolgozásával új GLTFAccessor példányt hoz létre."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Serializes this GLTFAccessor instance into a [Dictionary]."
+msgstr "Ezt a GLTFAccessor példányt [Dictionary] értékké alakítja."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The glTF accessor type, as an enum."
+msgstr "A glTF-adatleíró típusa felsorolásértékként."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The index of the buffer view this accessor is referencing. If [code]-1[/code], this accessor is not referencing any buffer view."
+msgstr "Az adatleíró által hivatkozott puffernézet indexe. A [code]-1[/code] érték azt jelzi, hogy az adatleíróhoz nem tartozik puffernézet."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The offset relative to the start of the buffer view in bytes."
+msgstr "Eltolás bájtban, a puffernézet elejétől számítva."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The glTF component type as an enum. See [enum GLTFComponentType] for possible values. Within the core glTF specification, a value of 5125 or \"UNSIGNED_INT\" must not be used for any accessor that is not referenced by mesh.primitive.indices."
+msgstr "A glTF-komponens típusa felsorolásértékként. A lehetséges értékeket a [enum GLTFComponentType] sorolja fel. Az alap glTF-specifikáció szerint az 5125, vagyis az „UNSIGNED_INT” érték csak olyan adatleírónál használható, amelyre a mesh.primitive.indices mező hivatkozik."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The number of elements referenced by this accessor."
+msgstr "Az adatleíró által hivatkozott elemek száma."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Maximum value of each component in this accessor."
+msgstr "Az adatleíró minden komponenséhez tartozó legnagyobb érték."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Minimum value of each component in this accessor."
+msgstr "Az adatleíró minden komponenséhez tartozó legkisebb érték."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Specifies whether integer data values are normalized before usage."
+msgstr "Megadja, hogy használat előtt normalizálni kell-e az egész adatértékeket."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Number of deviating accessor values stored in the sparse array."
+msgstr "A ritka tömbben tárolt eltérő adatleíró-értékek száma."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The index of the buffer view with sparse indices. The referenced buffer view MUST NOT have its target or byteStride properties defined. The buffer view and the optional byteOffset MUST be aligned to the componentType byte length."
+msgstr "A ritka indexeket tartalmazó puffernézet indexe. A hivatkozott puffernézetben tilos megadni a target és a byteStride tulajdonságot. A puffernézetet és az opcionális byteOffset értéket a componentType bájtban mért hosszához kell igazítani."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The indices component data type as an enum. Possible values are 5121 for \"UNSIGNED_BYTE\", 5123 for \"UNSIGNED_SHORT\", and 5125 for \"UNSIGNED_INT\"."
+msgstr "Az indexkomponensek adattípusa felsorolásértékként. Az 5121 az „UNSIGNED_BYTE”, az 5123 az „UNSIGNED_SHORT”, az 5125 pedig az „UNSIGNED_INT” típust jelöli."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The index of the bufferView with sparse values. The referenced buffer view MUST NOT have its target or byteStride properties defined."
+msgstr "A ritka értékeket tartalmazó bufferView indexe. A hivatkozott puffernézetben tilos megadni a target és a byteStride tulajdonságot."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The offset relative to the start of the bufferView in bytes."
+msgstr "Eltolás bájtban, a bufferView elejétől számítva."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "The glTF accessor type, as an [int]. Possible values are [code]0[/code] for \"SCALAR\", [code]1[/code] for \"VEC2\", [code]2[/code] for \"VEC3\", [code]3[/code] for \"VEC4\", [code]4[/code] for \"MAT2\", [code]5[/code] for \"MAT3\", and [code]6[/code] for \"MAT4\"."
+msgstr "A glTF-adatleíró típusa [int] értékként. A [code]0[/code] a „SCALAR”, az [code]1[/code] a „VEC2”, a [code]2[/code] a „VEC3”, a [code]3[/code] a „VEC4”, a [code]4[/code] a „MAT2”, az [code]5[/code] a „MAT3”, a [code]6[/code] pedig a „MAT4” típust jelöli."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Accessor type \"SCALAR\". For the glTF object model, this can be used to map to a single float, int, or bool value, or a float array."
+msgstr "„SCALAR” adatleírótípus. A glTF objektummodelljében egyetlen lebegőpontos, egész vagy logikai értékhez, illetve lebegőpontos tömbhöz rendelhető."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Accessor type \"VEC2\". For the glTF object model, this maps to \"float2\", represented in the glTF JSON as an array of two floats."
+msgstr "„VEC2” adatleírótípus. A glTF objektummodelljében a „float2” típusnak felel meg, amely a glTF JSON-adatában két lebegőpontos értékből álló tömb."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Accessor type \"VEC3\". For the glTF object model, this maps to \"float3\", represented in the glTF JSON as an array of three floats."
+msgstr "„VEC3” adatleírótípus. A glTF objektummodelljében a „float3” típusnak felel meg, amely a glTF JSON-adatában három lebegőpontos értékből álló tömb."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Accessor type \"VEC4\". For the glTF object model, this maps to \"float4\", represented in the glTF JSON as an array of four floats."
+msgstr "„VEC4” adatleírótípus. A glTF objektummodelljében a „float4” típusnak felel meg, amely a glTF JSON-adatában négy lebegőpontos értékből álló tömb."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Accessor type \"MAT2\". For the glTF object model, this maps to \"float2x2\", represented in the glTF JSON as an array of four floats."
+msgstr "„MAT2” adatleírótípus. A glTF objektummodelljében a „float2x2” típusnak felel meg, amely a glTF JSON-adatában négy lebegőpontos értékből álló tömb."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Accessor type \"MAT3\". For the glTF object model, this maps to \"float3x3\", represented in the glTF JSON as an array of nine floats."
+msgstr "„MAT3” adatleírótípus. A glTF objektummodelljében a „float3x3” típusnak felel meg, amely a glTF JSON-adatában kilenc lebegőpontos értékből álló tömb."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Accessor type \"MAT4\". For the glTF object model, this maps to \"float4x4\", represented in the glTF JSON as an array of sixteen floats."
+msgstr "„MAT4” adatleírótípus. A glTF objektummodelljében a „float4x4” típusnak felel meg, amely a glTF JSON-adatában tizenhat lebegőpontos értékből álló tömb."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"NONE\". This is not a valid component type, and is used to indicate that the component type is not set."
+msgstr "„NONE” komponensérték. Azt jelzi, hogy a komponens típusa nincs beállítva, ezért érvényes komponensként nem használható."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"BYTE\". The value is [code]0x1400[/code] which comes from OpenGL. This indicates data is stored in 1-byte or 8-bit signed integers. This is a core part of the glTF specification."
+msgstr "„BYTE” komponens. Az OpenGL-ből származó értéke [code]0x1400[/code]. Az adatok 1 bájtos, azaz 8 bites előjeles egészek. A típus az alap glTF-specifikáció része."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"UNSIGNED_BYTE\". The value is [code]0x1401[/code] which comes from OpenGL. This indicates data is stored in 1-byte or 8-bit unsigned integers. This is a core part of the glTF specification."
+msgstr "„UNSIGNED_BYTE” komponens. Az OpenGL-ből származó értéke [code]0x1401[/code]. Az adatok 1 bájtos, azaz 8 bites előjel nélküli egészek. A típus az alap glTF-specifikáció része."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"SHORT\". The value is [code]0x1402[/code] which comes from OpenGL. This indicates data is stored in 2-byte or 16-bit signed integers. This is a core part of the glTF specification."
+msgstr "„SHORT” komponens. Az OpenGL-ből származó értéke [code]0x1402[/code]. Az adatok 2 bájtos, azaz 16 bites előjeles egészek. A típus az alap glTF-specifikáció része."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"UNSIGNED_SHORT\". The value is [code]0x1403[/code] which comes from OpenGL. This indicates data is stored in 2-byte or 16-bit unsigned integers. This is a core part of the glTF specification."
+msgstr "„UNSIGNED_SHORT” komponens. Az OpenGL-ből származó értéke [code]0x1403[/code]. Az adatok 2 bájtos, azaz 16 bites előjel nélküli egészek. A típus az alap glTF-specifikáció része."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"INT\". The value is [code]0x1404[/code] which comes from OpenGL. This indicates data is stored in 4-byte or 32-bit signed integers. This is NOT a core part of the glTF specification, and may not be supported by all glTF importers. May be used by some extensions including [code]KHR_interactivity[/code]."
+msgstr "„INT” komponens. Az OpenGL-ből származó értéke [code]0x1404[/code]. Az adatok 4 bájtos, azaz 32 bites előjeles egészek. A típus kívül esik az alap glTF-specifikáción, így egyes glTF-importálók nem feltétlenül támogatják. Bizonyos bővítmények, például a [code]KHR_interactivity[/code], használhatják."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"UNSIGNED_INT\". The value is [code]0x1405[/code] which comes from OpenGL. This indicates data is stored in 4-byte or 32-bit unsigned integers. This is a core part of the glTF specification."
+msgstr "„UNSIGNED_INT” komponens. Az OpenGL-ből származó értéke [code]0x1405[/code]. Az adatok 4 bájtos, azaz 32 bites előjel nélküli egészek. A típus az alap glTF-specifikáció része."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"FLOAT\". The value is [code]0x1406[/code] which comes from OpenGL. This indicates data is stored in 4-byte or 32-bit floating-point numbers. This is a core part of the glTF specification."
+msgstr "„FLOAT” komponens. Az OpenGL-ből származó értéke [code]0x1406[/code]. Az adatok 4 bájtos, azaz 32 bites lebegőpontos számok. A típus az alap glTF-specifikáció része."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"DOUBLE\". The value is [code]0x140A[/code] which comes from OpenGL. This indicates data is stored in 8-byte or 64-bit floating-point numbers. This is NOT a core part of the glTF specification, and may not be supported by all glTF importers. May be used by some extensions including [code]KHR_interactivity[/code]."
+msgstr "„DOUBLE” komponens. Az OpenGL-ből származó értéke [code]0x140A[/code]. Az adatok 8 bájtos, azaz 64 bites lebegőpontos számok. A típus kívül esik az alap glTF-specifikáción, így egyes glTF-importálók nem feltétlenül támogatják. Bizonyos bővítmények, például a [code]KHR_interactivity[/code], használhatják."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"HALF_FLOAT\". The value is [code]0x140B[/code] which comes from OpenGL. This indicates data is stored in 2-byte or 16-bit floating-point numbers. This is NOT a core part of the glTF specification, and may not be supported by all glTF importers. May be used by some extensions including [code]KHR_interactivity[/code]."
+msgstr "„HALF_FLOAT” komponens. Az OpenGL-ből származó értéke [code]0x140B[/code]. Az adatok 2 bájtos, azaz 16 bites lebegőpontos számok. A típus kívül esik az alap glTF-specifikáción, így egyes glTF-importálók nem feltétlenül támogatják. Bizonyos bővítmények, például a [code]KHR_interactivity[/code], használhatják."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"LONG\". The value is [code]0x140E[/code] which comes from OpenGL. This indicates data is stored in 8-byte or 64-bit signed integers. This is NOT a core part of the glTF specification, and may not be supported by all glTF importers. May be used by some extensions including [code]KHR_interactivity[/code]."
+msgstr "„LONG” komponens. Az OpenGL-ből származó értéke [code]0x140E[/code]. Az adatok 8 bájtos, azaz 64 bites előjeles egészek. A típus kívül esik az alap glTF-specifikáción, így egyes glTF-importálók nem feltétlenül támogatják. Bizonyos bővítmények, például a [code]KHR_interactivity[/code], használhatják."
+
+#: modules/gltf/doc_classes/GLTFAccessor.xml
+msgid "Component type \"UNSIGNED_LONG\". The value is [code]0x140F[/code] which comes from OpenGL. This indicates data is stored in 8-byte or 64-bit unsigned integers. This is NOT a core part of the glTF specification, and may not be supported by all glTF importers. May be used by some extensions including [code]KHR_interactivity[/code]."
+msgstr "„UNSIGNED_LONG” komponens. Az OpenGL-ből származó értéke [code]0x140F[/code]. Az adatok 8 bájtos, azaz 64 bites előjel nélküli egészek. A típus kívül esik az alap glTF-specifikáción, így egyes glTF-importálók nem feltétlenül támogatják. Bizonyos bővítmények, például a [code]KHR_interactivity[/code], használhatják."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "Represents a glTF buffer view."
+msgstr "Egy glTF-puffernézetet képvisel."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "GLTFBufferView is a data structure representing a glTF [code]bufferView[/code] that would be found in the [code]\"bufferViews\"[/code] array. A buffer is a blob of binary data. A buffer view is a slice of a buffer that can be used to identify and extract data from the buffer.\nMost custom uses of buffers only need to use the [member buffer], [member byte_length], and [member byte_offset]. The [member byte_stride] and [member indices] properties are for more advanced use cases such as interleaved mesh data encoded for the GPU."
+msgstr "A GLTFBufferView olyan adatszerkezet, amely a glTF [code]\"bufferViews\"[/code] tömbjének egy [code]bufferView[/code] elemét képviseli. A puffer bináris adatokat tartalmaz. A puffernézet kijelöli a puffernek azt a részét, amelyből az adatok kiolvashatók.\nA legtöbb egyéni pufferhasználathoz elég a [member buffer], a [member byte_length] és a [member byte_offset] beállítása. A [member byte_stride] és a [member indices] összetettebb esetekre szolgál, például a GPU-nak szánt, váltakozva tárolt hálóadatok kezelésére."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "Creates a new GLTFBufferView instance by parsing the given [Dictionary]."
+msgstr "A megadott [Dictionary] feldolgozásával új GLTFBufferView példányt hoz létre."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "Serializes this GLTFBufferView instance into a [Dictionary]."
+msgstr "Ezt a GLTFBufferView példányt [Dictionary] értékké alakítja."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "The index of the buffer this buffer view is referencing. If [code]-1[/code], this buffer view is not referencing any buffer."
+msgstr "A puffernézethez tartozó puffer indexe. A [code]-1[/code] érték azt jelzi, hogy a nézethez nem tartozik puffer."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "The length, in bytes, of this buffer view. If [code]0[/code], this buffer view is empty."
+msgstr "A puffernézet hossza bájtban. [code]0[/code] értéknél a puffernézet üres."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "The offset, in bytes, from the start of the buffer to the start of this buffer view."
+msgstr "A puffernézet kezdetének eltolása bájtban, a puffer elejétől számítva."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "The stride, in bytes, between interleaved data. If [code]-1[/code], this buffer view is not interleaved."
+msgstr "A váltakozva tárolt adatelemek közötti bájtlépésköz. A [code]-1[/code] érték azt jelzi, hogy a puffernézetben az adatok nincsenek váltakozva tárolva."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "[code]true[/code] if the GLTFBufferView's OpenGL GPU buffer type is an [code]ELEMENT_ARRAY_BUFFER[/code] used for vertex indices (integer constant [code]34963[/code]). [code]false[/code] if the buffer type is any other value. See [url=https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_005_BuffersBufferViewsAccessors.md]Buffers, BufferViews, and Accessors[/url] for possible values. This property is set on import and used on export."
+msgstr "[code]true[/code], ha a GLTFBufferView OpenGL-puffertípusa csúcsindexekhez használt [code]ELEMENT_ARRAY_BUFFER[/code] (a [code]34963[/code] egész állandó). Más puffertípusnál [code]false[/code]. A lehetséges értékeket a [url=https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_005_BuffersBufferViewsAccessors.md]Pufferek, puffernézetek és adatleírók[/url] ismerteti. A tulajdonságot az importálás állítja be, és az exportálás használja."
+
+#: modules/gltf/doc_classes/GLTFBufferView.xml
+msgid "[code]true[/code] if the GLTFBufferView's OpenGL GPU buffer type is an [code]ARRAY_BUFFER[/code] used for vertex attributes (integer constant [code]34962[/code]). [code]false[/code] if the buffer type is any other value. See [url=https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_005_BuffersBufferViewsAccessors.md]Buffers, BufferViews, and Accessors[/url] for possible values. This property is set on import and used on export."
+msgstr "[code]true[/code], ha a GLTFBufferView OpenGL-puffertípusa csúcsattribútumokhoz használt [code]ARRAY_BUFFER[/code] (a [code]34962[/code] egész állandó). Más puffertípusnál [code]false[/code]. A lehetséges értékeket a [url=https://github.com/KhronosGroup/glTF-Tutorials/blob/master/gltfTutorial/gltfTutorial_005_BuffersBufferViewsAccessors.md]Pufferek, puffernézetek és adatleírók[/url] ismerteti. A tulajdonságot az importálás állítja be, és az exportálás használja."
+
+#: modules/gltf/doc_classes/GLTFMesh.xml
+msgid "GLTFMesh represents a glTF mesh."
+msgstr "A GLTFMesh egy glTF-hálót képvisel."
+
+#: modules/gltf/doc_classes/GLTFMesh.xml
+msgid "An array of floats representing the blend weights of the mesh."
+msgstr "A háló alakváltozatainak súlyait tároló lebegőpontos tömb."
+
+#: modules/gltf/doc_classes/GLTFMesh.xml
+msgid "The [ImporterMesh] object representing the mesh itself."
+msgstr "A hálót képviselő [ImporterMesh] objektum."
