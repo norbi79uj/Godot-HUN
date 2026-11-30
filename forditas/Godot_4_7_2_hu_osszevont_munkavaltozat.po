@@ -71766,3 +71766,203 @@ msgstr "A háló alakváltozatainak súlyait tároló lebegőpontos tömb."
 #: modules/gltf/doc_classes/GLTFMesh.xml
 msgid "The [ImporterMesh] object representing the mesh itself."
 msgstr "A hálót képviselő [ImporterMesh] objektum."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "Represents a glTF camera."
+msgstr "Egy glTF-kamerát képvisel."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "Represents a camera as defined by the base glTF spec."
+msgstr "Az alap glTF-specifikációban meghatározott kamerát képviseli."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "Creates a new GLTFCamera instance by parsing the given [Dictionary]."
+msgstr "A megadott [Dictionary] feldolgozásával új GLTFCamera példányt hoz létre."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "Create a new GLTFCamera instance from the given Godot [Camera3D] node."
+msgstr "A megadott Godot [Camera3D] csomópontból új GLTFCamera példányt hoz létre."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "Serializes this GLTFCamera instance into a [Dictionary]."
+msgstr "Ezt a GLTFCamera példányt [Dictionary] értékké alakítja."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "Converts this GLTFCamera instance into a Godot [Camera3D] node."
+msgstr "Ezt a GLTFCamera példányt Godot [Camera3D] csomóponttá alakítja."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "The distance to the far culling boundary for this camera relative to its local Z axis, in meters. This maps to glTF's [code]zfar[/code] property."
+msgstr "A kamera helyi Z tengelye mentén mért távolság a távoli vágósíkig, méterben. A glTF [code]zfar[/code] tulajdonságának felel meg."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "The distance to the near culling boundary for this camera relative to its local Z axis, in meters. This maps to glTF's [code]znear[/code] property."
+msgstr "A kamera helyi Z tengelye mentén mért távolság a közeli vágósíkig, méterben. A glTF [code]znear[/code] tulajdonságának felel meg."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "The FOV of the camera. This class and glTF define the camera FOV in radians, while Godot uses degrees. This maps to glTF's [code]yfov[/code] property. This value is only used for perspective cameras, when [member perspective] is [code]true[/code]."
+msgstr "A kamera látószöge. Ez az osztály és a glTF radiánban, a Godot fokban adja meg. A glTF [code]yfov[/code] tulajdonságának felel meg. Csak perspektivikus kameráknál használatos, ha a [member perspective] értéke [code]true[/code]."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "If [code]true[/code], the camera is in perspective mode. Otherwise, the camera is in orthographic/orthogonal mode. This maps to glTF's camera [code]type[/code] property. See [member Camera3D.projection] and the glTF spec for more information."
+msgstr "[code]true[/code] értéknél a kamera perspektivikus, egyébként ortografikus vetítést használ. Ez a glTF-kamera [code]type[/code] tulajdonságának felel meg. További részletekért lásd a [member Camera3D.projection] tulajdonságot és a glTF-specifikációt."
+
+#: modules/gltf/doc_classes/GLTFCamera.xml
+msgid "The size of the camera. This class and glTF define the camera size magnitude as a radius in meters, while Godot defines it as a diameter in meters. This maps to glTF's [code]ymag[/code] property. This value is only used for orthographic/orthogonal cameras, when [member perspective] is [code]false[/code]."
+msgstr "A kamera vetítési mérete. Ez az osztály és a glTF a méret felét tárolja méterben, a Godot a teljes méretet használja. Ez a glTF [code]ymag[/code] tulajdonságának felel meg. Csak ortografikus kameráknál használatos, ha a [member perspective] értéke [code]false[/code]."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "Represents a glTF light."
+msgstr "Egy glTF-fényforrást képvisel."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "Represents a light as defined by the [code]KHR_lights_punctual[/code] glTF extension."
+msgstr "A glTF [code]KHR_lights_punctual[/code] bővítményében meghatározott fényforrást képviseli."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "Creates a new GLTFLight instance by parsing the given [Dictionary]."
+msgstr "A megadott [Dictionary] feldolgozásával új GLTFLight példányt hoz létre."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "Create a new GLTFLight instance from the given Godot [Light3D] node."
+msgstr "A megadott Godot [Light3D] csomópontból új GLTFLight példányt hoz létre."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "Serializes this GLTFLight instance into a [Dictionary]."
+msgstr "Ezt a GLTFLight példányt [Dictionary] értékké alakítja."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "Converts this GLTFLight instance into a Godot [Light3D] node."
+msgstr "Ezt a GLTFLight példányt Godot [Light3D] csomóponttá alakítja."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "The [Color] of the light in linear space. Defaults to white. A black color causes the light to have no effect.\nThis value is linear to match glTF, but will be converted to nonlinear sRGB when creating a Godot [Light3D] node upon import, or converted to linear when exporting a Godot [Light3D] to glTF."
+msgstr "A fényforrás [Color] színe lineáris színtérben. Az alapértelmezett szín fehér. A fekete fényforrás hatástalan.\nAz érték a glTF-nek megfelelően lineáris. Importáláskor, a Godot [Light3D] csomópont létrehozásakor nemlineáris sRGB-re alakul. Godot [Light3D] glTF-be exportálásakor az érték lineáris színtérbe kerül."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "The type of the light. The values accepted by Godot are \"point\", \"spot\", and \"directional\", which correspond to Godot's [OmniLight3D], [SpotLight3D], and [DirectionalLight3D] respectively."
+msgstr "A fényforrás típusa. A Godot a „point”, „spot” és „directional” értéket fogadja el, amelyek rendre az [OmniLight3D], a [SpotLight3D] és a [DirectionalLight3D] típusnak felelnek meg."
+
+#: modules/gltf/doc_classes/GLTFLight.xml
+msgid "The range of the light, beyond which the light has no effect. glTF lights with no range defined behave like physical lights (which have infinite range). When creating a Godot light, the range is clamped to [code]4096.0[/code]."
+msgstr "A fényforrás hatótávolsága, amelyen kívül a fény hatástalan. Megadott hatótávolság nélkül a glTF-fényforrás hatótávolsága a fizikai fényforrásokhoz hasonlóan végtelen. A Godot-fényforrás létrehozásakor a hatótávolság felső korlátja [code]4096.0[/code]."
+
+#: modules/gltf/doc_classes/GLTFMesh.xml
+msgid "An array of Material objects representing the materials used in the mesh."
+msgstr "A hálóhoz használt Material objektumok tömbje."
+
+#: modules/gltf/doc_classes/GLTFMesh.xml
+msgid "The original name of the mesh."
+msgstr "A háló eredeti neve."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "glTF node class."
+msgstr "A glTF-csomópontok osztálya."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "Represents a glTF node. glTF nodes may have names, transforms, children (other glTF nodes), and more specialized properties (represented by their own classes).\nglTF nodes generally exist inside of [GLTFState] which represents all data of a glTF file. Most of GLTFNode's properties are indices of other data in the glTF file. You can extend a glTF node with additional properties by using [method get_additional_data] and [method set_additional_data]."
+msgstr "Egy glTF-csomópontot képvisel. A glTF-csomópontnak lehet neve, transzformációja, más glTF-csomópontokból álló gyermeklistája, valamint külön osztályokkal ábrázolt további tulajdonságai.\nA glTF-csomópontok általában a glTF-fájl összes adatát képviselő [GLTFState] objektumban találhatók. A GLTFNode legtöbb tulajdonsága a fájl más adataira mutató index. A csomópont a [method get_additional_data] és a [method set_additional_data] metódussal bővíthető további tulajdonságokkal."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "Appends the given child node index to the [member children] array."
+msgstr "A megadott gyermekcsomópont indexét a [member children] tömb végére fűzi."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "Gets additional arbitrary data in this [GLTFNode] instance. This can be used to keep per-node state data in [GLTFDocumentExtension] classes, which is important because they are stateless.\nThe argument should be the [GLTFDocumentExtension] name (does not have to match the extension name in the glTF file), and the return value can be anything you set. If nothing was set, the return value is [code]null[/code]."
+msgstr "Visszaadja az ebben a [GLTFNode] példányban tárolt kiegészítő adatot. Ezzel a [GLTFDocumentExtension] osztályok csomópontonként tárolhatnak állapotadatot, mivel saját állapotot nem tartanak fenn.\nArgumentumként a [GLTFDocumentExtension] nevét add meg. A név eltérhet a glTF-fájlban szereplő bővítménynévtől. A metódus a beállított értéket adja vissza, ennek hiányában [code]null[/code] az eredmény."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "Returns the [NodePath] that this GLTF node will have in the Godot scene tree after being imported. This is useful when importing glTF object model pointers with [GLTFObjectModelProperty], for handling extensions such as [code]KHR_animation_pointer[/code] or [code]KHR_interactivity[/code].\nIf [param handle_skeletons] is [code]true[/code], paths to skeleton bone glTF nodes will be resolved properly. For example, a path that would be [code]^\"A/B/C/Bone1/Bone2/Bone3\"[/code] if [code]false[/code] will become [code]^\"A/B/C/Skeleton3D:Bone3\"[/code]."
+msgstr "Visszaadja a glTF-csomópont importálás utáni [NodePath] útvonalát a Godot jelenetfájában. Ez akkor hasznos, ha glTF-objektummodellmutatókat importálsz [GLTFObjectModelProperty] segítségével, például a [code]KHR_animation_pointer[/code] vagy a [code]KHR_interactivity[/code] bővítmény feldolgozásakor.\nHa a [param handle_skeletons] értéke [code]true[/code], feloldja a csontvázak csontjait képviselő glTF-csomópontok útvonalát. Például a [code]false[/code] esetén kapott [code]^\"A/B/C/Bone1/Bone2/Bone3\"[/code] útvonal helyett [code]^\"A/B/C/Skeleton3D:Bone3\"[/code] lesz az eredmény."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "Sets additional arbitrary data in this [GLTFNode] instance. This can be used to keep per-node state data in [GLTFDocumentExtension] classes, which is important because they are stateless.\nThe first argument should be the [GLTFDocumentExtension] name (does not have to match the extension name in the glTF file), and the second argument can be anything you want."
+msgstr "Kiegészítő adatot tárol ebben a [GLTFNode] példányban. Ezzel a [GLTFDocumentExtension] osztályok csomópontonként tárolhatnak állapotadatot, mivel saját állapotot nem tartanak fenn.\nAz első argumentum a [GLTFDocumentExtension] neve, amely eltérhet a glTF-fájlban szereplő bővítménynévtől. A második argumentum tetszőleges érték lehet."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "If this glTF node is a camera, the index of the [GLTFCamera] in the [GLTFState] that describes the camera's properties. If [code]-1[/code], this node is not a camera."
+msgstr "Kameracsomópontnál a [GLTFState] azon [GLTFCamera] elemének indexe, amely a kamera tulajdonságait írja le. A [code]-1[/code] érték azt jelzi, hogy a csomópont nem kamera."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "The indices of the child nodes in the [GLTFState]. If this glTF node has no children, this will be an empty array."
+msgstr "A gyermekcsomópontok indexei a [GLTFState] objektumban. Ha a glTF-csomópontnak nincs gyermeke, a tömb üres."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "How deep into the node hierarchy this node is. A root node will have a height of 0, its children will have a height of 1, and so on. If -1, the height has not been calculated."
+msgstr "A csomópont mélysége a hierarchiában. A gyökércsomóponté 0, közvetlen gyermekeinek mélysége 1, és így tovább. A -1 azt jelzi, hogy a mélységet még nem számították ki."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "If this glTF node is a light, the index of the [GLTFLight] in the [GLTFState] that describes the light's properties. If -1, this node is not a light."
+msgstr "Fényforrást képviselő csomópontnál a [GLTFState] azon [GLTFLight] elemének indexe, amely a fény tulajdonságait írja le. A -1 érték azt jelzi, hogy a csomópont nem fényforrás."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "If this glTF node is a mesh, the index of the [GLTFMesh] in the [GLTFState] that describes the mesh's properties. If -1, this node is not a mesh."
+msgstr "Hálót képviselő csomópontnál a [GLTFState] azon [GLTFMesh] elemének indexe, amely a háló tulajdonságait írja le. A -1 érték azt jelzi, hogy a csomópont nem képvisel hálót."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "The original name of the node."
+msgstr "A glTF-csomópont eredeti neve."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "The index of the parent node in the [GLTFState]. If -1, this node is a root node."
+msgstr "A szülőcsomópont indexe a [GLTFState] objektumban. A -1 érték azt jelzi, hogy a csomópont gyökércsomópont."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "The position of the glTF node relative to its parent."
+msgstr "A glTF-csomópont szülőjéhez viszonyított helyzete."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "The rotation of the glTF node relative to its parent."
+msgstr "A glTF-csomópont szülőjéhez viszonyított forgatása."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "The scale of the glTF node relative to its parent."
+msgstr "A glTF-csomópont szülőjéhez viszonyított skálázása."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "If this glTF node has a skeleton, the index of the [GLTFSkeleton] in the [GLTFState] that describes the skeleton's properties. If -1, this node does not have a skeleton."
+msgstr "Ha a glTF-csomópont csontvázhoz tartozik, a [GLTFState] azon [GLTFSkeleton] elemének indexe, amely a csontváz tulajdonságait írja le. A -1 érték azt jelzi, hogy a csomóponthoz nem tartozik csontváz."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "If this glTF node has a skin, the index of the [GLTFSkin] in the [GLTFState] that describes the skin's properties. If -1, this node does not have a skin."
+msgstr "Ha a glTF-csomóponthoz bőrözés tartozik, a [GLTFState] azon [GLTFSkin] elemének indexe, amely a bőrözés tulajdonságait írja le. A -1 érték azt jelzi, hogy a csomóponthoz nem tartozik bőrözés."
+
+#: modules/gltf/doc_classes/GLTFNode.xml
+msgid "If [code]true[/code], the GLTF node is visible. If [code]false[/code], the GLTF node is not visible. This is converted to the [member Node3D.visible] property in the Godot scene, and is exported to [code]KHR_node_visibility[/code] when [code]false[/code]."
+msgstr "[code]true[/code] értéknél a GLTF-csomópont látható, [code]false[/code] értéknél rejtett. A Godot-jelenetben ebből lesz a [member Node3D.visible] tulajdonság. [code]false[/code] értéknél a láthatósági adat a [code]KHR_node_visibility[/code] bővítménybe kerül az exportáláskor."
+
+#: modules/gltf/doc_classes/GLTFState.xml
+msgid "Returns an array of all [GLTFCamera]s in the glTF file. These are the cameras that the [member GLTFNode.camera] index refers to."
+msgstr "A glTF-fájl összes [GLTFCamera] elemét tömbben adja vissza. A [member GLTFNode.camera] értéke ebben a tömbben jelöl indexet."
+
+#: modules/gltf/doc_classes/GLTFTexture.xml
+msgid "GLTFTexture represents a texture in a glTF file."
+msgstr "A GLTFTexture egy glTF-fájl textúráját képviseli."
+
+#: modules/gltf/doc_classes/GLTFTexture.xml
+msgid "The index of the image associated with this texture, see [method GLTFState.get_images]. If -1, then this texture does not have an image assigned."
+msgstr "A textúrához rendelt kép indexe. Lásd a [method GLTFState.get_images] metódust. A -1 azt jelzi, hogy a textúrához nincs kép rendelve."
+
+#: modules/gltf/doc_classes/GLTFTextureSampler.xml
+msgid "Represents a glTF texture sampler"
+msgstr "Egy glTF-textúramintavételezőt képvisel."
+
+#: modules/gltf/doc_classes/GLTFTextureSampler.xml
+msgid "Represents a texture sampler as defined by the base glTF spec. Texture samplers in glTF specify how to sample data from the texture's base image, when rendering the texture on an object."
+msgstr "Az alap glTF-specifikációban meghatározott textúramintavételezőt képviseli. A mintavételező meghatározza, hogyan olvassa ki a megjelenítés az objektumra helyezett textúra alapképadatát."
+
+#: modules/gltf/doc_classes/GLTFTextureSampler.xml
+msgid "Texture's magnification filter, used when texture appears larger on screen than the source image."
+msgstr "A textúra nagyítási szűrője. Akkor használatos, ha a textúra a képernyőn a forrásképnél nagyobbnak jelenik meg."
+
+#: modules/gltf/doc_classes/GLTFTextureSampler.xml
+msgid "Texture's minification filter, used when the texture appears smaller on screen than the source image."
+msgstr "A textúra kicsinyítési szűrője. Akkor használatos, ha a textúra a képernyőn a forrásképnél kisebbnek jelenik meg."
+
+#: modules/gltf/doc_classes/GLTFTextureSampler.xml
+msgid "Wrapping mode to use for S-axis (horizontal) texture coordinates."
+msgstr "Az S tengely, vagyis a vízszintes textúrakoordináták ismétlődési módja."
+
+#: modules/gltf/doc_classes/GLTFTextureSampler.xml
+msgid "Wrapping mode to use for T-axis (vertical) texture coordinates."
+msgstr "A T tengely, vagyis a függőleges textúrakoordináták ismétlődési módja."
