@@ -71166,3 +71166,203 @@ msgstr "[code]true[/code] értéket ad vissza, ha a két vetítési mátrix egye
 #: doc/classes/Projection.xml
 msgid "Returns the column of the [Projection] with the given index.\nIndices are in the following order: x, y, z, w."
 msgstr "A [Projection] megadott indexű oszlopát adja vissza.\nAz oszlopok sorrendje x, y, z, w."
+
+#: doc/classes/Vector2i.xml
+msgid "A 2-element structure that can be used to represent 2D grid coordinates or any other pair of integers.\nIt uses integer coordinates and is therefore preferable to [Vector2] when exact precision is required. Note that the values are limited to 32 bits, and unlike [Vector2] this cannot be configured with an engine build option. Use [int] or [PackedInt64Array] if 64-bit values are needed.\n[b]Note:[/b] In a boolean context, a Vector2i will evaluate to [code]false[/code] if it's equal to [code]Vector2i(0, 0)[/code]. Otherwise, a Vector2i will always evaluate to [code]true[/code]."
+msgstr "Két egész értékből álló adatszerkezet, amely kétdimenziós rácskoordinátákat vagy más egész számpárt tárolhat.\nHa pontos egész értékekre van szükséged, a [Vector2] helyett ezt a típust használd. A komponensek 32 bitesek, és ez a [Vector2] típusától eltérően a motor fordításakor sem módosítható. 64 bites értékekhez az [int] vagy a [PackedInt64Array] használható.\n[b]Megjegyzés:[/b] Logikai értékként a Vector2i [code]false[/code], ha megegyezik a [code]Vector2i(0, 0)[/code] értékkel. Minden más esetben [code]true[/code]."
+
+#: doc/classes/Vector2i.xml
+msgid "Returns the aspect ratio of this vector, the ratio of [member x] to [member y]."
+msgstr "A vektor oldalarányát, vagyis a [member x] és [member y] komponens hányadosát adja vissza."
+
+#: doc/classes/Vector2i.xml
+msgid "Returns a new vector with each component snapped to the closest multiple of the corresponding component in [param step]."
+msgstr "Olyan egész vektort ad vissza, amelynek komponenseit a [param step] megfelelő komponensének legközelebbi többszörösére igazítja."
+
+#: doc/classes/Vector2i.xml
+msgid "Returns a new vector with each component snapped to the closest multiple of [param step]."
+msgstr "Olyan egész vektort ad vissza, amelynek minden komponensét a közös [param step] lépésköz legközelebbi többszörösére igazítja."
+
+#: doc/classes/Vector2i.xml
+msgid "Returns [code]true[/code] if the vectors are not equal."
+msgstr "[code]true[/code] értéket ad vissza, ha a vektorok legalább egy komponense különbözik."
+
+#: doc/classes/Vector2i.xml
+msgid "Compares two [Vector2i] vectors by first checking if the X value of the left vector is less than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors. This operator is useful for sorting vectors."
+msgstr "Két [Vector2i] vektort hasonlít össze. A bal oldali akkor kisebb a [param right] vektornál, ha kisebb az X komponense, vagy az X komponensek egyenlők és kisebb az Y komponense. Az operátor vektorok rendezésére használható."
+
+#: doc/classes/Vector2i.xml
+msgid "Returns [code]true[/code] if the vectors are equal."
+msgstr "[code]true[/code] értéket ad vissza, ha a vektorok megfelelő komponensei egyenlők."
+
+#: doc/classes/Vector2i.xml
+msgid "Compares two [Vector2i] vectors by first checking if the X value of the left vector is greater than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors. This operator is useful for sorting vectors."
+msgstr "Két [Vector2i] vektort hasonlít össze. A bal oldali akkor nagyobb a [param right] vektornál, ha nagyobb az X komponense, vagy az X komponensek egyenlők és nagyobb az Y komponense. Az operátor vektorok rendezésére használható."
+
+#: doc/classes/Vector3i.xml
+msgid "A 3-element structure that can be used to represent 3D grid coordinates or any other triplet of integers.\nIt uses integer coordinates and is therefore preferable to [Vector3] when exact precision is required. Note that the values are limited to 32 bits, and unlike [Vector3] this cannot be configured with an engine build option. Use [int] or [PackedInt64Array] if 64-bit values are needed.\n[b]Note:[/b] In a boolean context, a Vector3i will evaluate to [code]false[/code] if it's equal to [code]Vector3i(0, 0, 0)[/code]. Otherwise, a Vector3i will always evaluate to [code]true[/code]."
+msgstr "Három egész értékből álló adatszerkezet, amely térbeli rácskoordinátákat vagy más egész számhármast tárolhat.\nHa pontos egész értékekre van szükséged, a [Vector3] helyett ezt a típust használd. A komponensek 32 bitesek, és ez a [Vector3] típusától eltérően a motor fordításakor sem módosítható. 64 bites értékekhez az [int] vagy a [PackedInt64Array] használható.\n[b]Megjegyzés:[/b] Logikai értékként a Vector3i [code]false[/code], ha megegyezik a [code]Vector3i(0, 0, 0)[/code] értékkel. Minden más esetben [code]true[/code]."
+
+#: doc/classes/Vector3i.xml
+msgid "Constructs a new [Vector3i] from the given [Vector3] by truncating components' fractional parts (rounding towards zero). For a different behavior consider passing the result of [method Vector3.ceil], [method Vector3.floor] or [method Vector3.round] to this constructor instead."
+msgstr "A megadott [Vector3] értékből új [Vector3i] vektort hoz létre a komponensek törtrészének elhagyásával, vagyis nulla felé kerekítve. Más kerekítéshez a [method Vector3.ceil], a [method Vector3.floor] vagy a [method Vector3.round] eredményét add át a konstruktornak."
+
+#: doc/classes/Vector3i.xml
+msgid "Min vector, a vector with all components equal to [code]INT32_MIN[/code]. Can be used as a negative integer equivalent of [constant Vector3.INF]."
+msgstr "A legkisebb egész térbeli vektor, minden komponense [code]INT32_MIN[/code]. A [constant Vector3.INF] negatív egész megfelelőjeként használható."
+
+#: doc/classes/Vector3i.xml
+msgid "Max vector, a vector with all components equal to [code]INT32_MAX[/code]. Can be used as an integer equivalent of [constant Vector3.INF]."
+msgstr "A legnagyobb egész térbeli vektor, minden komponense [code]INT32_MAX[/code]. A [constant Vector3.INF] egész megfelelőjeként használható."
+
+#: doc/classes/Vector3i.xml
+msgid "Up unit vector."
+msgstr "Felfelé mutató térbeli egységvektor."
+
+#: doc/classes/Vector3i.xml
+msgid "Down unit vector."
+msgstr "Lefelé mutató térbeli egységvektor."
+
+#: doc/classes/Vector3i.xml
+msgid "Forward unit vector. Represents the local direction of forward, and the global direction of north."
+msgstr "Előre mutató egységvektor. A helyi koordinátarendszerben az előre, a globális koordinátarendszerben az északi irányt jelöli."
+
+#: doc/classes/Vector3i.xml
+msgid "Back unit vector. Represents the local direction of back, and the global direction of south."
+msgstr "Hátrafelé mutató egységvektor. A helyi koordinátarendszerben a hátra, a globális koordinátarendszerben a déli irányt jelöli."
+
+#: doc/classes/Vector3i.xml
+msgid "Compares two [Vector3i] vectors by first checking if the X value of the left vector is less than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, and then with the Z values. This operator is useful for sorting vectors."
+msgstr "Két [Vector3i] vektort hasonlít össze. X, Y, majd Z sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor kisebb a [param right] vektornál, ha ez a komponense kisebb. Az operátor vektorok rendezésére használható."
+
+#: doc/classes/Vector3i.xml
+msgid "Compares two [Vector3i] vectors by first checking if the X value of the left vector is greater than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, and then with the Z values. This operator is useful for sorting vectors."
+msgstr "Két [Vector3i] vektort hasonlít össze. X, Y, majd Z sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor nagyobb a [param right] vektornál, ha ez a komponense nagyobb. Az operátor vektorok rendezésére használható."
+
+#: doc/classes/Vector3i.xml
+msgid "Access vector components using their [param index]. [code]v[0][/code] is equivalent to [code]v.x[/code], [code]v[1][/code] is equivalent to [code]v.y[/code], and [code]v[2][/code] is equivalent to [code]v.z[/code]."
+msgstr "A vektor komponenseit a [param index] alapján éri el. A [code]v[0][/code] a [code]v.x[/code], a [code]v[1][/code] a [code]v.y[/code], a [code]v[2][/code] pedig a [code]v.z[/code] értéknek felel meg."
+
+#: doc/classes/Vector4.xml
+msgid "A 4-element structure that can be used to represent 4D coordinates or any other quadruplet of numeric values.\nIt uses floating-point coordinates. By default, these floating-point values use 32-bit precision, unlike [float] which is always 64-bit. If double precision is needed, compile the engine with the option [code]precision=double[/code].\nSee [Vector4i] for its integer counterpart.\n[b]Note:[/b] In a boolean context, a Vector4 will evaluate to [code]false[/code] if it's equal to [code]Vector4(0, 0, 0, 0)[/code]. Otherwise, a Vector4 will always evaluate to [code]true[/code]."
+msgstr "Négy elemből álló adatszerkezet, amely négydimenziós koordinátákat vagy más négy számértéket tárolhat.\nLebegőpontos koordinátákat használ. Az értékek alapértelmezésben 32 bites pontosságúak, míg a [float] mindig 64 bites. Ha dupla pontosságra van szükség, a motort a [code]precision=double[/code] beállítással kell lefordítani.\nEgész koordinátákhoz lásd a [Vector4i] típust.\n[b]Megjegyzés:[/b] Logikai értékként a Vector4 [code]false[/code], ha megegyezik a [code]Vector4(0, 0, 0, 0)[/code] értékkel. Minden más esetben [code]true[/code]."
+
+#: doc/classes/Vector4.xml
+msgid "Returns the dot product of this vector and [param with]."
+msgstr "Visszaadja az aktuális vektor és a [param with] skaláris szorzatát."
+
+#: doc/classes/Vector4.xml
+msgid "Returns the result of scaling the vector to unit length. Equivalent to [code]v / v.length()[/code]. Returns [code](0, 0, 0, 0)[/code] if [code]v.length() == 0[/code]. See also [method is_normalized].\n[b]Note:[/b] This function may return incorrect values if the input vector length is near zero."
+msgstr "Egységnyi hosszúságúra skálázza a vektort. Ez egyenértékű a [code]v / v.length()[/code] kifejezéssel. Ha [code]v.length() == 0[/code], az eredmény [code](0, 0, 0, 0)[/code]. Lásd még a [method is_normalized] metódust.\n[b]Megjegyzés:[/b] A metódus pontatlan eredményt adhat, ha a bemeneti vektor hossza nagyon közel van a nullához."
+
+#: doc/classes/Vector4.xml
+msgid "Transforms (multiplies) the [Vector4] by the transpose of the given [Projection] matrix.\nFor transforming by inverse of a projection [code]projection.inverse() * vector[/code] can be used instead. See [method Projection.inverse]."
+msgstr "A [Vector4] vektort a megadott [Projection] mátrix transzponáltjával transzformálja.\nAz inverz vetítéssel való transzformációhoz a [code]projection.inverse() * vector[/code] kifejezést használhatod. Lásd a [method Projection.inverse] metódust."
+
+#: doc/classes/Vector4.xml
+msgid "Compares two [Vector4] vectors by first checking if the X value of the left vector is less than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, Z values of the two vectors, and then with the W values. This operator is useful for sorting vectors.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "Két [Vector4] vektort hasonlít össze. X, Y, Z, majd W sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor kisebb a [param right] vektornál, ha ez a komponense kisebb. Az operátor vektorok rendezésére használható.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] értékű komponensek módosíthatják az összehasonlítás szokásos viselkedését."
+
+#: doc/classes/Vector4.xml
+msgid "Compares two [Vector4] vectors by first checking if the X value of the left vector is greater than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, Z values of the two vectors, and then with the W values. This operator is useful for sorting vectors.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "Két [Vector4] vektort hasonlít össze. X, Y, Z, majd W sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor nagyobb a [param right] vektornál, ha ez a komponense nagyobb. Az operátor vektorok rendezésére használható.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] értékű komponensek módosíthatják az összehasonlítás szokásos viselkedését."
+
+#: doc/classes/Vector4.xml
+msgid "Access vector components using their [param index]. [code]v[0][/code] is equivalent to [code]v.x[/code], [code]v[1][/code] is equivalent to [code]v.y[/code], [code]v[2][/code] is equivalent to [code]v.z[/code], and [code]v[3][/code] is equivalent to [code]v.w[/code]."
+msgstr "A vektor komponenseit a [param index] alapján éri el. A [code]v[0][/code] a [code]v.x[/code], a [code]v[1][/code] a [code]v.y[/code], a [code]v[2][/code] a [code]v.z[/code], a [code]v[3][/code] pedig a [code]v.w[/code] értéknek felel meg."
+
+#: doc/classes/Vector4.xml
+msgid "Returns the negative value of the [Vector4]. This is the same as writing [code]Vector4(-v.x, -v.y, -v.z, -v.w)[/code]. This operation flips the direction of the vector while keeping the same magnitude. With floats, the number zero can be either positive or negative."
+msgstr "A [Vector4] vektor ellentettjét adja vissza, azaz [code]Vector4(-v.x, -v.y, -v.z, -v.w)[/code]. A vektor iránya megfordul, a hossza megmarad. A lebegőpontos nullának pozitív és negatív előjele is lehet."
+
+#: doc/classes/Vector4i.xml
+msgid "A 4-element structure that can be used to represent 4D grid coordinates or any other quadruplet of integers.\nIt uses integer coordinates and is therefore preferable to [Vector4] when exact precision is required. Note that the values are limited to 32 bits, and unlike [Vector4] this cannot be configured with an engine build option. Use [int] or [PackedInt64Array] if 64-bit values are needed.\n[b]Note:[/b] In a boolean context, a Vector4i will evaluate to [code]false[/code] if it's equal to [code]Vector4i(0, 0, 0, 0)[/code]. Otherwise, a Vector4i will always evaluate to [code]true[/code]."
+msgstr "Négy egész értékből álló adatszerkezet, amely négydimenziós rácskoordinátákat vagy más egész számnégyest tárolhat.\nHa pontos egész értékekre van szükséged, a [Vector4] helyett ezt a típust használd. A komponensek 32 bitesek, és ez a [Vector4] típusától eltérően a motor fordításakor sem módosítható. 64 bites értékekhez az [int] vagy a [PackedInt64Array] használható.\n[b]Megjegyzés:[/b] Logikai értékként a Vector4i [code]false[/code], ha megegyezik a [code]Vector4i(0, 0, 0, 0)[/code] értékkel. Minden más esetben [code]true[/code]."
+
+#: doc/classes/Vector4i.xml
+msgid "Constructs a new [Vector4i] from the given [Vector4] by truncating components' fractional parts (rounding towards zero). For a different behavior consider passing the result of [method Vector4.ceil], [method Vector4.floor] or [method Vector4.round] to this constructor instead."
+msgstr "A megadott [Vector4] értékből új [Vector4i] vektort hoz létre a komponensek törtrészének elhagyásával, vagyis nulla felé kerekítve. Más kerekítéshez a [method Vector4.ceil], a [method Vector4.floor] vagy a [method Vector4.round] eredményét add át a konstruktornak."
+
+#: doc/classes/Vector4i.xml
+msgid "Min vector, a vector with all components equal to [code]INT32_MIN[/code]. Can be used as a negative integer equivalent of [constant Vector4.INF]."
+msgstr "A legkisebb négydimenziós egész vektor, minden komponense [code]INT32_MIN[/code]. A [constant Vector4.INF] negatív egész megfelelőjeként használható."
+
+#: doc/classes/Vector4i.xml
+msgid "Max vector, a vector with all components equal to [code]INT32_MAX[/code]. Can be used as an integer equivalent of [constant Vector4.INF]."
+msgstr "A legnagyobb négydimenziós egész vektor, minden komponense [code]INT32_MAX[/code]. A [constant Vector4.INF] egész megfelelőjeként használható."
+
+#: doc/classes/Vector4i.xml
+msgid "Compares two [Vector4i] vectors by first checking if the X value of the left vector is less than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, Z values of the two vectors, and then with the W values. This operator is useful for sorting vectors."
+msgstr "Két [Vector4i] vektort hasonlít össze. X, Y, Z, majd W sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor kisebb a [param right] vektornál, ha ez a komponense kisebb. Az operátor vektorok rendezésére használható."
+
+#: doc/classes/Vector4i.xml
+msgid "Returns [code]true[/code] if the vectors are exactly equal."
+msgstr "[code]true[/code] értéket ad vissza, ha a két vektor minden megfelelő komponense pontosan megegyezik."
+
+#: doc/classes/Vector4i.xml
+msgid "Compares two [Vector4i] vectors by first checking if the X value of the left vector is greater than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, Z values of the two vectors, and then with the W values. This operator is useful for sorting vectors."
+msgstr "Két [Vector4i] vektort hasonlít össze. X, Y, Z, majd W sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor nagyobb a [param right] vektornál, ha ez a komponense nagyobb. Az operátor vektorok rendezésére használható."
+
+#: doc/classes/Vector3.xml
+msgid "A 3-element structure that can be used to represent 3D coordinates or any other triplet of numeric values.\nIt uses floating-point coordinates. By default, these floating-point values use 32-bit precision, unlike [float] which is always 64-bit. If double precision is needed, compile the engine with the option [code]precision=double[/code].\nSee [Vector3i] for its integer counterpart.\n[b]Note:[/b] In a boolean context, a Vector3 will evaluate to [code]false[/code] if it's equal to [code]Vector3(0, 0, 0)[/code]. Otherwise, a Vector3 will always evaluate to [code]true[/code]."
+msgstr "Három elemből álló adatszerkezet, amely térbeli koordinátákat vagy más három számértéket tárolhat.\nLebegőpontos koordinátákat használ. Az értékek alapértelmezésben 32 bites pontosságúak, míg a [float] mindig 64 bites. Ha dupla pontosságra van szükség, a motort a [code]precision=double[/code] beállítással kell lefordítani.\nEgész koordinátákhoz lásd a [Vector3i] típust.\n[b]Megjegyzés:[/b] Logikai értékként a Vector3 [code]false[/code], ha megegyezik a [code]Vector3(0, 0, 0)[/code] értékkel. Minden más esetben [code]true[/code]."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the result of scaling the vector to unit length. Equivalent to [code]v / v.length()[/code]. Returns [code](0, 0, 0)[/code] if [code]v.length() == 0[/code]. See also [method is_normalized].\n[b]Note:[/b] This function may return incorrect values if the input vector length is near zero."
+msgstr "Egységnyi hosszúságúra skálázza a térbeli vektort. Ez egyenértékű a [code]v / v.length()[/code] kifejezéssel. Ha [code]v.length() == 0[/code], az eredmény [code](0, 0, 0)[/code]. Lásd még a [method is_normalized] metódust.\n[b]Megjegyzés:[/b] A metódus pontatlan eredményt adhat, ha a bemeneti vektor hossza nagyon közel van a nullához."
+
+#: doc/classes/Vector3.xml
+msgid "Returns a new vector resulting from projecting this vector onto the given vector [param b]. The resulting new vector is parallel to [param b]. See also [method slide].\n[b]Note:[/b] If the vector [param b] is a zero vector, the components of the resulting new vector will be [constant @GDScript.NAN]."
+msgstr "Az aktuális vektor [param b] vektorra eső vetületét adja vissza. A kapott vektor párhuzamos a [param b] vektorral. Lásd még a [method slide] metódust.\n[b]Megjegyzés:[/b] Ha a [param b] nullvektor, a kapott vektor minden komponense [constant @GDScript.NAN] lesz."
+
+#: doc/classes/Vector3.xml
+msgid "Unit vector pointing towards the left side of imported 3D assets."
+msgstr "Az importált térbeli modellek bal oldala felé mutató egységvektor."
+
+#: doc/classes/Vector3.xml
+msgid "Unit vector pointing towards the right side of imported 3D assets."
+msgstr "Az importált térbeli modellek jobb oldala felé mutató egységvektor."
+
+#: doc/classes/Vector3.xml
+msgid "Unit vector pointing towards the top side (up) of imported 3D assets."
+msgstr "Az importált térbeli modellek teteje felé mutató egységvektor."
+
+#: doc/classes/Vector3.xml
+msgid "Unit vector pointing towards the bottom side (down) of imported 3D assets."
+msgstr "Az importált térbeli modellek alja felé mutató egységvektor."
+
+#: doc/classes/Vector3.xml
+msgid "Unit vector pointing towards the front side (facing forward) of imported 3D assets."
+msgstr "Az importált térbeli modellek eleje felé mutató egységvektor."
+
+#: doc/classes/Vector3.xml
+msgid "Unit vector pointing towards the rear side (back) of imported 3D assets."
+msgstr "Az importált térbeli modellek hátulja felé mutató egységvektor."
+
+#: doc/classes/Vector3.xml
+msgid "Compares two [Vector3] vectors by first checking if the X value of the left vector is less than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, and then with the Z values. This operator is useful for sorting vectors.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "Két [Vector3] vektort hasonlít össze. X, Y, majd Z sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor kisebb a [param right] vektornál, ha ez a komponense kisebb. Az operátor vektorok rendezésére használható.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] értékű komponensek módosíthatják az összehasonlítás szokásos viselkedését."
+
+#: doc/classes/Vector3.xml
+msgid "Compares two [Vector3] vectors by first checking if the X value of the left vector is greater than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors, and then with the Z values. This operator is useful for sorting vectors.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "Két [Vector3] vektort hasonlít össze. X, Y, majd Z sorrendben keresi az első eltérő komponenst. A bal oldali vektor akkor nagyobb a [param right] vektornál, ha ez a komponense nagyobb. Az operátor vektorok rendezésére használható.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] értékű komponensek módosíthatják az összehasonlítás szokásos viselkedését."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the negative value of the [Vector3]. This is the same as writing [code]Vector3(-v.x, -v.y, -v.z)[/code]. This operation flips the direction of the vector while keeping the same magnitude. With floats, the number zero can be either positive or negative."
+msgstr "A [Vector3] vektor ellentettjét adja vissza, azaz [code]Vector3(-v.x, -v.y, -v.z)[/code]. A vektor iránya megfordul, a hossza megmarad. A lebegőpontos nullának pozitív és negatív előjele is lehet."
+
+#: doc/classes/Vector2.xml
+msgid "A 2-element structure that can be used to represent 2D coordinates or any other pair of numeric values.\nIt uses floating-point coordinates. By default, these floating-point values use 32-bit precision, unlike [float] which is always 64-bit. If double precision is needed, compile the engine with the option [code]precision=double[/code].\nSee [Vector2i] for its integer counterpart.\n[b]Note:[/b] In a boolean context, a Vector2 will evaluate to [code]false[/code] if it's equal to [code]Vector2(0, 0)[/code]. Otherwise, a Vector2 will always evaluate to [code]true[/code]."
+msgstr "Két elemből álló adatszerkezet, amely kétdimenziós koordinátákat vagy más számpárt tárolhat.\nLebegőpontos koordinátákat használ. Az értékek alapértelmezésben 32 bites pontosságúak, míg a [float] mindig 64 bites. Ha dupla pontosságra van szükség, a motort a [code]precision=double[/code] beállítással kell lefordítani.\nEgész koordinátákhoz lásd a [Vector2i] típust.\n[b]Megjegyzés:[/b] Logikai értékként a Vector2 [code]false[/code], ha megegyezik a [code]Vector2(0, 0)[/code] értékkel. Minden más esetben [code]true[/code]."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the result of scaling the vector to unit length. Equivalent to [code]v / v.length()[/code]. Returns [code](0, 0)[/code] if [code]v.length() == 0[/code]. See also [method is_normalized].\n[b]Note:[/b] This function may return incorrect values if the input vector length is near zero."
+msgstr "Egységnyi hosszúságúra skálázza a kétdimenziós vektort. Ez egyenértékű a [code]v / v.length()[/code] kifejezéssel. Ha [code]v.length() == 0[/code], az eredmény [code](0, 0)[/code]. Lásd még a [method is_normalized] metódust.\n[b]Megjegyzés:[/b] A metódus pontatlan eredményt adhat, ha a bemeneti vektor hossza nagyon közel van a nullához."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector resulting from sliding this vector along a line with normal [param n]. The resulting new vector is perpendicular to [param n], and is equivalent to this vector minus its projection on [param n]. See also [method project].\n[b]Note:[/b] The vector [param n] must be normalized. See also [method normalized]."
+msgstr "Új vektort ad vissza, amely a [param n] normálvektorú egyenes mentén halad. A kapott vektor merőleges a [param n] vektorra. Úgy is megkapható, ha az eredeti vektorból kivonjuk a [param n] irányú vetületét. Lásd még a [method project] metódust.\n[b]Megjegyzés:[/b] A [param n] vektornak normalizáltnak kell lennie. Lásd még a [method normalized] metódust."
+
+#: doc/classes/Vector2.xml
+msgid "Compares two [Vector2] vectors by first checking if the X value of the left vector is less than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors. This operator is useful for sorting vectors.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "Két [Vector2] vektort hasonlít össze. A bal oldali akkor kisebb a [param right] vektornál, ha kisebb az X komponense, vagy az X komponensek egyenlők és kisebb az Y komponense. Az operátor vektorok rendezésére használható.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] értékű komponensek módosíthatják az összehasonlítás szokásos viselkedését."
