@@ -72166,3 +72166,203 @@ msgstr "A Godot-tulajdonságban tárolt adat típusa. Ez a [member node_paths] �
 #: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
 msgid "Unknown or not set object model type. If the object model type is set to this value, the real type still needs to be determined."
 msgstr "Ismeretlen vagy még be nem állított objektummodell-típus. Ennél az értéknél a tényleges típust még meg kell határozni."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Takes a [GLTFState] object through the [param state] parameter and returns a Godot Engine scene node.\nThe [param bake_fps] parameter overrides the bake_fps in [param state]."
+msgstr "A [param state] paraméterben átadott [GLTFState] objektumból Godot-jelenetcsomópontot hoz létre.\nA [param bake_fps] paraméter felülírja a [param state] objektumban tárolt bake_fps értéket."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Returns a list of all support glTF extensions, including extensions supported directly by the engine, and extensions supported by user plugins registering [GLTFDocumentExtension] classes.\n[b]Note:[/b] If this method is run before a GLTFDocumentExtension is registered, its extensions won't be included in the list. Be sure to only run this method after all extensions are registered. If you run this when the engine starts, consider waiting a frame before calling this method to ensure all extensions are registered."
+msgstr "Visszaadja az összes támogatott glTF-bővítmény listáját, beleértve a motorba épített bővítményeket és a felhasználói beépülők által [GLTFDocumentExtension] osztályokon keresztül regisztrált bővítményeket.\n[b]Megjegyzés:[/b] A listában csak a hívás előtt regisztrált GLTFDocumentExtension osztályok bővítményei szerepelnek. A metódust az összes bővítmény regisztrálása után hívd meg. A motor indításakor érdemes a hívással egy képkockát várni."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Registers the given [GLTFDocumentExtension] instance with GLTFDocument. If [param first_priority] is [code]true[/code], this extension will be run first. Otherwise, it will be run last.\n[b]Note:[/b] Like GLTFDocument itself, all GLTFDocumentExtension classes must be stateless in order to function properly. If you need to store data, use the [code]set_additional_data[/code] and [code]get_additional_data[/code] methods in [GLTFState] or [GLTFNode]."
+msgstr "Regisztrálja a megadott [GLTFDocumentExtension] példányt a GLTFDocument osztályban. Ha a [param first_priority] értéke [code]true[/code], ez a bővítmény fut le elsőként, egyébként utolsóként.\n[b]Megjegyzés:[/b] A GLTFDocument osztályhoz hasonlóan a GLTFDocumentExtension osztályoknak is állapotmentesnek kell lenniük a helyes működéshez. Az adatok tárolásához használd a [GLTFState] vagy a [GLTFNode] [code]set_additional_data[/code] és [code]get_additional_data[/code] metódusát."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "The user-friendly name of the fallback image format. This is used when exporting the glTF file, including writing to a file and writing to a byte array.\nThis property may only be one of \"None\", \"PNG\", or \"JPEG\", and is only used when the [member image_format] is not one of \"None\", \"PNG\", or \"JPEG\". If having multiple extension image formats is desired, that can be done using a [GLTFDocumentExtension] class - this property only covers the use case of providing a base glTF fallback image when using a custom image format."
+msgstr "A tartalék képformátum felhasználónak megjelenített neve. A glTF exportálásakor használatos, akár fájlba, akár bájttömbbe történik a kiírás.\nAz értéke „None”, „PNG” vagy „JPEG” lehet. Csak akkor van hatása, ha az [member image_format] értéke ezektől eltér. Több bővítmény képformátumát egy [GLTFDocumentExtension] osztállyal lehet kezelni. Ez a tulajdonság egy alap glTF-képformátumot ad meg tartalékként az egyéni formátum mellé."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "The quality of the fallback image, if any. For PNG files, this downscales the image on both dimensions by this factor. For JPEG files, this is the lossy quality of the image. A low value is recommended, since including multiple high quality images in a glTF file defeats the file size gains of using a more efficient image format."
+msgstr "A tartalék kép minősége, ha készül ilyen kép. PNG esetén ezzel a tényezővel csökkenti a kép szélességét és magasságát. JPEG esetén a veszteséges tömörítés minőségét állítja be. Érdemes alacsony értéket használni, mert több nagy minőségű kép tárolása ellensúlyozhatja a hatékonyabb képformátummal elért méretcsökkenést."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "The user-friendly name of the export image format. This is used when exporting the glTF file, including writing to a file and writing to a byte array.\nBy default, Godot allows the following options: \"None\", \"PNG\", \"JPEG\", \"Lossless WebP\", and \"Lossy WebP\". Support for more image formats can be added in [GLTFDocumentExtension] classes. A single extension class can provide multiple options for the specific format to use, or even an option that uses multiple formats at once."
+msgstr "Az exportált képformátum felhasználónak megjelenített neve. A glTF exportálásakor használatos, akár fájlba, akár bájttömbbe történik a kiírás.\nA Godot alapértelmezésben a „None”, „PNG”, „JPEG”, „Lossless WebP” és „Lossy WebP” lehetőségeket kínálja. További képformátumok támogatása [GLTFDocumentExtension] osztályokban adható hozzá. Egy bővítményosztály több formátumopciót is kínálhat, köztük olyat is, amely egyszerre több formátumot használ."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "How to process the root node during export. The default and recommended value is [constant ROOT_NODE_MODE_SINGLE_ROOT].\n[b]Note:[/b] Regardless of how the glTF file is exported, when importing, the root node type and name can be overridden in the scene import settings tab."
+msgstr "Meghatározza a gyökércsomópont kezelését exportáláskor. Az alapértelmezett és ajánlott érték a [constant ROOT_NODE_MODE_SINGLE_ROOT].\n[b]Megjegyzés:[/b] Az exportálási módtól függetlenül importáláskor felülírható a gyökércsomópont típusa és neve a jelenet importálási beállításainál."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "How to handle texture maps during import. The default and recommended value is [constant TEXTURE_MAP_MODE_REMAP_TO_STANDARD_MATERIAL], which automatically remaps from glTF's flexible texture map system to the more specific texture map slots in Godot's [StandardMaterial3D] class. Alternatively, [constant TEXTURE_MAP_MODE_DO_NOT_REMAP] can be used to preserve the original texture maps from the glTF file, which may be desirable if using the glTF file with custom shaders, but may not display correctly with Godot's built-in materials."
+msgstr "A textúratérképek kezelését szabályozza importáláskor. Az alapértelmezett és ajánlott [constant TEXTURE_MAP_MODE_REMAP_TO_STANDARD_MATERIAL] érték automatikusan a Godot [StandardMaterial3D] osztályának feladatspecifikus textúrafoglalataiba rendeli a glTF rugalmasan használható textúratérképeit. A [constant TEXTURE_MAP_MODE_DO_NOT_REMAP] megőrzi a fájl eredeti textúratérképeit. Ez egyéni árnyalóknál előnyös lehet, a Godot beépített anyagaival viszont helytelen megjelenítést eredményezhet."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "How to deal with node visibility during export. This setting does nothing if all nodes are visible. The default and recommended value is [constant VISIBILITY_MODE_INCLUDE_REQUIRED], which uses the [code]KHR_node_visibility[/code] extension."
+msgstr "A csomópontok láthatóságának kezelését szabályozza exportáláskor. A beállításnak nincs hatása, ha minden csomópont látható. Az alapértelmezett és ajánlott [constant VISIBILITY_MODE_INCLUDE_REQUIRED] érték a [code]KHR_node_visibility[/code] bővítményt használja."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Treat the Godot scene's root node as the root node of the glTF file, and mark it as the single root node via the [code]GODOT_single_root[/code] glTF extension. This will be parsed the same as [constant ROOT_NODE_MODE_KEEP_ROOT] if the implementation does not support [code]GODOT_single_root[/code]."
+msgstr "A Godot-jelenet gyökércsomópontját használja a glTF-fájl gyökércsomópontjaként, és a [code]GODOT_single_root[/code] glTF-bővítménnyel jelöli, hogy ez az egyetlen gyökércsomópont. Amelyik megvalósítás nem támogatja a [code]GODOT_single_root[/code] bővítményt, a fájlt a [constant ROOT_NODE_MODE_KEEP_ROOT] módnak megfelelően dolgozza fel."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Treat the Godot scene's root node as the root node of the glTF file, but do not mark it as anything special. An extra root node will be generated when importing into Godot. This uses only vanilla glTF features. This is equivalent to the behavior in Godot 4.1 and earlier."
+msgstr "A Godot-jelenet gyökércsomópontját használja a glTF-fájl gyökércsomópontjaként, külön megjelölés nélkül. Godotba importáláskor létrejön egy további gyökércsomópont. Ez a mód csak az alap glTF funkciókat használja, és megfelel a Godot 4.1 és korábbi verziók működésének."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Treat the Godot scene's root node as the name of the glTF scene, and add all of its children as root nodes of the glTF file. This uses only vanilla glTF features. This avoids an extra root node, but only the name of the Godot scene's root node will be preserved, as it will not be saved as a node."
+msgstr "A Godot-jelenet gyökércsomópontjának nevét adja a glTF-jelenetnek, és a gyökér összes gyermekét a glTF-fájl gyökércsomópontjaként menti. Csak az alap glTF funkciókat használja. Így nem jön létre további gyökércsomópont, az eredeti gyökércsomópontból pedig csak a név marad meg, mert maga a csomópont kimarad a fájlból."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Import the texture maps in the glTF file as they are, without trying to fit them into specific texture slots suitable for Godot's built-in materials. This may be desirable if using the glTF file with custom shaders, but may not display correctly with Godot's built-in materials. This is equivalent to the behavior in Godot 4.6 and earlier."
+msgstr "A glTF-fájl textúratérképeit változatlanul importálja, a Godot beépített anyagainak textúrafoglalataihoz való hozzárendelés nélkül. Ez egyéni árnyalókhoz hasznos lehet, a beépített anyagokkal viszont helytelen lehet a megjelenítés. Ez megfelel a Godot 4.6 és korábbi verziók működésének."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Import the texture maps in the glTF file remapped to the most suitable texture slots based on Godot's [StandardMaterial3D] class. This is the default behavior."
+msgstr "A glTF-fájl textúratérképeit a Godot [StandardMaterial3D] osztályának leginkább megfelelő textúrafoglalataiba rendeli importáláskor. Ez az alapértelmezett működés."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "If the scene contains any non-visible nodes, include them, mark them as non-visible with [code]KHR_node_visibility[/code], and require that importers respect their non-visibility. Downside: If the importer does not support [code]KHR_node_visibility[/code], the file cannot be imported."
+msgstr "Ha a jelenetben vannak rejtett csomópontok, ezeket is exportálja, és a [code]KHR_node_visibility[/code] bővítménnyel rejtettként jelöli meg. A fájl megköveteli az importálótól a láthatóság alkalmazását. A [code]KHR_node_visibility[/code] bővítményt nem támogató importáló nem tudja beolvasni a fájlt."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "If the scene contains any non-visible nodes, include them, mark them as non-visible with [code]KHR_node_visibility[/code], and do not impose any requirements on importers. Downside: If the importer does not support [code]KHR_node_visibility[/code], invisible objects will be visible."
+msgstr "Ha a jelenetben vannak rejtett csomópontok, ezeket is exportálja, és a [code]KHR_node_visibility[/code] bővítménnyel rejtettként jelöli meg. A bővítmény támogatása választható az importálónak. Ha az importáló nem támogatja a [code]KHR_node_visibility[/code] bővítményt, a rejtett objektumok láthatók lesznek."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "If the scene contains any non-visible nodes, do not include them in the export. This is the same as the behavior in Godot 4.4 and earlier. Downside: Invisible nodes will not exist in the exported file."
+msgstr "A rejtett csomópontokat kihagyja az exportálásból. Ez megfelel a Godot 4.4 és korábbi verziók működésének. A rejtett csomópontok nem kerülnek az exportált fájlba."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "If [code]true[/code], generate vertex tangents using [url=http://www.mikktspace.com/]Mikktspace[/url] if the input meshes don't have tangent data. When possible, it's recommended to let the 3D modeling software generate tangents on export instead of relying on this option. Tangents are required for correct display of normal and height maps, along with any material/shader features that require tangents.\nIf you don't need material features that require tangents, disabling this can reduce output file size and speed up importing if the source 3D file doesn't contain tangents."
+msgstr "[code]true[/code] értéknél az [url=http://www.mikktspace.com/]Mikktspace[/url] eljárással csúcsponti érintővektorokat készít, ha a bemeneti háló nem tartalmaz ilyen adatokat. Ha lehet, érdemes a 3D-modellező programban előállítani az érintővektorokat exportáláskor. Az érintővektorok szükségesek a normál- és magasságtérképek helyes megjelenítéséhez, valamint az ezekre támaszkodó anyag- és árnyalófunkciókhoz.\nHa az anyag nem igényel érintővektorokat, a beállítás kikapcsolása kisebb kimeneti fájlt és gyorsabb importálást eredményezhet, feltéve, hogy a forrásfájlban sincsenek ilyen adatok."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "Ignore meshes and materials on import. When importing a scene as an [AnimationLibrary], this flag is always enabled."
+msgstr "Importáláskor figyelmen kívül hagyja a hálókat és az anyagokat. Ha a jelenetet [AnimationLibrary] erőforrásként importálod, ez a jelző mindig be van kapcsolva."
+
+#: modules/gltf/doc_classes/GLTFDocument.xml
+msgid "If [code]true[/code], mesh compression will not be used. Consider enabling if you notice blocky artifacts in your mesh normals or UVs, or if you have meshes that are larger than a few thousand meters in each direction."
+msgstr "[code]true[/code] értéknél kikapcsolja a hálótömörítést. Hasznos lehet, ha a háló normálvektorain vagy UV-koordinátáin tömbösödés látszik, vagy ha a háló mérete bármely irányban meghalad néhány ezer métert."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "[GLTFDocument] extension class."
+msgstr "A [GLTFDocument] bővítményosztálya."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the export process. This method is run after [method _export_preflight] and before [method _export_post_convert].\nRuns when converting the data from a Godot scene node. This method can be used to process the Godot scene node data into a format that can be used by [method _export_node]."
+msgstr "Az exportálás része. Az [method _export_preflight] után, az [method _export_post_convert] előtt fut le.\nA Godot-jelenet egy csomópontjának átalakításakor hívódik meg. A csomópont adatai itt készíthetők elő az [method _export_node] metódus számára."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the export process. This method is run last, after all other parts of the export process.\nThis method can be used to modify the final JSON of the generated glTF file."
+msgstr "Az exportálás része. Az exportálás összes többi lépése után fut le.\nA létrehozott glTF-fájl végleges JSON-adatai módosíthatók vele."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the export process. This method is run after [method _convert_scene_node] and before [method _export_preserialize].\nThis method can be used to modify the converted node data structures before serialization with any additional data from the scene tree."
+msgstr "Az exportálás része. Az [method _convert_scene_node] után, az [method _export_preserialize] előtt fut le.\nSzerializálás előtt a jelenetfából származó további adatokkal módosíthatók az átalakított csomópontok adatszerkezetei."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the export process. This method is run first, before all other parts of the export process.\nThe return value is used to determine if this [GLTFDocumentExtension] instance should be used for exporting a given glTF file. If [constant OK], the export will use this [GLTFDocumentExtension] instance. If not overridden, [constant OK] is returned."
+msgstr "Az exportálás része. A többi exportálási lépés előtt fut le.\nA visszatérési érték határozza meg, hogy ezt a [GLTFDocumentExtension] példányt használja-e az adott fájl exportálása. [constant OK] esetén a rendszer használja a [GLTFDocumentExtension] példányt. Felülírás nélkül a metódus [constant OK] értéket ad vissza."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _import_pre_generate] and before [method _import_node].\nRuns when generating a Godot scene node from a GLTFNode. The returned node will be added to the scene tree. Multiple nodes can be generated in this step if they are added as a child of the returned node.\n[b]Note:[/b] The [param scene_parent] parameter may be [code]null[/code] if this is the single root node."
+msgstr "Az importálás része. Az [method _import_pre_generate] után, az [method _import_node] előtt fut le.\nA GLTFNode alapján létrehozandó Godot-jelenetcsomópont előállításakor hívódik meg. A visszaadott csomópont bekerül a jelenetfába. Több csomópont is létrehozható, ha a többiek a visszaadott csomópont gyermekei.\n[b]Megjegyzés:[/b] Egyetlen gyökércsomópont esetén a [param scene_parent] értéke [code]null[/code] lehet."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Returns the file extension to use for saving image data into, for example, [code]\".png\"[/code]. If defined, when this extension is used to handle images, and the images are saved to a separate file, the image bytes will be copied to a file with this extension. If this is set, there should be a [ResourceImporter] class able to import the file. If not defined or empty, Godot will save the image into a PNG file."
+msgstr "Visszaadja a képadatok mentéséhez használandó fájlkiterjesztést, például [code]\".png\"[/code]. Ha van megadott kiterjesztés, ez a bővítmény kezeli a képet, és a kép külön fájlba kerül, a képbájtokat ilyen kiterjesztésű fájlba másolja a rendszer. Ehhez olyan [ResourceImporter] osztályra van szükség, amely be tudja olvasni a fájlt. Üres vagy meg nem adott értéknél a Godot PNG-fájlba menti a képet."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _import_preflight] and before [method _parse_node_extensions].\nReturns an array of the glTF extensions supported by this GLTFDocumentExtension class. This is used to validate if a glTF file with required extensions can be loaded."
+msgstr "Az importálás része. Az [method _import_preflight] után, a [method _parse_node_extensions] előtt fut le.\nA GLTFDocumentExtension osztály által támogatott glTF-bővítményeket adja vissza tömbben. Ebből állapítja meg a rendszer, hogy betölthető-e egy kötelező bővítményeket megadó glTF-fájl."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _generate_scene_node] and before [method _import_post].\nThis method can be used to make modifications to each of the generated Godot scene nodes."
+msgstr "Az importálás része. Az [method _generate_scene_node] után, az [method _import_post] előtt fut le.\nAz előállított Godot-jelenetcsomópontok egyenként módosíthatók vele."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run last, after all other parts of the import process.\nThis method can be used to modify the final Godot scene generated by the import process."
+msgstr "Az importálás része. Az importálás összes többi lépése után fut le.\nAz importálással létrehozott végleges Godot-jelenet módosítható vele."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _parse_node_extensions] and before [method _import_pre_generate].\nThis method can be used to modify any of the data imported so far after parsing each node, but before generating the scene or any of its nodes."
+msgstr "Az importálás része. A [method _parse_node_extensions] után, az [method _import_pre_generate] előtt fut le.\nA csomópontok feldolgozása után módosíthatók vele az addig importált adatok, mielőtt létrejönne a jelenet vagy bármely csomópontja."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _import_post_parse] and before [method _generate_scene_node].\nThis method can be used to modify or read from any of the processed data structures, before generating the nodes and then running the final per-node import step."
+msgstr "Az importálás része. Az [method _import_post_parse] után, a [method _generate_scene_node] előtt fut le.\nA feldolgozott adatszerkezetek olvashatók vagy módosíthatók vele a csomópontok létrehozása és a csomópontonkénti utolsó importálási lépés előtt."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run first, before all other parts of the import process.\nThe return value is used to determine if this [GLTFDocumentExtension] instance should be used for importing a given glTF file. If [constant OK], the import will use this [GLTFDocumentExtension] instance. If not overridden, [constant OK] is returned."
+msgstr "Az importálás része. A többi importálási lépés előtt fut le.\nA visszatérési érték határozza meg, hogy ezt a [GLTFDocumentExtension] példányt használja-e az adott fájl importálása. [constant OK] esetén a rendszer használja a [GLTFDocumentExtension] példányt. Felülírás nélkül a metódus [constant OK] értéket ad vissza."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _parse_node_extensions] and before [method _parse_texture_json].\nRuns when parsing image data from a glTF file. The data could be sourced from a separate file, a URI, or a buffer, and then is passed as a byte array."
+msgstr "Az importálás része. A [method _parse_node_extensions] után, a [method _parse_texture_json] előtt fut le.\nA glTF-fájl képadatainak feldolgozásakor hívódik meg. A képadat külön fájlból, URI-ból vagy pufferből érkezhet, és a metódus bájttömbként kapja meg."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _get_supported_extensions] and before [method _import_post_parse].\nRuns when parsing the node extensions of a GLTFNode. This method can be used to process the extension JSON data into a format that can be used by [method _generate_scene_node]. The return value should be a member of the [enum Error] enum."
+msgstr "Az importálás része. A [method _get_supported_extensions] után, az [method _import_post_parse] előtt fut le.\nA GLTFNode csomópont bővítményeinek feldolgozásakor hívódik meg. A metódus a bővítmény JSON-adatait a [method _generate_scene_node] számára előkészítheti. Visszatérési értéke az [enum Error] egyik értéke legyen."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the import process. This method is run after [method _parse_image_data] and before [method _generate_scene_node].\nRuns when parsing the texture JSON from the glTF textures array. This can be used to set the source image index to use as the texture."
+msgstr "Az importálás része. A [method _parse_image_data] után, a [method _generate_scene_node] előtt fut le.\nA glTF-textúratömb JSON-adatainak feldolgozásakor hívódik meg. Itt állítható be a textúrához használt forráskép indexe."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the export process. This method is run after [method _get_saveable_image_formats] and before [method _serialize_texture_json].\nThis method is run when saving images separately from the glTF file. When images are embedded, [method _serialize_image_to_bytes] runs instead. Note that these methods only run when this [GLTFDocumentExtension] is selected as the image exporter."
+msgstr "Az exportálás része. A [method _get_saveable_image_formats] után, a [method _serialize_texture_json] előtt fut le.\nA glTF-fájltól külön mentett képeknél hívódik meg. Beágyazott képeknél a [method _serialize_image_to_bytes] fut le. Mindkét metódus csak akkor fut, ha ez a [GLTFDocumentExtension] a kiválasztott képexportáló."
+
+#: modules/gltf/doc_classes/GLTFDocumentExtension.xml
+msgid "Part of the export process. This method is run after [method _get_saveable_image_formats] and before [method _serialize_texture_json].\nThis method is run when embedding images in the glTF file. When images are saved separately, [method _save_image_at_path] runs instead. Note that these methods only run when this [GLTFDocumentExtension] is selected as the image exporter.\nThis method must set the image MIME type in the [param image_dict] with the [code]\"mimeType\"[/code] key. For example, for a PNG image, it would be set to [code]\"image/png\"[/code]. The return value must be a [PackedByteArray] containing the image data."
+msgstr "Az exportálás része. A [method _get_saveable_image_formats] után, a [method _serialize_texture_json] előtt fut le.\nA glTF-fájlba beágyazott képeknél hívódik meg. Külön fájlba mentett képeknél a [method _save_image_at_path] fut le. Mindkét metódus csak akkor fut, ha ez a [GLTFDocumentExtension] a kiválasztott képexportáló.\nA [param image_dict] szótár [code]\"mimeType\"[/code] kulcsánál meg kell adni a kép MIME-típusát. PNG-kép esetén például ez [code]\"image/png\"[/code]. A visszatérési érték a képadatokat tartalmazó [PackedByteArray] bájttömb legyen."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "Describes how to access a property as defined in the glTF object model."
+msgstr "Leírja, hogyan érhető el egy glTF-objektummodellben meghatározott tulajdonság."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "GLTFObjectModelProperty defines a mapping between a property in the glTF object model and a NodePath in the Godot scene tree. This can be used to animate properties in a glTF file using the [code]KHR_animation_pointer[/code] extension, or to access them through an engine-agnostic script such as a behavior graph as defined by the [code]KHR_interactivity[/code] extension.\nThe glTF property is identified by JSON pointer(s) stored in [member json_pointers], while the Godot property it maps to is defined by [member node_paths]. In most cases [member json_pointers] and [member node_paths] will each only have one item, but in some cases a single glTF JSON pointer will map to multiple Godot properties, or a single Godot property will be mapped to multiple glTF JSON pointers, or it might be a many-to-many relationship.\n[Expression] objects can be used to define conversions between the data, such as when glTF defines an angle in radians and Godot uses degrees. The [member object_model_type] property defines the type of data stored in the glTF file as defined by the object model, see [enum GLTFObjectModelType] for possible values."
+msgstr "A GLTFObjectModelProperty egy glTF-objektummodell tulajdonságát rendeli hozzá a Godot jelenetfájának NodePath útvonalához. Így a glTF-fájl tulajdonságai animálhatók a [code]KHR_animation_pointer[/code] bővítménnyel, vagy motorfüggetlen kódból, például a [code]KHR_interactivity[/code] bővítményben meghatározott viselkedésgráfból is elérhetők.\nA glTF-tulajdonságot a [member json_pointers] alatt tárolt JSON-mutatók, a hozzá rendelt Godot-tulajdonságot pedig a [member node_paths] azonosítja. A [member json_pointers] és a [member node_paths] többnyire egy-egy elemet tartalmaz. Egy glTF JSON-mutatóhoz azonban több Godot-tulajdonság is tartozhat, egy Godot-tulajdonsághoz több glTF JSON-mutató is rendelhető, és több-több kapcsolat is előfordulhat.\nAz értékek átalakítása [Expression] objektumokkal írható le. Erre például akkor van szükség, ha a glTF radiánban, a Godot pedig fokban tárol egy szöget. A [member object_model_type] a fájlban tárolt adatnak az objektummodell szerinti típusát adja meg. A lehetséges értékeket az [enum GLTFObjectModelType] sorolja fel."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "Appends a [NodePath] to [member node_paths]. This can be used by [GLTFDocumentExtension] classes to define how a glTF object model property maps to a Godot property, or multiple Godot properties. Prefer using [method append_path_to_property] for simple cases. Be sure to also call [method set_types] once (the order does not matter)."
+msgstr "Egy [NodePath] útvonalat fűz a [member node_paths] végéhez. A [GLTFDocumentExtension] osztályok így rendelhetnek egy glTF-objektummodellből származó tulajdonságot egy vagy több Godot-tulajdonsághoz. Egyszerű esetekhez az [method append_path_to_property] használható. A [method set_types] metódust is hívd meg egyszer. A hívások sorrendje tetszőleges."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "High-level wrapper over [method append_node_path] that handles the most common cases. It constructs a new [NodePath] using [param node_path] as a base and appends [param prop_name] to the subpath. Be sure to also call [method set_types] once (the order does not matter)."
+msgstr "Az [method append_node_path] metódus egyszerűbb változata a leggyakoribb esetekhez. A [param node_path] alapján új [NodePath] útvonalat hoz létre, és a [param prop_name] értéket az alútvonalhoz fűzi. A [method set_types] metódust is hívd meg egyszer. A hívások sorrendje tetszőleges."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "The GLTF accessor type associated with this property's [member object_model_type]. See [member GLTFAccessor.accessor_type] for possible values, and see [enum GLTFObjectModelType] for how the object model type maps to accessor types."
+msgstr "A [member object_model_type] tulajdonságértékhez tartozó glTF-adatleírótípus. A lehetséges értékeket a [member GLTFAccessor.accessor_type], az objektummodell és az adatleírótípusok közötti megfeleléseket pedig az [enum GLTFObjectModelType] írja le."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "Returns [code]true[/code] if [member json_pointers] is not empty. This is used during export to determine if a [GLTFObjectModelProperty] can handle converting a Godot property to a glTF object model property."
+msgstr "[code]true[/code] értéket ad vissza, ha a [member json_pointers] nem üres. Exportáláskor ebből állapítja meg a rendszer, hogy a [GLTFObjectModelProperty] képes-e Godot-tulajdonságot glTF-objektummodellbeli tulajdonsággá alakítani."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "Returns [code]true[/code] if [member node_paths] is not empty. This is used during import to determine if a [GLTFObjectModelProperty] can handle converting a glTF object model property to a Godot property."
+msgstr "[code]true[/code] értéket ad vissza, ha a [member node_paths] nem üres. Importáláskor ebből állapítja meg a rendszer, hogy a [GLTFObjectModelProperty] képes-e glTF-objektummodellbeli tulajdonságot Godot-tulajdonsággá alakítani."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "Sets the [member variant_type] and [member object_model_type] properties. This is a convenience method to set both properties at once, since they are almost always known at the same time. This method should be called once. Calling it again with the same values will have no effect."
+msgstr "Beállítja a [member variant_type] és a [member object_model_type] tulajdonságot. Ezeket többnyire egyszerre ismerjük, ezért a metódus egyetlen hívással állítja be mindkettőt. Egyszer hívd meg. Azonos értékekkel újra meghívva nincs hatása."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "If set, this [Expression] will be used to convert the property value from the glTF object model to the value expected by the Godot property. This is useful when the glTF object model uses a different unit system, or when the data needs to be transformed in some way. If [code]null[/code], the value will be copied as-is."
+msgstr "Ha be van állítva, ez az [Expression] alakítja át a glTF-objektummodellből származó értéket a Godot-tulajdonság által várt értékké. Akkor hasznos, ha a glTF más mértékegységet használ, vagy az adat átalakítást igényel. [code]null[/code] értéknél az adat változatlanul kerül át."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "The glTF object model JSON pointers used to identify the property in the glTF object model. In most cases, there will be only one item in this array, but specific cases may require multiple pointers. The items are themselves arrays which represent the JSON pointer split into its components."
+msgstr "A glTF-objektummodell tulajdonságát azonosító JSON-mutatók. A tömb többnyire egyetlen elemet tartalmaz, de egyes esetek több mutatót igényelnek. Minden elem maga is egy tömb, amely a JSON-mutató összetevőit tartalmazza."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "An array of [NodePath]s that point to a property, or multiple properties, in the Godot scene tree. On import, this will either be set by [GLTFDocument], or by a [GLTFDocumentExtension] class. For simple cases, use [method append_path_to_property] to add properties to this array.\nIn most cases [member node_paths] will only have one item, but in some cases a single glTF JSON pointer will map to multiple Godot properties. For example, a [GLTFCamera] or [GLTFLight] used on multiple glTF nodes will be represented by multiple Godot nodes."
+msgstr "A Godot jelenetfájának egy vagy több tulajdonságára mutató [NodePath] útvonalak tömbje. Importáláskor a [GLTFDocument] vagy egy [GLTFDocumentExtension] osztály állítja be. Egyszerű esetben az [method append_path_to_property] metódussal adj hozzá tulajdonságokat.\nA [member node_paths] többnyire egyetlen elemet tartalmaz, de egy glTF JSON-mutató több Godot-tulajdonsághoz is tartozhat. Ha például több glTF-csomópont ugyanazt a [GLTFCamera] vagy [GLTFLight] elemet használja, azt a Godotban több csomópont képviseli."
+
+#: modules/gltf/doc_classes/GLTFObjectModelProperty.xml
+msgid "The type of data stored in the glTF file as defined by the object model. This is a superset of the available accessor types, and determines the accessor type."
+msgstr "A glTF-fájlban tárolt adat objektummodell szerinti típusa. Az objektummodell több típust különböztet meg, mint amennyi adatleírótípus létezik. Ez az érték határozza meg az adatleírótípust."
