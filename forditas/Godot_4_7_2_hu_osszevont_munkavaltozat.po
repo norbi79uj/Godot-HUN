@@ -70966,3 +70966,203 @@ msgstr "A legkisebb egész vektor, minden komponense [code]INT32_MIN[/code]. A [
 #: doc/classes/Vector2i.xml
 msgid "Max vector, a vector with all components equal to [code]INT32_MAX[/code]. Can be used as an integer equivalent of [constant Vector2.INF]."
 msgstr "A legnagyobb egész vektor, minden komponense [code]INT32_MAX[/code]. A [constant Vector2.INF] egész megfelelőjeként használható."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the unsigned minimum angle to the given vector, in radians."
+msgstr "Radiánban adja vissza az aktuális és a megadott vektor közötti kisebb, előjel nélküli szöget."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the vector \"bounced off\" from a plane defined by the given normal [param n].\n[b]Note:[/b] [method bounce] performs the operation that most engines and frameworks call [code skip-lint]reflect()[/code]."
+msgstr "Visszaadja a [param n] normálvektorral meghatározott síkról visszaverődő vektort.\n[b]Megjegyzés:[/b] A [method bounce] azt a műveletet végzi el, amelyet a legtöbb motor és keretrendszer [code skip-lint]reflect()[/code] néven kínál."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the cross product of this vector and [param with].\nThis returns a vector perpendicular to both this and [param with], which would be the normal vector of the plane defined by the two vectors. As there are two such vectors, in opposite directions, this method returns the vector defined by a right-handed coordinate system. If the two vectors are parallel this returns an empty vector, making it useful for testing if two vectors are parallel."
+msgstr "Visszaadja az aktuális és a [param with] vektor vektoriális szorzatát.\nAz eredmény az aktuális és a [param with] vektorra is merőleges, így a két vektor által kifeszített sík normálvektora. A két lehetséges, ellentétes irány közül a jobbkezes koordinátarendszer szabálya szerint választ. Párhuzamos vektoroknál nullvektort ad vissza, így a metódus a párhuzamosság vizsgálatára is használható."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the normalized vector pointing from this vector to [param to]. This is equivalent to using [code](b - a).normalized()[/code]."
+msgstr "Az aktuális pontból a [param to] pont felé mutató normalizált térbeli vektort adja vissza. Ez egyenértékű a [code](b - a).normalized()[/code] kifejezéssel."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the [Vector3] from an octahedral-compressed form created using [method octahedron_encode] (stored as a [Vector2])."
+msgstr "Visszaadja az [method octahedron_encode] metódussal előállított, [Vector2] formában tárolt oktaéderes kódolásból visszafejtett [Vector3] vektort."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the outer product with [param with]."
+msgstr "Visszaadja az aktuális és a [param with] vektor külső szorzatát."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the result of rotating this vector around a given axis by [param angle] (in radians). The axis must be a normalized vector. See also [method @GlobalScope.deg_to_rad]."
+msgstr "A vektor megadott tengely körüli, [param angle] radiánnal elforgatott értékét adja vissza. A tengelyt egységvektorként kell megadni. Lásd még az [method @GlobalScope.deg_to_rad] függvényt."
+
+#: doc/classes/Vector3.xml
+msgid "Returns the signed angle to the given vector, in radians. The sign of the angle is positive in a counter-clockwise direction and negative in a clockwise direction when viewed from the side specified by the [param axis]."
+msgstr "Radiánban adja vissza a megadott vektorhoz viszonyított előjeles szöget. A [param axis] irányából nézve az óramutató járásával ellentétes szög pozitív, az azzal megegyező szög negatív."
+
+#: doc/classes/Vector3.xml
+msgid "Returns a new vector resulting from sliding this vector along a plane with normal [param n]. The resulting new vector is perpendicular to [param n], and is equivalent to this vector minus its projection on [param n]. See also [method project].\n[b]Note:[/b] The vector [param n] must be normalized. See also [method normalized]."
+msgstr "Új vektort ad vissza, amely a [param n] normálvektorú sík mentén halad. A kapott vektor merőleges a [param n] vektorra. Úgy is megkapható, ha az eredeti vektorból kivonjuk a [param n] irányú vetületét. Lásd még a [method project] metódust.\n[b]Megjegyzés:[/b] A [param n] vektornak normalizáltnak kell lennie. Lásd még a [method normalized] metódust."
+
+#: doc/classes/Vector3.xml
+msgid "Left unit vector. Represents the local direction of left, and the global direction of west."
+msgstr "Balra mutató egységvektor. Helyi koordinátákban a bal, globális koordinátákban a nyugati irányt jelöli."
+
+#: doc/classes/Vector3.xml
+msgid "Right unit vector. Represents the local direction of right, and the global direction of east."
+msgstr "Jobbra mutató egységvektor. Helyi koordinátákban a jobb, globális koordinátákban a keleti irányt jelöli."
+
+#: doc/classes/Vector3.xml
+msgid "Forward unit vector. Represents the local direction of forward, and the global direction of north. Keep in mind that the forward direction for lights, cameras, etc is different from 3D assets like characters, which face towards the camera by convention. Use [constant Vector3.MODEL_FRONT] and similar constants when working in 3D asset space."
+msgstr "Előre mutató egységvektor. Helyi koordinátákban az előre, globális koordinátákban az északi irányt jelöli. A fényforrások és kamerák előre iránya eltér a térbeli modellekétől, mivel például a karakterek alapértelmezésben a kamera felé néznek. A modellek koordinátarendszerében a [constant Vector3.MODEL_FRONT] és a hasonló állandók használhatók."
+
+#: doc/classes/Projection.xml
+msgid "A 4×4 matrix for 3D projective transformations."
+msgstr "4×4-es mátrix térbeli projektív transzformációkhoz."
+
+#: doc/classes/Projection.xml
+msgid "Constructs a default-initialized [Projection] identical to [constant IDENTITY].\n[b]Note:[/b] In C#, this constructs a [Projection] identical to [constant ZERO]."
+msgstr "A [constant IDENTITY] értékkel egyező alapértelmezett [Projection] mátrixot hoz létre.\n[b]Megjegyzés:[/b] C#-ban a létrehozott [Projection] érték a [constant ZERO] mátrixszal egyezik meg."
+
+#: doc/classes/Projection.xml
+msgid "Constructs a [Projection] as a copy of the given [Projection]."
+msgstr "A megadott [Projection] mátrix másolataként hoz létre új [Projection] értéket."
+
+#: doc/classes/Projection.xml
+msgid "Constructs a Projection as a copy of the given [Transform3D]."
+msgstr "A megadott [Transform3D] transzformációt másolja egy Projection mátrixba."
+
+#: doc/classes/Projection.xml
+msgid "Constructs a Projection from four [Vector4] values (matrix columns)."
+msgstr "Négy [Vector4] értékből, a mátrix oszlopaiból állít elő egy Projection mátrixot."
+
+#: doc/classes/Projection.xml
+msgid "Creates a new [Projection] for projecting positions onto a head-mounted display with the given X:Y aspect ratio, distance between eyes, display width, distance to lens, oversampling factor, and depth clipping planes.\n[param eye] creates the projection for the left eye when set to 1, or the right eye when set to 2."
+msgstr "Új [Projection] mátrixot hoz létre a fejre szerelt kijelzőre vetítéshez. A megadott X:Y képarányt, szemtávolságot, kijelzőszélességet, lencsetávolságot, túlmintavételezési tényezőt és mélységi vágósíkokat használja.\nA [param eye] 1-es értéke a bal szemhez, 2-es értéke a jobb szemhez készít vetítést."
+
+#: doc/classes/Projection.xml
+msgid "Creates a new [Projection] that projects positions in a frustum with the given clipping planes."
+msgstr "Új [Projection] mátrixot hoz létre, amely a megadott vágósíkokkal határolt csonka gúlába vetíti a pontokat."
+
+#: doc/classes/Projection.xml
+msgid "Creates a new [Projection] that projects positions into the given [Rect2]."
+msgstr "Új [Projection] mátrixot hoz létre, amely a pontokat a megadott [Rect2] téglalapba vetíti."
+
+#: doc/classes/Projection.xml
+msgid "Creates a new [Projection] that projects positions using an orthogonal projection with the given clipping planes."
+msgstr "Új [Projection] mátrixot hoz létre, amely ortografikus vetítést végez a megadott vágósíkokkal."
+
+#: doc/classes/Projection.xml
+msgid "Returns the X:Y aspect ratio of this [Projection]'s viewport."
+msgstr "Visszaadja a [Projection] nézetablakának X:Y képarányát."
+
+#: doc/classes/Projection.xml
+msgid "Returns the dimensions of the far clipping plane of the projection, divided by two."
+msgstr "Visszaadja a vetítés távoli vágósíkján mért fél szélességet és fél magasságot."
+
+#: doc/classes/Projection.xml
+msgid "Returns the horizontal field of view of the projection (in degrees)."
+msgstr "Visszaadja a vetítés vízszintes látószögét fokban."
+
+#: doc/classes/Projection.xml
+msgid "Returns the vertical field of view of the projection (in degrees) associated with the given horizontal field of view (in degrees) and aspect ratio.\n[b]Note:[/b] Unlike most methods of [Projection], [param aspect] is expected to be 1 divided by the X:Y aspect ratio."
+msgstr "A megadott vízszintes látószög és képarány alapján visszaadja a függőleges látószöget. Mindkét szög fokban értendő.\n[b]Megjegyzés:[/b] A [Projection] legtöbb metódusától eltérően a [param aspect] értékeként az X:Y képarány reciprokát kell megadni."
+
+#: doc/classes/Projection.xml
+msgid "Returns the factor by which the visible level of detail is scaled by this [Projection]."
+msgstr "Visszaadja azt a tényezőt, amellyel a [Projection] a látható részletességi szintet skálázza."
+
+#: doc/classes/Projection.xml
+msgid "Returns [param for_pixel_width] divided by the viewport's width measured in meters on the near plane, after this [Projection] is applied."
+msgstr "A [param for_pixel_width] képpontban megadott értékét elosztja a nézetablak méterben mért szélességével a közeli síkon, a [Projection] alkalmazása után."
+
+#: doc/classes/Projection.xml
+msgid "Returns the clipping plane of this [Projection] whose index is given by [param plane].\n[param plane] should be equal to one of [constant PLANE_NEAR], [constant PLANE_FAR], [constant PLANE_LEFT], [constant PLANE_TOP], [constant PLANE_RIGHT], or [constant PLANE_BOTTOM]."
+msgstr "Visszaadja a [Projection] azon vágósíkját, amelynek indexe [param plane].\nA [param plane] értéke [constant PLANE_NEAR], [constant PLANE_FAR], [constant PLANE_LEFT], [constant PLANE_TOP], [constant PLANE_RIGHT] vagy [constant PLANE_BOTTOM] legyen."
+
+#: doc/classes/Projection.xml
+msgid "Returns the dimensions of the viewport plane that this [Projection] projects positions onto, divided by two."
+msgstr "Visszaadja annak a nézetablaksíknak a fél szélességét és fél magasságát, amelyre a [Projection] a pontokat vetíti."
+
+#: doc/classes/Projection.xml
+msgid "Returns the distance for this [Projection] beyond which positions are clipped."
+msgstr "Visszaadja a [Projection] azon távolságát, amelyen túl a pontok kiesnek a vetítésből."
+
+#: doc/classes/Projection.xml
+msgid "Returns the distance for this [Projection] before which positions are clipped."
+msgstr "Visszaadja a [Projection] azon távolságát, amelynél közelebb a pontok kiesnek a vetítésből."
+
+#: doc/classes/Projection.xml
+msgid "Returns a [Projection] that performs the inverse of this [Projection]'s projective transformation."
+msgstr "Olyan [Projection] mátrixot ad vissza, amely az aktuális [Projection] projektív transzformációjának inverzét végzi el."
+
+#: doc/classes/Projection.xml
+msgid "Returns [code]true[/code] if this [Projection] performs an orthogonal projection."
+msgstr "[code]true[/code] értéket ad vissza, ha a [Projection] ortografikus vetítést végez."
+
+#: doc/classes/Projection.xml
+msgid "The projection matrix's W vector (column 3). Equivalent to array index [code]3[/code]."
+msgstr "A vetítési mátrix W vektora (3. indexű oszlop). A tömb [code]3[/code] indexén is elérhető."
+
+#: doc/classes/Projection.xml
+msgid "The projection matrix's X vector (column 0). Equivalent to array index [code]0[/code]."
+msgstr "A vetítési mátrix X vektora (0. indexű oszlop). A tömb [code]0[/code] indexén is elérhető."
+
+#: doc/classes/Projection.xml
+msgid "The projection matrix's Y vector (column 1). Equivalent to array index [code]1[/code]."
+msgstr "A vetítési mátrix Y vektora (1. indexű oszlop). A tömb [code]1[/code] indexén is elérhető."
+
+#: doc/classes/Projection.xml
+msgid "The projection matrix's Z vector (column 2). Equivalent to array index [code]2[/code]."
+msgstr "A vetítési mátrix Z vektora (2. indexű oszlop). A tömb [code]2[/code] indexén is elérhető."
+
+#: doc/classes/Projection.xml
+msgid "The index value of the projection's near clipping plane."
+msgstr "A vetítés közeli vágósíkjának indexe."
+
+#: doc/classes/Projection.xml
+msgid "The index value of the projection's far clipping plane."
+msgstr "A vetítés távoli vágósíkjának indexe."
+
+#: doc/classes/Projection.xml
+msgid "The index value of the projection's left clipping plane."
+msgstr "A vetítés bal oldali vágósíkjának indexe."
+
+#: doc/classes/Projection.xml
+msgid "The index value of the projection's top clipping plane."
+msgstr "A vetítés felső vágósíkjának indexe."
+
+#: doc/classes/Projection.xml
+msgid "The index value of the projection's right clipping plane."
+msgstr "A vetítés jobb oldali vágósíkjának indexe."
+
+#: doc/classes/Projection.xml
+msgid "The index value of the projection bottom clipping plane."
+msgstr "A vetítés alsó vágósíkjának indexe."
+
+#: doc/classes/Projection.xml
+msgid "A [Projection] with no transformation defined. When applied to other data structures, no transformation is performed."
+msgstr "Identitásmátrixot jelölő [Projection] érték. Alkalmazásakor az adatok változatlanok maradnak."
+
+#: doc/classes/Projection.xml
+msgid "A [Projection] with all values initialized to 0. When applied to other data structures, they will be zeroed."
+msgstr "Olyan [Projection] mátrix, amelynek minden eleme 0. A vele megszorzott adatok minden eleme nullává válik."
+
+#: doc/classes/Projection.xml
+msgid "Returns [code]true[/code] if the projections are not equal.\n[b]Note:[/b] Due to floating-point precision errors, this may return [code]true[/code], even if the projections are virtually equal. An [code]is_equal_approx[/code] method may be added in a future version of Godot."
+msgstr "[code]true[/code] értéket ad vissza, ha a két vetítési mátrix eltér.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt az eredmény [code]true[/code] lehet akkor is, ha a mátrixok gyakorlatilag megegyeznek. Az [code]is_equal_approx[/code] metódus a Godot egy későbbi verziójában válhat elérhetővé."
+
+#: doc/classes/Projection.xml
+msgid "Returns a [Projection] that applies the combined transformations of this [Projection] and [param right]."
+msgstr "Olyan [Projection] mátrixot ad vissza, amely az aktuális [Projection] és a [param right] egyesített transzformációját alkalmazza."
+
+#: doc/classes/Projection.xml
+msgid "Projects (multiplies) the given [Vector4] by this [Projection] matrix."
+msgstr "Ezzel a [Projection] mátrixszal megszorozva vetíti a megadott [Vector4] vektort."
+
+#: doc/classes/Projection.xml
+msgid "Returns [code]true[/code] if the projections are equal.\n[b]Note:[/b] Due to floating-point precision errors, this may return [code]false[/code], even if the projections are virtually equal. An [code]is_equal_approx[/code] method may be added in a future version of Godot."
+msgstr "[code]true[/code] értéket ad vissza, ha a két vetítési mátrix egyenlő.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt az eredmény [code]false[/code] lehet akkor is, ha a mátrixok gyakorlatilag megegyeznek. Az [code]is_equal_approx[/code] metódus a Godot egy későbbi verziójában válhat elérhetővé."
+
+#: doc/classes/Projection.xml
+msgid "Returns the column of the [Projection] with the given index.\nIndices are in the following order: x, y, z, w."
+msgstr "A [Projection] megadott indexű oszlopát adja vissza.\nAz oszlopok sorrendje x, y, z, w."
