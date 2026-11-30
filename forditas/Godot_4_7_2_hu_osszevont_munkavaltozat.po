@@ -71366,3 +71366,203 @@ msgstr "Új vektort ad vissza, amely a [param n] normálvektorú egyenes mentén
 #: doc/classes/Vector2.xml
 msgid "Compares two [Vector2] vectors by first checking if the X value of the left vector is less than the X value of the [param right] vector. If the X values are exactly equal, then it repeats this check with the Y values of the two vectors. This operator is useful for sorting vectors.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
 msgstr "Két [Vector2] vektort hasonlít össze. A bal oldali akkor kisebb a [param right] vektornál, ha kisebb az X komponense, vagy az X komponensek egyenlők és kisebb az Y komponense. Az operátor vektorok rendezésére használható.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] értékű komponensek módosíthatják az összehasonlítás szokásos viselkedését."
+
+#: doc/classes/Vector3.xml
+msgid "Inversely transforms (multiplies) the [Vector3] by the given [Basis] matrix, under the assumption that the basis is orthonormal (i.e. rotation/reflection is fine, scaling/skew is not).\n[code]vector * basis[/code] is equivalent to [code]basis.transposed() * vector[/code]. See [method Basis.transposed].\nFor transforming by inverse of a non-orthonormal basis (e.g. with scaling) [code]basis.inverse() * vector[/code] can be used instead. See [method Basis.inverse]."
+msgstr "A [Vector3] vektort a megadott [Basis] mátrix inverzével transzformálja, ha a bázis ortonormált. Forgatás és tükrözés esetén használható. Skálázáshoz és nyíráshoz az általános inverz szükséges.\nA [code]vector * basis[/code] kifejezés egyenértékű a [code]basis.transposed() * vector[/code] kifejezéssel. Lásd a [method Basis.transposed] metódust.\nNem ortonormált bázis, például skálázás esetén a [code]basis.inverse() * vector[/code] kifejezést használd. Lásd még a [method Basis.inverse] metódust."
+
+#: doc/classes/Vector3.xml
+msgid "Inversely transforms (multiplies) the [Vector3] by the given [Transform3D] transformation matrix, under the assumption that the transformation basis is orthonormal (i.e. rotation/reflection is fine, scaling/skew is not).\n[code]vector * transform[/code] is equivalent to [code]transform.inverse() * vector[/code]. See [method Transform3D.inverse].\nFor transforming by inverse of an affine transformation (e.g. with scaling) [code]transform.affine_inverse() * vector[/code] can be used instead. See [method Transform3D.affine_inverse]."
+msgstr "A [Vector3] vektort a megadott [Transform3D] mátrix inverzével transzformálja, ha a bázis ortonormált. Forgatás és tükrözés esetén használható. Skálázáshoz és nyíráshoz az affin inverz szükséges.\nA [code]vector * transform[/code] kifejezés egyenértékű a [code]transform.inverse() * vector[/code] kifejezéssel. Lásd a [method Transform3D.inverse] metódust.\nÁltalános affin transzformáció, például skálázás esetén a [code]transform.affine_inverse() * vector[/code] kifejezést használd. Lásd még a [method Transform3D.affine_inverse] metódust."
+
+#: doc/classes/float.xml
+msgid "A built-in type for floating-point numbers."
+msgstr "Beépített típus lebegőpontos számokhoz."
+
+#: doc/classes/float.xml
+msgid "Constructs a default-initialized [float] set to [code]0.0[/code]."
+msgstr "Alapértelmezett [float] értéket hoz létre, amely [code]0.0[/code]."
+
+#: doc/classes/float.xml
+msgid "Constructs a [float] as a copy of the given [float]."
+msgstr "A megadott [float] érték másolataként hoz létre új [float] értéket."
+
+#: doc/classes/float.xml
+msgid "Converts a [String] to a [float], following the same rules as [method String.to_float]."
+msgstr "[String] értékből [float] értéket készít a [method String.to_float] szabályai szerint."
+
+#: doc/classes/float.xml
+msgid "Cast a [bool] value to a floating-point value, [code]float(true)[/code] will be equal to 1.0 and [code]float(false)[/code] will be equal to 0.0."
+msgstr "[bool] értéket alakít lebegőpontos számmá. A [code]float(true)[/code] eredménye 1.0, a [code]float(false)[/code] eredménye 0.0."
+
+#: doc/classes/float.xml
+msgid "Cast an [int] value to a floating-point value, [code]float(1)[/code] will be equal to [code]1.0[/code]."
+msgstr "[int] értéket alakít lebegőpontos számmá. A [code]float(1)[/code] eredménye [code]1.0[/code]."
+
+#: doc/classes/float.xml
+msgid "Returns [code]true[/code] if two floats are different from each other.\n[b]Note:[/b] [constant @GDScript.NAN] doesn't behave the same as other numbers. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a két lebegőpontos szám különbözik.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] sajátos viselkedése miatt az operátor eredménye ilyen érték esetén eltérhet a megszokottól."
+
+#: doc/classes/float.xml
+msgid "Multiplies each component of the [Quaternion] by the given [float]. This operation is not meaningful on its own, but it can be used as a part of a larger expression."
+msgstr "Megszorozza a [Quaternion] minden komponensét a megadott [float] értékkel. A művelet önmagában nem fejez ki forgatást, de összetett kifejezés részeként használható."
+
+#: doc/classes/float.xml
+msgid "Multiplies each component of the [Vector4] by the given [float]."
+msgstr "Megszorozza a [Vector4] vektor minden komponensét a megadott [float] értékkel."
+
+#: doc/classes/float.xml
+msgid "Multiplies two [float]s."
+msgstr "Összeszoroz két [float] értéket."
+
+#: doc/classes/float.xml
+msgid "Multiplies a [float] and an [int]. The result is a [float]."
+msgstr "A [float] értéket megszorozza egy [int] értékkel. A szorzat típusa [float]."
+
+#: doc/classes/float.xml
+msgid "Adds two floats."
+msgstr "Összead két lebegőpontos számot."
+
+#: doc/classes/float.xml
+msgid "Adds a [float] and an [int]. The result is a [float]."
+msgstr "A [float] értékhez hozzáad egy [int] értéket. Az összeg típusa [float]."
+
+#: doc/classes/float.xml
+msgid "Subtracts a float from a float."
+msgstr "Lebegőpontos számból kivon egy másik lebegőpontos számot."
+
+#: doc/classes/float.xml
+msgid "Subtracts an [int] from a [float]. The result is a [float]."
+msgstr "A [float] értékből kivon egy [int] értéket. A különbség típusa [float]."
+
+#: doc/classes/float.xml
+msgid "Divides two floats."
+msgstr "Két lebegőpontos szám hányadosát számítja ki."
+
+#: doc/classes/float.xml
+msgid "Divides a [float] by an [int]. The result is a [float]."
+msgstr "A [float] értéket elosztja egy [int] értékkel. A hányados típusa [float]."
+
+#: doc/classes/float.xml
+msgid "Returns [code]true[/code] if the left float is less than the right one.\n[b]Note:[/b] [constant @GDScript.NAN] doesn't behave the same as other numbers. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali lebegőpontos szám kisebb a jobb oldalinál.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] sajátos viselkedése miatt az operátor eredménye ilyen érték esetén eltérhet a megszokottól."
+
+#: doc/classes/float.xml
+msgid "Returns [code]true[/code] if the left float is less than or equal to the right one.\n[b]Note:[/b] [constant @GDScript.NAN] doesn't behave the same as other numbers. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali lebegőpontos szám kisebb vagy egyenlő a jobb oldalival.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] sajátos viselkedése miatt az operátor eredménye ilyen érték esetén eltérhet a megszokottól."
+
+#: doc/classes/float.xml
+msgid "Returns [code]true[/code] if both floats are exactly equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method @GlobalScope.is_equal_approx] or [method @GlobalScope.is_zero_approx] instead, which are more reliable.\n[b]Note:[/b] [constant @GDScript.NAN] doesn't behave the same as other numbers. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a két lebegőpontos szám pontosan megegyezik.\n[b]Megjegyzés:[/b] Kerekítési hibák esetén az [method @GlobalScope.is_equal_approx] vagy az [method @GlobalScope.is_zero_approx] megbízhatóbb összehasonlítást tesz lehetővé.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] sajátos viselkedése miatt az operátor eredménye ilyen érték esetén eltérhet a megszokottól."
+
+#: doc/classes/float.xml
+msgid "Returns [code]true[/code] if the left float is greater than the right one.\n[b]Note:[/b] [constant @GDScript.NAN] doesn't behave the same as other numbers. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali lebegőpontos szám nagyobb a jobb oldalinál.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] sajátos viselkedése miatt az operátor eredménye ilyen érték esetén eltérhet a megszokottól."
+
+#: doc/classes/float.xml
+msgid "Returns [code]true[/code] if the left float is greater than or equal to the right one.\n[b]Note:[/b] [constant @GDScript.NAN] doesn't behave the same as other numbers. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali lebegőpontos szám nagyobb vagy egyenlő a jobb oldalival.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] sajátos viselkedése miatt az operátor eredménye ilyen érték esetén eltérhet a megszokottól."
+
+#: doc/classes/float.xml
+msgid "Returns the negative value of the [float]. If positive, turns the number negative. If negative, turns the number positive. With floats, the number zero can be either positive or negative."
+msgstr "A [float] érték ellentettjét adja vissza. A pozitív szám negatívvá, a negatív szám pozitívvá válik. A lebegőpontos nullának mindkét előjele lehetséges."
+
+#: doc/classes/int.xml
+msgid "A built-in type for integers."
+msgstr "Beépített típus egész számokhoz."
+
+#: doc/classes/int.xml
+msgid "Constructs an [int] set to [code]0[/code]."
+msgstr "[code]0[/code] értékű [int] számot hoz létre."
+
+#: doc/classes/int.xml
+msgid "Constructs an [int] as a copy of the given [int]."
+msgstr "A megadott [int] érték másolataként hoz létre új [int] értéket."
+
+#: doc/classes/int.xml
+msgid "Constructs a new [int] from a [String], following the same rules as [method String.to_int]."
+msgstr "[String] értékből új [int] értéket készít a [method String.to_int] szabályai szerint."
+
+#: doc/classes/int.xml
+msgid "Constructs a new [int] from a [bool]. [code]true[/code] is converted to [code]1[/code] and [code]false[/code] is converted to [code]0[/code]."
+msgstr "[bool] értékből új [int] értéket hoz létre. A [code]true[/code] értékből [code]1[/code], a [code]false[/code] értékből [code]0[/code] lesz."
+
+#: doc/classes/int.xml
+msgid "Constructs a new [int] from a [float]. This will truncate the [float], discarding anything after the floating point."
+msgstr "[float] értékből [int] értéket készít a [float] törtrészének elhagyásával."
+
+#: doc/classes/int.xml
+msgid "Returns [code]true[/code] if the [int]s are not equal."
+msgstr "[code]true[/code] értéket ad vissza, ha a két [int] érték különbözik."
+
+#: doc/classes/int.xml
+msgid "Multiplies each component of the [Color] by the [int]."
+msgstr "Megszorozza a [Color] szín minden komponensét az [int] értékkel."
+
+#: doc/classes/int.xml
+msgid "Multiplies each component of the [Quaternion] by the [int]. This operation is not meaningful on its own, but it can be used as a part of a larger expression."
+msgstr "Megszorozza a [Quaternion] minden komponensét az [int] értékkel. A művelet önmagában nem fejez ki forgatást, de összetett kifejezés részeként használható."
+
+#: doc/classes/int.xml
+msgid "Multiplies each component of the [Vector2i] by the [int]."
+msgstr "Megszorozza a [Vector2i] vektor minden komponensét az [int] értékkel."
+
+#: doc/classes/int.xml
+msgid "Multiplies each component of the [Vector3] by the [int]."
+msgstr "Megszorozza a [Vector3] vektor minden komponensét az [int] értékkel."
+
+#: doc/classes/int.xml
+msgid "Multiplies each component of the [Vector3i] by the [int]."
+msgstr "Megszorozza a [Vector3i] vektor minden komponensét az [int] értékkel."
+
+#: doc/classes/int.xml
+msgid "Multiplies each component of the [Vector4] by the [int]."
+msgstr "Megszorozza a [Vector4] vektor minden komponensét az [int] értékkel."
+
+#: doc/classes/int.xml
+msgid "Multiplies each component of the [Vector4i] by the [int]."
+msgstr "Megszorozza a [Vector4i] vektor minden komponensét az [int] értékkel."
+
+#: doc/classes/int.xml
+msgid "Multiplies the [float] by the [int]. The result is a [float]."
+msgstr "Az [int] értéket megszorozza a [float] értékkel. A szorzat típusa [float]."
+
+#: doc/classes/int.xml
+msgid "Multiplies the two [int]s."
+msgstr "Összeszorozza a két [int] értéket."
+
+#: doc/classes/int.xml
+msgid "Adds the [int] and the [float]. The result is a [float]."
+msgstr "Az [int] értékhez hozzáadja a [float] értéket. Az összeg típusa [float]."
+
+#: doc/classes/int.xml
+msgid "Adds the two [int]s."
+msgstr "Összeadja a két [int] értéket."
+
+#: doc/classes/int.xml
+msgid "Subtracts the [float] from the [int]. The result is a [float]."
+msgstr "Az [int] értékből kivonja a [float] értéket. A különbség típusa [float]."
+
+#: doc/classes/int.xml
+msgid "Subtracts the two [int]s."
+msgstr "Kivonja a jobb oldali [int] értéket a bal oldaliból."
+
+#: doc/classes/int.xml
+msgid "Returns [code]true[/code] if the left [int] is less than the right [int]."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali [int] kisebb a jobb oldali [int] értéknél."
+
+#: doc/classes/int.xml
+msgid "Returns [code]true[/code] if the left [int] is less than or equal to the right [int]."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali [int] kisebb a jobb oldali [int] értéknél vagy egyenlő vele."
+
+#: doc/classes/int.xml
+msgid "Returns [code]true[/code] if the two [int]s are equal."
+msgstr "[code]true[/code] értéket ad vissza, ha a két [int] érték egyenlő."
+
+#: doc/classes/int.xml
+msgid "Returns [code]true[/code] if the left [int] is greater than the right [int]."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali [int] nagyobb a jobb oldali [int] értéknél."
+
+#: doc/classes/int.xml
+msgid "Returns [code]true[/code] if the left [int] is greater than or equal to the right [int]."
+msgstr "[code]true[/code] értéket ad vissza, ha a bal oldali [int] nagyobb a jobb oldali [int] értéknél vagy egyenlő vele."
