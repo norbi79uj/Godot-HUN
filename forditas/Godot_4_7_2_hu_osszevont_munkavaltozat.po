@@ -70766,3 +70766,203 @@ msgstr "[code]true[/code] értéket ad vissza, ha a két [Basis] mátrix legalá
 #: doc/classes/Basis.xml
 msgid "Accesses each axis (column) of this basis by their index. Index [code]0[/code] is the same as [member x], index [code]1[/code] is the same as [member y], and index [code]2[/code] is the same as [member z].\n[b]Note:[/b] In C++, this operator accesses the rows of the basis matrix, [i]not[/i] the columns. For the same behavior as scripting languages, use the [code]set_column[/code] and [code]get_column[/code] methods."
 msgstr "A bázis tengelyeit, vagyis a mátrix oszlopait index alapján éri el. A [code]0[/code] a [member x], az [code]1[/code] a [member y], a [code]2[/code] pedig a [member z] tengelynek felel meg.\n[b]Megjegyzés:[/b] C++-ban ez az operátor a bázismátrix sorait éri el, az oszlopokat [i]nem[/i]. A szkriptnyelvekkel egyező működéshez a [code]set_column[/code] és [code]get_column[/code] metódust használd."
+
+#: doc/classes/Vector2.xml
+msgid "Constructs a new [Vector2] from the given [param x] and [param y]."
+msgstr "A megadott [param x] és [param y] komponensből új [Vector2] értéket hoz létre."
+
+#: doc/classes/Vector2.xml
+msgid "Returns this vector's angle with respect to the positive X axis, or [code](1, 0)[/code] vector, in radians.\nFor example, [code]Vector2.RIGHT.angle()[/code] will return zero, [code]Vector2.DOWN.angle()[/code] will return [code]PI / 2[/code] (a quarter turn, or 90 degrees), and [code]Vector2(1, -1).angle()[/code] will return [code]-PI / 4[/code] (a negative eighth turn, or -45 degrees).\nThis is equivalent to calling [method @GlobalScope.atan2] with [member y] and [member x].\n[url=https://raw.githubusercontent.com/godotengine/godot-docs/master/img/vector2_angle.png]Illustration of the returned angle.[/url]"
+msgstr "Visszaadja a vektornak a pozitív X tengellyel, vagyis a [code](1, 0)[/code] vektorral bezárt szögét radiánban.\nPéldául a [code]Vector2.RIGHT.angle()[/code] nullát, a [code]Vector2.DOWN.angle()[/code] [code]PI / 2[/code] értéket (negyed fordulat, azaz 90 fok), a [code]Vector2(1, -1).angle()[/code] pedig [code]-PI / 4[/code] értéket ad (negatív nyolcadfordulat, azaz −45 fok).\nEz egyenértékű az [method @GlobalScope.atan2] meghívásával a [member y] és a [member x] értékre.\n[url=https://raw.githubusercontent.com/godotengine/godot-docs/master/img/vector2_angle.png]Ábra a visszaadott szögről.[/url]"
+
+#: doc/classes/Vector2.xml
+msgid "Returns the signed angle to the given vector, in radians. The result ranges from [code]-PI[/code] to [code]PI[/code] (inclusive).\n[url=https://raw.githubusercontent.com/godotengine/godot-docs/master/img/vector2_angle_to.png]Illustration of the returned angle.[/url]"
+msgstr "Visszaadja a megadott vektorhoz viszonyított előjeles szöget radiánban. Az eredmény a [code]-PI[/code] és a [code]PI[/code] közötti zárt tartományba esik.\n[url=https://raw.githubusercontent.com/godotengine/godot-docs/master/img/vector2_angle_to.png]Ábra a két vektor közötti szögről.[/url]"
+
+#: doc/classes/Vector2.xml
+msgid "Returns the signed angle between the X axis and the line from this vector to point [param to], in radians. The result ranges from [code]-PI[/code] to [code]PI[/code] (inclusive).\n[code]a.angle_to_point(b)[/code] is equivalent to [code](b - a).angle()[/code]. See also [method angle].\n[url=https://raw.githubusercontent.com/godotengine/godot-docs/master/img/vector2_angle_to_point.png]Illustration of the returned angle.[/url]"
+msgstr "Radiánban adja vissza az X tengely és az ebből a pontból a [param to] pontba mutató irány közötti előjeles szöget. A [code]-PI[/code] és a [code]PI[/code] határérték is beletartozik a tartományba.\nAz [code]a.angle_to_point(b)[/code] hívás egyenértékű a [code](b - a).angle()[/code] kifejezéssel. Lásd még az [method angle] metódust.\n[url=https://raw.githubusercontent.com/godotengine/godot-docs/master/img/vector2_angle_to_point.png]Ábra a pont felé mutató irány szögéről.[/url]"
+
+#: doc/classes/Vector2.xml
+msgid "Returns this vector's aspect ratio, which is [member x] divided by [member y]."
+msgstr "Visszaadja a vektor oldalarányát, azaz a [member x] és a [member y] hányadosát."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the derivative at the given [param t] on the [url=https://en.wikipedia.org/wiki/B%C3%A9zier_curve]Bézier curve[/url] defined by this vector and the given [param control_1], [param control_2], and [param end] points."
+msgstr "Visszaadja a [param t] paraméterhez tartozó deriváltat azon az [url=https://en.wikipedia.org/wiki/B%C3%A9zier_curve]Bézier-görbén[/url], amelyet ez a vektor, a [param control_1] és a [param control_2] vezérlőpont, valamint a [param end] végpont határoz meg."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the point at the given [param t] on the [url=https://en.wikipedia.org/wiki/B%C3%A9zier_curve]Bézier curve[/url] defined by this vector and the given [param control_1], [param control_2], and [param end] points."
+msgstr "Visszaadja a [param t] paraméterhez tartozó pontot azon az [url=https://en.wikipedia.org/wiki/B%C3%A9zier_curve]Bézier-görbén[/url], amelyet ez a vektor, a [param control_1] és a [param control_2] vezérlőpont, valamint a [param end] végpont határoz meg."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with all components rounded up (towards positive infinity)."
+msgstr "Új vektort ad vissza, amelynek minden komponensét felfelé, a pozitív végtelen irányába kerekíti."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with all components clamped between the components of [param min] and [param max], by running [method @GlobalScope.clamp] on each component."
+msgstr "Új vektort ad vissza, amelynek komponenseit a [param min] és a [param max] megfelelő komponensei közé korlátozza az [method @GlobalScope.clamp] komponensenkénti alkalmazásával."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with all components clamped between [param min] and [param max], by running [method @GlobalScope.clamp] on each component."
+msgstr "Új vektort ad vissza, amelynek minden komponensét a közös [param min] és [param max] határérték közé korlátozza az [method @GlobalScope.clamp] függvénnyel."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the 2D analog of the cross product for this vector and [param with].\nThis is the signed area of the parallelogram formed by the two vectors. If the second vector is clockwise from the first vector, then the cross product is the positive area. If counter-clockwise, the cross product is the negative area. If the two vectors are parallel this returns zero, making it useful for testing if two vectors are parallel.\n[b]Note:[/b] Cross product is not defined in 2D mathematically. This method embeds the 2D vectors in the XY plane of 3D space and uses their cross product's Z component as the analog."
+msgstr "Visszaadja az aktuális és a [param with] vektor vektoriális szorzatának kétdimenziós megfelelőjét.\nAz eredmény a két vektor által kifeszített paralelogramma előjeles területe. A Godot kétdimenziós koordinátarendszerében pozitív, ha a második vektor az elsőhöz képest az óramutató járásával megegyező irányban áll, és negatív, ha azzal ellentétes irányban. Párhuzamos vektoroknál az eredmény nulla, így a metódussal a párhuzamosság is vizsgálható.\n[b]Megjegyzés:[/b] A vektoriális szorzat kétdimenziós vektorokra nincs értelmezve. A metódus a két vektort a háromdimenziós tér XY síkjába ágyazza, és a vektoriális szorzat Z komponensét használja."
+
+#: doc/classes/Vector2.xml
+msgid "Performs a cubic interpolation between this vector and [param b] using [param pre_a] and [param post_b] as handles, and returns the result at position [param weight]. [param weight] is on the range of 0.0 to 1.0, representing the amount of interpolation."
+msgstr "Köbös interpolációt végez az aktuális vektor és a [param b] között, a [param pre_a] és a [param post_b] pontot használva az ív alakításához. A [param weight] helyhez tartozó eredményt adja vissza. A [param weight] 0.0 és 1.0 közötti értéke az interpoláció mértékét adja meg."
+
+#: doc/classes/Vector2.xml
+msgid "Performs a cubic interpolation between this vector and [param b] using [param pre_a] and [param post_b] as handles, and returns the result at position [param weight]. [param weight] is on the range of 0.0 to 1.0, representing the amount of interpolation.\nIt can perform smoother interpolation than [method cubic_interpolate] by the time values."
+msgstr "Köbös interpolációt végez az aktuális vektor és a [param b] között, a [param pre_a] és a [param post_b] pontot használva az ív alakításához. A [param weight] helyhez tartozó eredményt adja vissza. A [param weight] 0.0 és 1.0 közötti értéke az előrehaladás mértékét adja meg.\nAz időértékekkel a [method cubic_interpolate] metódusnál simább átmenet érhető el."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the normalized vector pointing from this vector to [param to].\n[code]a.direction_to(b)[/code] is equivalent to [code](b - a).normalized()[/code]. See also [method normalized]."
+msgstr "Az aktuális pontból a [param to] pont felé mutató normalizált vektort adja vissza.\nAz [code]a.direction_to(b)[/code] hívás egyenértékű a [code](b - a).normalized()[/code] kifejezéssel. Lásd még a [method normalized] metódust."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the squared [url=https://en.wikipedia.org/wiki/Euclidean_distance]Euclidean distance[/url] between this vector and [param to].\nThis method runs faster than [method distance_to], so prefer it if you need to compare vectors or need the squared distance for some formula."
+msgstr "Visszaadja az aktuális és a [param to] vektor közötti [url=https://en.wikipedia.org/wiki/Euclidean_distance]euklideszi távolság[/url] négyzetét.\nGyorsabb a [method distance_to] metódusnál, ezért ezt használd, ha csak távolságokat hasonlítasz össze, vagy egy képlethez a távolság négyzete kell."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the [url=https://en.wikipedia.org/wiki/Euclidean_distance]Euclidean distance[/url] between this vector and [param to]."
+msgstr "Visszaadja az aktuális és a [param to] vektor közötti [url=https://en.wikipedia.org/wiki/Euclidean_distance]euklideszi távolságot[/url]."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the dot product of this vector and [param with]. This can be used to compare the angle between two vectors. For example, this can be used to determine whether an enemy is facing the player.\nThe dot product will be [code]0[/code] for a right angle (90 degrees), greater than 0 for angles narrower than 90 degrees and lower than 0 for angles wider than 90 degrees.\nWhen using unit (normalized) vectors, the result will always be between [code]-1.0[/code] (180 degree angle) when the vectors are facing opposite directions, and [code]1.0[/code] (0 degree angle) when the vectors are aligned.\n[b]Note:[/b] [code]a.dot(b)[/code] is equivalent to [code]b.dot(a)[/code]."
+msgstr "Visszaadja az aktuális és a [param with] vektor skaláris szorzatát. Ebből következtethetsz a két vektor által bezárt szögre, például ellenőrizheted, hogy egy ellenfél a játékos felé néz-e.\nDerékszögnél (90 fok) a skaláris szorzat [code]0[/code]. Hegyesszögnél pozitív, tompaszögnél negatív.\nEgységvektoroknál az eredmény [code]-1.0[/code] (180 fok, ellentétes irány) és [code]1.0[/code] (0 fok, azonos irány) közé esik.\n[b]Megjegyzés:[/b] Az [code]a.dot(b)[/code] és a [code]b.dot(a)[/code] egyenértékű."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with all components rounded down (towards negative infinity)."
+msgstr "Új vektort ad vissza, amelynek minden komponensét lefelé, a negatív végtelen irányába kerekíti."
+
+#: doc/classes/Vector2.xml
+msgid "Returns [code]true[/code] if this vector and [param to] are approximately equal, by running [method @GlobalScope.is_equal_approx] on each component."
+msgstr "[code]true[/code] értéket ad vissza, ha a vektor közel egyenlő a [param to] vektorral. Ehhez minden komponenspárt összehasonlít az [method @GlobalScope.is_equal_approx] függvénnyel."
+
+#: doc/classes/Vector2.xml
+msgid "Returns [code]true[/code] if this vector is finite, by calling [method @GlobalScope.is_finite] on each component."
+msgstr "[code]true[/code] értéket ad vissza, ha a vektor minden komponense véges. Ehhez komponensenként meghívja az [method @GlobalScope.is_finite] függvényt."
+
+#: doc/classes/Vector2.xml
+msgid "Returns [code]true[/code] if the vector is normalized, i.e. its length is approximately equal to 1."
+msgstr "[code]true[/code] értéket ad vissza, ha a vektor normalizált, vagyis a hossza közel 1."
+
+#: doc/classes/Vector2.xml
+msgid "Returns [code]true[/code] if this vector's values are approximately zero, by running [method @GlobalScope.is_zero_approx] on each component.\nThis method is faster than using [method is_equal_approx] with one value as a zero vector."
+msgstr "[code]true[/code] értéket ad vissza, ha a vektor minden komponense közel nulla. Ehhez komponensenként az [method @GlobalScope.is_zero_approx] függvényt hívja meg.\nGyorsabb, mint az [method is_equal_approx] metódussal nullvektorhoz hasonlítani az értéket."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the squared length (squared magnitude) of this vector.\nThis method runs faster than [method length], so prefer it if you need to compare vectors or need the squared distance for some formula."
+msgstr "Visszaadja a vektor hosszának négyzetét.\nGyorsabb a [method length] metódusnál, ezért ezt használd, ha csak vektorhosszakat hasonlítasz össze, vagy egy képlethez a hossz négyzete kell."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the result of the linear interpolation between this vector and [param to] by amount [param weight]. [param weight] is on the range of [code]0.0[/code] to [code]1.0[/code], representing the amount of interpolation."
+msgstr "Az aktuális vektor és a [param to] közötti, [param weight] súlyú lineáris interpoláció eredményét adja vissza. A [param weight] értéke [code]0.0[/code] és [code]1.0[/code] között adja meg az interpoláció mértékét."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the axis of the vector's highest value. See [code]AXIS_*[/code] constants. If all components are equal, this method returns [constant AXIS_X]."
+msgstr "Visszaadja a legnagyobb komponens tengelyindexét. Lásd az [code]AXIS_*[/code] állandókat. Ha minden komponens egyenlő, [constant AXIS_X] az eredmény."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a perpendicular vector rotated 90 degrees counter-clockwise compared to the original, with the same length."
+msgstr "Az eredeti vektorral azonos hosszúságú merőleges vektort ad vissza, amely 90 fokkal az óramutató járásával ellentétes irányba fordul."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a vector composed of the [method @GlobalScope.fposmod] of this vector's components and [param mod]."
+msgstr "Olyan vektort ad vissza, amelynek komponenseit az [method @GlobalScope.fposmod] függvény számítja ki az aktuális komponens és a [param mod] osztó alapján."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a vector composed of the [method @GlobalScope.fposmod] of this vector's components and [param modv]'s components."
+msgstr "Olyan vektort ad vissza, amelynek komponenseit az [method @GlobalScope.fposmod] függvény számítja ki az aktuális vektor és a [param modv] megfelelő komponenseiből."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the result of rotating this vector by [param angle] (in radians). See also [method @GlobalScope.deg_to_rad]."
+msgstr "A vektor [param angle] radiánnal elforgatott értékét adja vissza. Lásd még az [method @GlobalScope.deg_to_rad] függvényt."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with all components rounded to the nearest integer, with halfway cases rounded away from zero."
+msgstr "Új vektort ad vissza, amelynek komponensei a legközelebbi egészre vannak kerekítve. Félúton a nullától távolabbi egészre kerekít."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with each component set to [code]1.0[/code] if it's positive, [code]-1.0[/code] if it's negative, and [code]0.0[/code] if it's zero. The result is identical to calling [method @GlobalScope.sign] on each component."
+msgstr "Új vektort ad vissza, amelyben a pozitív komponensek értéke [code]1.0[/code], a negatívaké [code]-1.0[/code], a nulláké pedig [code]0.0[/code]. Az eredmény megegyezik az [method @GlobalScope.sign] komponensenkénti alkalmazásával."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with each component snapped to the nearest multiple of the corresponding component in [param step]. This can also be used to round the components to an arbitrary number of decimals."
+msgstr "Új vektort ad vissza, amelynek minden komponensét a [param step] megfelelő komponensének legközelebbi többszörösére kerekíti. A metódussal a komponensek tetszőleges számú tizedesjegyre kerekíthetők."
+
+#: doc/classes/Vector2.xml
+msgid "Returns a new vector with each component snapped to the nearest multiple of [param step]. This can also be used to round the components to an arbitrary number of decimals."
+msgstr "Új vektort ad vissza, amelynek minden komponensét a [param step] legközelebbi többszörösére kerekíti. A metódussal minden komponens azonos számú tizedesjegyre kerekíthető."
+
+#: doc/classes/Vector2.xml
+msgid "Zero vector, a vector with all components set to [code]0[/code]."
+msgstr "Nullvektor, minden komponense [code]0[/code]."
+
+#: doc/classes/Vector2.xml
+msgid "One vector, a vector with all components set to [code]1[/code]."
+msgstr "Csupa egyesből álló vektor, minden komponense [code]1[/code]."
+
+#: doc/classes/Vector2.xml
+msgid "Infinity vector, a vector with all components set to [constant @GDScript.INF]."
+msgstr "Végtelen komponensű vektor, minden komponense [constant @GDScript.INF]."
+
+#: doc/classes/Vector2.xml
+msgid "Left unit vector. Represents the direction of left."
+msgstr "A balra mutató egységvektor."
+
+#: doc/classes/Vector2.xml
+msgid "Right unit vector. Represents the direction of right."
+msgstr "A jobbra mutató egységvektor."
+
+#: doc/classes/Vector2.xml
+msgid "Up unit vector. Y is down in 2D, so this vector points -Y."
+msgstr "Felfelé mutató egységvektor. Két dimenzióban a pozitív Y lefelé mutat, ezért a vektor iránya −Y."
+
+#: doc/classes/Vector2.xml
+msgid "Down unit vector. Y is down in 2D, so this vector points +Y."
+msgstr "Lefelé mutató egységvektor. Két dimenzióban ez a pozitív Y irány."
+
+#: doc/classes/Vector2.xml
+msgid "Returns [code]true[/code] if the vectors are not equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a két vektor eltér.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt megbízhatóbb lehet az [method is_equal_approx] metódus használata.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] komponensű vektorok eltérően viselkednek, így ilyen komponenseknél az operátor eredménye pontatlan lehet."
+
+#: doc/classes/Vector2.xml
+msgid "Returns [code]true[/code] if the vectors are exactly equal.\n[b]Note:[/b] Due to floating-point precision errors, consider using [method is_equal_approx] instead, which is more reliable.\n[b]Note:[/b] Vectors with [constant @GDScript.NAN] elements don't behave the same as other vectors. Therefore, the results from this operator may not be accurate if NaNs are included."
+msgstr "[code]true[/code] értéket ad vissza, ha a két vektor pontosan megegyezik.\n[b]Megjegyzés:[/b] A lebegőpontos kerekítési hibák miatt megbízhatóbb lehet az [method is_equal_approx] metódus használata.\n[b]Megjegyzés:[/b] A [constant @GDScript.NAN] komponensű vektorok eltérően viselkednek, így ilyen komponenseknél az operátor eredménye pontatlan lehet."
+
+#: doc/classes/Vector2.xml
+msgid "Access vector components using their [param index]. [code]v[0][/code] is equivalent to [code]v.x[/code], and [code]v[1][/code] is equivalent to [code]v.y[/code]."
+msgstr "A vektor komponenseit a [param index] alapján éri el. A [code]v[0][/code] a [code]v.x[/code] értéknek, a [code]v[1][/code] pedig a [code]v.y[/code] értéknek felel meg."
+
+#: doc/classes/Vector2.xml
+msgid "Returns the negative value of the [Vector2]. This is the same as writing [code]Vector2(-v.x, -v.y)[/code]. This operation flips the direction of the vector while keeping the same magnitude. With floats, the number zero can be either positive or negative."
+msgstr "A [Vector2] vektor ellentettjét adja vissza, azaz [code]Vector2(-v.x, -v.y)[/code]. A vektor iránya megfordul, a hossza megmarad. A lebegőpontos nullának pozitív és negatív előjele is lehet."
+
+#: doc/classes/Vector2i.xml
+msgid "A 2D vector using integer coordinates."
+msgstr "Kétdimenziós vektor egész koordinátákkal."
+
+#: doc/classes/Vector2i.xml
+msgid "Constructs a new [Vector2i] from the given [Vector2] by truncating components' fractional parts (rounding towards zero). For a different behavior consider passing the result of [method Vector2.ceil], [method Vector2.floor] or [method Vector2.round] to this constructor instead."
+msgstr "A megadott [Vector2] értékből új [Vector2i] vektort hoz létre a komponensek törtrészének elhagyásával, vagyis nulla felé kerekítve. Más kerekítéshez a [method Vector2.ceil], a [method Vector2.floor] vagy a [method Vector2.round] eredményét add át a konstruktornak."
+
+#: doc/classes/Vector2i.xml
+msgid "Constructs a new [Vector2i] from the given [param x] and [param y]."
+msgstr "A megadott egész [param x] és [param y] komponensből új [Vector2i] értéket hoz létre."
+
+#: doc/classes/Vector2i.xml
+msgid "Returns a new vector with each component set to [code]1[/code] if it's positive, [code]-1[/code] if it's negative, and [code]0[/code] if it's zero. The result is identical to calling [method @GlobalScope.sign] on each component."
+msgstr "Új egész vektort ad vissza, amelyben a pozitív komponensek értéke [code]1[/code], a negatívaké [code]-1[/code], a nulláké pedig [code]0[/code]. Ez egyenértékű az [method @GlobalScope.sign] komponensenkénti alkalmazásával."
+
+#: doc/classes/Vector2i.xml
+msgid "Min vector, a vector with all components equal to [code]INT32_MIN[/code]. Can be used as a negative integer equivalent of [constant Vector2.INF]."
+msgstr "A legkisebb egész vektor, minden komponense [code]INT32_MIN[/code]. A [constant Vector2.INF] negatív egész megfelelőjeként használható."
+
+#: doc/classes/Vector2i.xml
+msgid "Max vector, a vector with all components equal to [code]INT32_MAX[/code]. Can be used as an integer equivalent of [constant Vector2.INF]."
+msgstr "A legnagyobb egész vektor, minden komponense [code]INT32_MAX[/code]. A [constant Vector2.INF] egész megfelelőjeként használható."
