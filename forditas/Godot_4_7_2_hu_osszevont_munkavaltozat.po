@@ -72966,3 +72966,203 @@ msgstr "[code]true[/code] értéket ad vissza, ha a fájl éppen meg van nyitva.
 #: doc/classes/FileAccess.xml
 msgid "Creates a new [FileAccess] object and opens the file for writing or reading, depending on the flags.\nReturns [code]null[/code] if opening the file failed. You can use [method get_open_error] to check the error that occurred."
 msgstr "Létrehoz egy [FileAccess] objektumot, és a megadott jelzőktől függően megnyitja a fájlt írásra vagy olvasásra.\nHa a megnyitás sikertelen, [code]null[/code] értéket ad vissza. A hibát a [method get_open_error] metódussal kérdezheted le."
+
+#: doc/classes/FileAccess.xml
+msgid "Resizes the file to a specified length. The file must be open in a mode that permits writing. If the file is extended, NUL characters are appended. If the file is truncated, all data from the end file to the original length of the file is lost."
+msgstr "A megadott hosszúságúra állítja a fájl méretét. A fájlt írást engedélyező módban kell megnyitni. Bővítéskor NUL-karakterek kerülnek a fájl végére. Csonkításkor elveszik minden adat az új fájlvég és az eredeti fájlvég között."
+
+#: doc/classes/FileAccess.xml
+msgid "Sets the file cursor to the specified position in bytes, from the beginning of the file. This changes the value returned by [method get_position]."
+msgstr "A fájlpozíciót a fájl elejétől bájtokban megadott helyre állítja. Ez módosítja a [method get_position] által visszaadott értéket."
+
+#: doc/classes/FileAccess.xml
+msgid "Sets the file cursor to the specified position in bytes, from the end of the file. This changes the value returned by [method get_position].\n[b]Note:[/b] This is an offset, so you should use negative numbers otherwise the file cursor will move past the end of the file."
+msgstr "A fájlpozíciót a fájl végétől bájtokban megadott helyre állítja. Ez módosítja a [method get_position] által visszaadott értéket.\n[b]Megjegyzés:[/b] Ez egy eltolás. A fájl végéhez képest visszafelé negatív értékkel léphetsz, a pozitív érték pedig a fájl vége utánra állítja a pozíciót."
+
+#: doc/classes/FileAccess.xml
+msgid "Sets file [b]hidden[/b] attribute.\n[b]Note:[/b] This method is implemented on iOS, BSD, macOS, and Windows."
+msgstr "Beállítja a fájl [b]rejtett[/b] attribútumát.\n[b]Megjegyzés:[/b] A metódus iOS-en, BSD-n, macOS-en és Windowson érhető el."
+
+#: doc/classes/FileAccess.xml
+msgid "Sets file [b]read only[/b] attribute.\n[b]Note:[/b] This method is implemented on iOS, BSD, macOS, and Windows."
+msgstr "Beállítja a fájl [b]írásvédett[/b] attribútumát.\n[b]Megjegyzés:[/b] A metódus iOS-en, BSD-n, macOS-en és Windowson érhető el."
+
+#: doc/classes/FileAccess.xml
+msgid "Sets file UNIX permissions.\n[b]Note:[/b] This method is implemented on iOS, Linux/BSD, and macOS."
+msgstr "Beállítja a fájl UNIX-jogosultságait.\n[b]Megjegyzés:[/b] A metódus iOS-en, Linuxon, BSD-n és macOS-en érhető el."
+
+#: doc/classes/FileAccess.xml
+msgid "Stores the given array of bytes in the file. This advances the file cursor by the number of bytes written. Returns [code]true[/code] if the operation is successful.\n[b]Note:[/b] If an error occurs, the resulting value of the file position indicator is indeterminate."
+msgstr "A megadott bájttömböt a fájlba írja. A fájlpozíció a kiírt bájtok számával lép előre. Sikeres íráskor [code]true[/code] értéket ad vissza.\n[b]Megjegyzés:[/b] Hiba esetén a fájlpozíció értéke nem meghatározott."
+
+#: doc/classes/FileAccess.xml
+msgid "Stores a floating-point number as 64 bits in the file. This advances the file cursor by 8 bytes. Returns [code]true[/code] if the operation is successful.\n[b]Note:[/b] If an error occurs, the resulting value of the file position indicator is indeterminate."
+msgstr "64 bites lebegőpontos számot ír a fájlba. A fájlpozíció 8 bájttal lép előre. Sikeres íráskor [code]true[/code] értéket ad vissza.\n[b]Megjegyzés:[/b] Hiba esetén a fájlpozíció értéke nem meghatározott."
+
+#: doc/classes/FileAccess.xml
+msgid "Stores a floating-point number as 32 bits in the file. This advances the file cursor by 4 bytes. Returns [code]true[/code] if the operation is successful.\n[b]Note:[/b] If an error occurs, the resulting value of the file position indicator is indeterminate."
+msgstr "32 bites lebegőpontos számot ír a fájlba. A fájlpozíció 4 bájttal lép előre. Sikeres íráskor [code]true[/code] értéket ad vissza.\n[b]Megjegyzés:[/b] Hiba esetén a fájlpozíció értéke nem meghatározott."
+
+#: doc/classes/FileAccess.xml
+msgid "Stores a half-precision floating-point number as 16 bits in the file. This advances the file cursor by 2 bytes. Returns [code]true[/code] if the operation is successful.\n[b]Note:[/b] If an error occurs, the resulting value of the file position indicator is indeterminate."
+msgstr "16 bites, félpontosságú lebegőpontos számot ír a fájlba. A fájlpozíció 2 bájttal lép előre. Sikeres íráskor [code]true[/code] értéket ad vissza.\n[b]Megjegyzés:[/b] Hiba esetén a fájlpozíció értéke nem meghatározott."
+
+#: doc/classes/ResourceUID.xml
+msgid "A singleton that manages the unique identifiers of all resources within a project."
+msgstr "Egypéldányos objektum, amely a projekt erőforrásainak egyedi azonosítóit kezeli."
+
+#: doc/classes/ResourceUID.xml
+msgid "Resource UIDs (Unique IDentifiers) allow the engine to keep references between resources intact, even if files are renamed or moved. They can be accessed with [code]uid://[/code].\n[ResourceUID] keeps track of all registered resource UIDs in a project, generates new UIDs, and converts between their string and integer representations."
+msgstr "Az erőforrások egyedi azonosítói, azaz UID-jai segítenek megőrizni az erőforrások közötti hivatkozásokat a fájlok átnevezése vagy áthelyezése után is. Az erőforrásokra [code]uid://[/code] előtaggal lehet hivatkozni.\nA [ResourceUID] nyilvántartja a projektben bejegyzett erőforrás-azonosítókat, új UID-kat hoz létre, és átalakítja őket a szöveges és az egész számként tárolt alakjuk között."
+
+#: doc/classes/ResourceUID.xml
+msgid "Adds a new UID value which is mapped to the given resource path.\nFails with an error if the UID already exists, so be sure to check [method has_id] beforehand, or use [method set_id] instead."
+msgstr "Új UID-t jegyez be, és hozzárendeli a megadott erőforrás-útvonalat.\nHa az UID már létezik, hibát jelez. Előzetesen ellenőrizd a [method has_id] metódussal, vagy használd a [method set_id] metódust."
+
+#: doc/classes/ResourceUID.xml
+msgid "Generates a random resource UID which is guaranteed to be unique within the list of currently loaded UIDs.\nIn order for this UID to be registered, you must call [method add_id] or [method set_id]."
+msgstr "Véletlenszerű erőforrás-azonosítót hoz létre, amely garantáltan egyedi a jelenleg betöltött UID-k között.\nA létrehozott UID-t a [method add_id] vagy a [method set_id] metódussal kell bejegyezni."
+
+#: doc/classes/ResourceUID.xml
+msgid "Returns a path, converting [param path_or_uid] if necessary. Fails and returns an empty string if an invalid UID is provided."
+msgstr "A megadott útvonalat adja vissza. Ha a [param path_or_uid] erőforrás-azonosító, előbb útvonallá alakítja. Érvénytelen UID esetén hibát jelez és üres karakterláncot ad vissza."
+
+#: doc/classes/ResourceUID.xml
+msgid "Returns the path that the given UID value refers to.\nFails with an error if the UID does not exist, so be sure to check [method has_id] beforehand."
+msgstr "Visszaadja a megadott UID-hoz tartozó útvonalat.\nHa az UID nem létezik, hibát jelez. Előzetesen ellenőrizd a [method has_id] metódussal."
+
+#: doc/classes/ResourceUID.xml
+msgid "Returns whether the given UID value is known to the cache."
+msgstr "Megadja, hogy az UID szerepel-e a gyorsítótárban."
+
+#: doc/classes/ResourceUID.xml
+msgid "Converts the given UID to a [code]uid://[/code] string value."
+msgstr "A megadott UID-t [code]uid://[/code] előtagú karakterlánccá alakítja."
+
+#: doc/classes/ResourceUID.xml
+msgid "Converts the provided resource [param path] to a UID. Returns the unchanged path if it has no associated UID."
+msgstr "A megadott [param path] erőforrás-útvonalat UID-vá alakítja. Ha nincs hozzá tartozó UID, változatlanul adja vissza az útvonalat."
+
+#: doc/classes/ResourceUID.xml
+msgid "Removes a loaded UID value from the cache.\nFails with an error if the UID does not exist, so be sure to check [method has_id] beforehand."
+msgstr "Eltávolít egy betöltött UID-t a gyorsítótárból.\nHa az UID nem létezik, hibát jelez. Előzetesen ellenőrizd a [method has_id] metódussal."
+
+#: doc/classes/ResourceUID.xml
+msgid "Updates the resource path of an existing UID.\nFails with an error if the UID does not exist, so be sure to check [method has_id] beforehand, or use [method add_id] instead."
+msgstr "Módosítja a létező UID-hoz tartozó erőforrás-útvonalat.\nHa az UID nem létezik, hibát jelez. Előzetesen ellenőrizd a [method has_id] metódussal, vagy használd a [method add_id] metódust."
+
+#: doc/classes/ResourceUID.xml
+msgid "Extracts the UID value from the given [code]uid://[/code] string."
+msgstr "Kiolvassa az UID értékét a megadott [code]uid://[/code] előtagú karakterláncból."
+
+#: doc/classes/ResourceUID.xml
+msgid "Converts the provided [param uid] to a path. Prints an error if the UID is invalid."
+msgstr "A megadott [param uid] azonosítót útvonallá alakítja. Érvénytelen UID esetén hibaüzenetet ír ki."
+
+#: doc/classes/ResourceUID.xml
+msgid "The value to use for an invalid UID, for example if the resource could not be loaded.\nIts text representation is [code]uid://<invalid>[/code]."
+msgstr "Az érvénytelen UID-t jelölő érték, például ha az erőforrás betöltése sikertelen.\nSzöveges alakja [code]uid://<invalid>[/code]."
+
+#: doc/classes/PCKPacker.xml
+msgid "Creates packages that can be loaded into a running project."
+msgstr "Futó projektbe betölthető csomagokat hoz létre."
+
+#: doc/classes/PCKPacker.xml
+msgid "Adds the [param source_path] file to the current PCK package at the [param target_path] internal path. The [code]res://[/code] prefix for [param target_path] is optional and stripped internally. File content is immediately written to the PCK."
+msgstr "A [param source_path] forrásfájlt hozzáadja az aktuális PCK-csomaghoz a [param target_path] belső útvonalon. A [param target_path] elejéről elhagyható a [code]res://[/code] előtag. Ha meg van adva, a metódus eltávolítja. A fájl tartalmát azonnal a PCK-ba írja."
+
+#: doc/classes/PCKPacker.xml
+msgid "Adds the [param data] to the current PCK package at the [param target_path] internal path. The [code]res://[/code] prefix for [param target_path] is optional and stripped internally. File content is immediately written to the PCK."
+msgstr "A [param data] adatot hozzáadja az aktuális PCK-csomaghoz a [param target_path] belső útvonalon. A [param target_path] elejéről elhagyható a [code]res://[/code] előtag. Ha meg van adva, a metódus eltávolítja. Az adatot azonnal a PCK-ba írja."
+
+#: doc/classes/PCKPacker.xml
+msgid "Registers a file removal of the [param target_path] internal path to the PCK. This is mainly used for patches. If the file at this path has been loaded from a previous PCK, it will be removed. The [code]res://[/code] prefix for [param target_path] is optional and stripped internally."
+msgstr "Törlésre jelöli a PCK-csomagban a [param target_path] belső útvonalat. Ez főleg javítócsomagoknál hasznos. Ha egy korábbi PCK már betöltött erre az útvonalra egy fájlt, a fájlt eltávolítja. A [param target_path] elejéről elhagyható a [code]res://[/code] előtag. Ha meg van adva, a metódus eltávolítja."
+
+#: doc/classes/PCKPacker.xml
+msgid "Writes the file directory and closes the PCK. If [param verbose] is [code]true[/code], a list of files added will be printed to the console for easier debugging.\n[b]Note:[/b] [PCKPacker] will automatically flush when it's freed, which happens when it goes out of scope or when it gets assigned with [code]null[/code]. In C# the reference must be disposed after use, either with the [code]using[/code] statement or by calling the [code]Dispose[/code] method directly."
+msgstr "Kiírja a csomag fájljegyzékét, és lezárja a PCK-fájlt. Ha a [param verbose] értéke [code]true[/code], hibakereséshez a konzolra is kiírja a hozzáadott fájlok listáját.\n[b]Megjegyzés:[/b] A [PCKPacker] a felszabadításakor magától elvégzi ezt a műveletet, például ha kikerül a hatókörből, vagy [code]null[/code] értéket rendelsz a változóhoz. C#-ban használat után a [code]using[/code] utasítással vagy a [code]Dispose[/code] metódus közvetlen meghívásával szabadítsd fel az objektumot."
+
+#: doc/classes/PCKPacker.xml
+msgid "Creates a new PCK file at the file path [param pck_path]. The [code].pck[/code] file extension isn't added automatically, so it should be part of [param pck_path] (even though it's not required)."
+msgstr "Új PCK-fájlt hoz létre a [param pck_path] útvonalon. A [code].pck[/code] kiterjesztést nem fűzi hozzá automatikusan. Érdemes feltüntetni a [param pck_path] útvonalban, bár nem kötelező."
+
+#: modules/zip/doc_classes/ZIPReader.xml
+msgid "Allows reading the content of a ZIP file."
+msgstr "ZIP-fájl tartalmának olvasására szolgál."
+
+#: modules/zip/doc_classes/ZIPReader.xml
+msgid "Closes the underlying resources used by this instance."
+msgstr "Lezárja a megnyitott archívumot, és felszabadítja a példány által használt erőforrásokat."
+
+#: modules/zip/doc_classes/ZIPReader.xml
+msgid "Returns [code]true[/code] if the file exists in the loaded zip archive.\nMust be called after [method open]."
+msgstr "[code]true[/code] értéket ad vissza, ha a fájl megtalálható a betöltött ZIP-archívumban.\nCsak az [method open] után hívható."
+
+#: modules/zip/doc_classes/ZIPReader.xml
+msgid "Returns the list of names of all files in the loaded archive.\nMust be called after [method open]."
+msgstr "Felsorolja a megnyitott archívumban található összes fájl nevét.\nCsak az [method open] után hívható."
+
+#: modules/zip/doc_classes/ZIPReader.xml
+msgid "Opens the zip archive at the given [param path] and reads its file index."
+msgstr "Megnyitja a ZIP-archívumot a megadott [param path] útvonalon, és beolvassa a fájljegyzékét."
+
+#: modules/zip/doc_classes/ZIPReader.xml
+msgid "Loads the whole content of a file in the loaded zip archive into memory and returns it.\nMust be called after [method open]."
+msgstr "A megnyitott ZIP-archívum egyik fájljának teljes tartalmát beolvassa a memóriába, és visszaadja.\nCsak az [method open] után hívható."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Allows the creation of ZIP files."
+msgstr "ZIP-fájlok létrehozására szolgál."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Adds directory to the archive. If [param modified_time] is set to [code]0[/code], current system time is used.\n[b]Note:[/b] Directories are automatically created when [method start_file] is called, use this function before adding files to create directories with custom permissions and modification time."
+msgstr "Könyvtárat ad hozzá az archívumhoz. Ha a [param modified_time] értéke [code]0[/code], a rendszer aktuális idejét használja.\n[b]Megjegyzés:[/b] A [method start_file] automatikusan létrehozza a szükséges könyvtárakat. Ha egyéni jogosultságokat és módosítási időt szeretnél megadni, a fájlok hozzáadása előtt hívd meg ezt a metódust."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Stops writing to a file within the archive.\nIt will fail if there is no open file."
+msgstr "Befejezi a fájl írását az archívumban.\nHa nincs megnyitott fájl, a művelet sikertelen."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Opens a zip file for writing at the given path using the specified write mode.\nThis must be called before everything else."
+msgstr "Megnyit egy ZIP-fájlt írásra a megadott útvonalon és a kiválasztott írási módban.\nEzt hívd meg az archívumon végzett többi művelet előtt."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Starts writing to a file within the archive. Only one file can be written at the same time. If [param modified_time] is set to [code]0[/code], current system time is used.\nMust be called after [method open]."
+msgstr "Megkezdi egy fájl írását az archívumban. Egyszerre csak egy fájl írható. Ha a [param modified_time] értéke [code]0[/code], a rendszer aktuális idejét használja.\nCsak az [method open] után hívható."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Write the given [param data] to the file.\nNeeds to be called after [method start_file]."
+msgstr "A megadott [param data] adatot a fájlba írja.\nCsak a [method start_file] után hívható."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "The compression level used when [method start_file] is called. Use [enum ZIPPacker.CompressionLevel] as a reference."
+msgstr "A [method start_file] meghívásakor használt tömörítési szint. A választható értékekhez lásd az [enum ZIPPacker.CompressionLevel] felsorolást."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Create a new zip archive at the given path."
+msgstr "Új ZIP-archívumot hoz létre a megadott útvonalon."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Append a new zip archive to the end of the already existing file at the given path."
+msgstr "A megadott útvonalon lévő fájl végéhez új ZIP-archívumot fűz."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Add new files to the existing zip archive at the given path."
+msgstr "Új fájlokat ad hozzá a megadott útvonalon lévő ZIP-archívumhoz."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Start a file with the default Deflate compression level ([code]6[/code]). This is a good compromise between speed and file size."
+msgstr "Az alapértelmezett Deflate-tömörítési szinttel ([code]6[/code]) kezdi a fájl írását. Ez jó egyensúlyt ad a tömörítés sebessége és a fájl mérete között."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Start a file with no compression. This is also known as the \"Store\" compression mode and is the fastest method of packing files inside a ZIP archive. Consider using this mode for files that are already compressed (such as JPEG, PNG, MP3, or Ogg Vorbis files)."
+msgstr "Tömörítés nélkül kezdi a fájl írását. Ezt Store módnak is nevezik, és így lehet a leggyorsabban fájlokat elhelyezni a ZIP-archívumban. Már tömörített fájlokhoz, például JPEG-, PNG-, MP3- vagy Ogg Vorbis-fájlokhoz érdemes ezt a módot használni."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Start a file with the fastest Deflate compression level ([code]1[/code]). This is fast to compress, but results in larger file sizes than [constant COMPRESSION_DEFAULT]. Decompression speed is generally unaffected by the chosen compression level."
+msgstr "A leggyorsabb Deflate-tömörítési szinttel ([code]1[/code]) kezdi a fájl írását. A tömörítés gyors, de a fájl nagyobb lesz, mint a [constant COMPRESSION_DEFAULT] beállítással. A kibontás sebességét a választott tömörítési szint általában nem befolyásolja."
+
+#: modules/zip/doc_classes/ZIPPacker.xml
+msgid "Start a file with the best Deflate compression level ([code]9[/code]). This is slow to compress, but results in smaller file sizes than [constant COMPRESSION_DEFAULT]. Decompression speed is generally unaffected by the chosen compression level."
+msgstr "A legerősebb Deflate-tömörítési szinttel ([code]9[/code]) kezdi a fájl írását. A tömörítés lassabb, de a fájl kisebb lesz, mint a [constant COMPRESSION_DEFAULT] beállítással. A kibontás sebességét a választott tömörítési szint általában nem befolyásolja."
