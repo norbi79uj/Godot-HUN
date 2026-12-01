@@ -72766,3 +72766,203 @@ msgstr "Visszaadja a bővítmény prioritását a felismert fájlkiterjesztéshe
 #: doc/classes/EditorImportPlugin.xml
 msgid "Gets the list of file extensions to associate with this loader (case-insensitive). e.g. [code][\"obj\"][/code]."
 msgstr "Visszaadja az importálóhoz társított fájlkiterjesztések listáját, például [code][\"obj\"][/code]. Az egyezésnél a kis- és nagybetűk között nincs különbség."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "Imports a WAV audio file for playback."
+msgstr "WAV-hangfájlt importál lejátszáshoz."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "The compression mode to use on import.\n- [b]PCM (Uncompressed):[/b] Imports audio data without any form of compression, preserving the highest possible quality. It has the lowest CPU cost, but the highest memory usage.\n- [b]IMA ADPCM:[/b] Applies fast, lossy compression during import, noticeably decreasing the quality, but with low CPU cost and memory usage. Does not support seeking and only Forward loop mode is supported.\n- [b][url=https://qoaformat.org/]Quite OK Audio[/url]:[/b] Also applies lossy compression on import, having a slightly higher CPU cost compared to IMA ADPCM, but much higher quality and the lowest memory usage."
+msgstr "Az importáláskor használt tömörítés módja.\n- [b]PCM (Uncompressed):[/b] Tömörítés nélkül importálja a hangadatokat, így ez adja a legjobb elérhető hangminőséget. Ez terheli legkevésbé a processzort, de ez igényli a legtöbb memóriát.\n- [b]IMA ADPCM:[/b] Gyors, veszteséges tömörítést alkalmaz importáláskor. A minőség észrevehetően romlik, a processzorterhelés és a memóriaigény viszont alacsony. A lejátszási pozíció nem állítható át, és az ismétlési módok közül csak a Forward támogatott.\n- [b][url=https://qoaformat.org/]Quite OK Audio[/url]:[/b] Szintén veszteséges tömörítést alkalmaz. Az IMA ADPCM-nél valamivel jobban terheli a processzort, de jóval jobb minőséget ad, és ez használja a legkevesebb memóriát."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "The begin loop point to use when [member edit/loop_mode] is [b]Forward[/b], [b]Ping-Pong[/b], or [b]Backward[/b]. This is set in samples after the beginning of the audio file."
+msgstr "Az ismétlődő szakasz kezdőpontja, ha az [member edit/loop_mode] értéke [b]Forward[/b], [b]Ping-Pong[/b] vagy [b]Backward[/b]. A hangfájl elejétől számított minták számában adható meg."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "The end loop point to use when [member edit/loop_mode] is [b]Forward[/b], [b]Ping-Pong[/b], or [b]Backward[/b]. This is set in samples after the beginning of the audio file. A value of [code]-1[/code] uses the end of the audio file as the end loop point."
+msgstr "Az ismétlődő szakasz végpontja, ha az [member edit/loop_mode] értéke [b]Forward[/b], [b]Ping-Pong[/b] vagy [b]Backward[/b]. A hangfájl elejétől számított minták számában adható meg. A [code]-1[/code] érték a hangfájl végét jelöli ki végpontként."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "Controls how audio should loop.\n- [b]Detect From WAV:[/b] Uses loop information from the WAV metadata.\n- [b]Disabled:[/b] Don't loop audio, even if the metadata indicates the file playback should loop.\n- [b]Forward:[/b] Standard audio looping. Plays the audio forward from the beginning to [member edit/loop_end], then returns to [member edit/loop_begin] and repeats.\n- [b]Ping-Pong:[/b] Plays the audio forward until [member edit/loop_end], then backwards to [member edit/loop_begin], repeating this cycle.\n- [b]Backward:[/b] Plays the audio backwards from [member edit/loop_end] to [member edit/loop_begin], then repeats.\n[b]Note:[/b] In [AudioStreamPlayer], the [signal AudioStreamPlayer.finished] signal won't be emitted for looping audio when it reaches the end of the audio file, as the audio will keep playing indefinitely."
+msgstr "A hang ismétlésének módját szabályozza.\n- [b]Detect From WAV:[/b] A WAV-fájl metaadataiból olvassa ki az ismétlési beállításokat.\n- [b]Disabled:[/b] A lejátszás akkor sem ismétlődik, ha a fájl metaadatai ismétlést írnak elő.\n- [b]Forward:[/b] A hangot előre játssza le az elejétől az [member edit/loop_end] pontig, majd visszaugrik az [member edit/loop_begin] pontra, és onnan ismétel.\n- [b]Ping-Pong:[/b] A hangot előre játssza le az [member edit/loop_end] pontig, majd visszafelé az [member edit/loop_begin] pontig. Ezt a két irányt váltogatja.\n- [b]Backward:[/b] Visszafelé játssza le az [member edit/loop_end] és az [member edit/loop_begin] közötti szakaszt, majd ugyanezt ismétli.\n[b]Megjegyzés:[/b] Ismétlődő hangnál az [AudioStreamPlayer] nem küldi ki az [signal AudioStreamPlayer.finished] jelzést a hangfájl végén, mert a lejátszás folytatódik."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "If [code]true[/code], normalize the audio volume so that its peak volume is equal to 0 dB. When enabled, normalization will make audio sound louder depending on its original peak volume."
+msgstr "Ha [code]true[/code], úgy állítja be a hang jelszintjét, hogy a csúcsértéke 0 dB legyen. A normalizálás az eredeti csúcsszinttől függően hangosabbá teheti a felvételt."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "If [code]true[/code], forces the imported audio to use 8-bit quantization if the source file is 16-bit or higher.\nEnabling this is generally not recommended, as 8-bit quantization decreases audio quality significantly. If you need smaller file sizes, consider using Ogg Vorbis or MP3 audio instead."
+msgstr "Ha [code]true[/code], 8 bites kvantálást használ, amennyiben a forrás legalább 16 bites.\nA 8 bites kvantálás jelentősen rontja a hangminőséget, ezért általában érdemes kikapcsolva hagyni. Ha kisebb hangfájlokra van szükséged, fontold meg az Ogg Vorbis vagy az MP3 használatát."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "The frequency to limit the imported audio sample to (in Hz). Only effective if [member force/max_rate] is [code]true[/code]."
+msgstr "Az importált hang mintavételi frekvenciájának felső határa hertzben. Csak akkor van hatása, ha a [member force/max_rate] értéke [code]true[/code]."
+
+#: doc/classes/ResourceImporterWAV.xml
+msgid "If [code]true[/code], forces the imported audio to be mono if the source file is stereo. This decreases the file size by 50% by merging the two channels into one."
+msgstr "Ha [code]true[/code], a sztereó forrás két csatornáját egy mono csatornába egyesíti. Ezzel a hangadatok mérete a felére csökken."
+
+#: modules/mp3/doc_classes/ResourceImporterMP3.xml
+msgid "Imports an MP3 audio file for playback."
+msgstr "MP3-hangfájlt importál lejátszáshoz."
+
+#: modules/mp3/doc_classes/ResourceImporterMP3.xml
+msgid "The number of beats within a single bar in the audio track. This is only relevant for music that wishes to make use of interactive music functionality, not sound effects.\nA more convenient editor for [member bar_beats] is provided in the [b]Advanced Import Settings[/b] dialog, as it lets you preview your changes without having to reimport the audio."
+msgstr "A zeneszám egy ütemére jutó ütések száma. Az interaktív zenéhez szükséges, hanghatásoknál nincs jelentősége.\nA [member bar_beats] beállítása kényelmesebb a [b]Speciális importálási beállítások[/b] párbeszédablakban, ahol újraimportálás nélkül hallgathatod meg a változtatás hatását."
+
+#: modules/mp3/doc_classes/ResourceImporterMP3.xml
+msgid "The length of the audio track, in beats. The actual duration of the audio file might be longer than what is indicated by this property. This is only relevant for music that wishes to make use of interactive music functionality, not sound effects.\nA more convenient editor for [member beat_count] is provided in the [b]Advanced Import Settings[/b] dialog, as it lets you preview your changes without having to reimport the audio."
+msgstr "A hangsáv hossza ütésekben megadva. A hangfájl tényleges lejátszási ideje hosszabb lehet ennél. Ez csak az interaktív zenéhez lényeges, hanghatásoknál nincs jelentősége.\nA [member beat_count] beállítása kényelmesebb a [b]Speciális importálási beállítások[/b] párbeszédablakban, ahol újraimportálás nélkül hallgathatod meg a változtatás hatását."
+
+#: modules/mp3/doc_classes/ResourceImporterMP3.xml
+msgid "The tempo of the audio track, measured in beats per minute. This should match the BPM measure that was used to compose the track. This is only relevant for music that wishes to make use of interactive music functionality, not sound effects.\nA more convenient editor for [member bpm] is provided in the [b]Advanced Import Settings[/b] dialog, as it lets you preview your changes without having to reimport the audio."
+msgstr "A hangsáv tempója percenkénti ütésekben. Olyan BPM-értéket adj meg, amilyen tempóban a zeneszám készült. Ez csak az interaktív zenéhez lényeges, hanghatásoknál nincs jelentősége.\nA [member bpm] beállítása kényelmesebb a [b]Speciális importálási beállítások[/b] párbeszédablakban, ahol újraimportálás nélkül hallgathatod meg a változtatás hatását."
+
+#: modules/mp3/doc_classes/ResourceImporterMP3.xml
+msgid "If enabled, the audio will begin playing either from the beginning or from [member loop_offset], after playback ends by either reaching the end of the audio or reaching the end of the last beat according to the amount specified in [member beat_count].\n[b]Note:[/b] In [AudioStreamPlayer], the [signal AudioStreamPlayer.finished] signal won't be emitted for looping audio when it reaches the end of the audio file, as the audio will keep playing indefinitely."
+msgstr "Bekapcsolva a hangfájl végén vagy a [member beat_count] szerinti utolsó ütés végén a lejátszás újraindul a fájl elejétől vagy a [member loop_offset] ponttól.\n[b]Megjegyzés:[/b] Az [AudioStreamPlayer] ismétlődő hangnál a fájl végén nem küldi ki az [signal AudioStreamPlayer.finished] jelzést, mert a lejátszás folyamatosan ismétlődik."
+
+#: modules/mp3/doc_classes/ResourceImporterMP3.xml
+msgid "Determines where audio will start to loop after playback reaches the end of the audio. This can be used to only loop a part of the audio file, which is useful for some ambient sounds or music. The value is determined in seconds relative to the beginning of the audio. A value of [code]0.0[/code] will loop the entire audio file.\nOnly has an effect if [member loop] is [code]true[/code].\nA more convenient editor for [member loop_offset] is provided in the [b]Advanced Import Settings[/b] dialog, as it lets you preview your changes without having to reimport the audio."
+msgstr "A hangfájl végén innen indul újra a lejátszás. Ezzel a fájlnak csak egy része ismételhető, ami például környezeti hangoknál vagy zenénél lehet hasznos. Az érték a fájl elejétől eltelt időt adja meg másodpercben. A [code]0.0[/code] érték a teljes hangfájlt ismétli.\nCsak akkor van hatása, ha a [member loop] értéke [code]true[/code].\nA [member loop_offset] beállítása kényelmesebb a [b]Speciális importálási beállítások[/b] párbeszédablakban, ahol újraimportálás nélkül hallgathatod meg a változtatás hatását."
+
+#: modules/vorbis/doc_classes/ResourceImporterOggVorbis.xml
+msgid "Imports an Ogg Vorbis audio file for playback."
+msgstr "Ogg Vorbis-hangfájlt importál lejátszáshoz."
+
+#: doc/classes/EditorSceneFormatImporter.xml
+msgid "Unused flag (this has no effect when enabled)."
+msgstr "Nem használt jelző. A bekapcsolásának nincs hatása."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Gets the order of this importer to be run when importing resources. Importers with [i]lower[/i] import orders will be called first, and higher values will be called later. Use this to ensure the importer runs after the dependencies are already imported. The default import order is [code]0[/code] unless overridden by a specific importer. See [enum ResourceImporter.ImportOrder] for some predefined values."
+msgstr "Visszaadja ennek az importálónak a sorrendértékét. A szerkesztő először a [i]kisebb[/i] értékű importálókat futtatja, majd a nagyobb értékűeket. Ezzel megadhatod, hogy az importáló csak a függőségek importálása után fusson. Az alapértelmezett sorrendérték [code]0[/code], ha az importáló nem ad meg másikat. Az előre megadott értékekhez lásd a [enum ResourceImporter.ImportOrder] felsorolást."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Gets the Godot resource type associated with this loader. e.g. [code]\"Mesh\"[/code] or [code]\"Animation\"[/code]."
+msgstr "Visszaadja a betöltőhöz társított Godot-erőforrástípust, például [code]\"Mesh\"[/code] vagy [code]\"Animation\"[/code]."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Gets the extension used to save this resource in the [code].godot/imported[/code] directory (see [member ProjectSettings.application/config/use_hidden_project_data_directory])."
+msgstr "Visszaadja az erőforrás mentéséhez használt fájlkiterjesztést. A fájl a [code].godot/imported[/code] könyvtárba kerül (lásd a [member ProjectSettings.application/config/use_hidden_project_data_directory] beállítást)."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Imports [param source_file] with the import [param options] specified. Should return [constant @GlobalScope.OK] if the import is successful, other values indicate failure.\nThe imported resource is expected to be saved to [code]save_path + \".\" + _get_save_extension()[/code]. If a different variant is preferred for a [url=$DOCS_URL/tutorials/export/feature_tags.html]feature tag[/url], save the variant to [code]save_path + \".\" + tag + \".\" + _get_save_extension()[/code] and add the feature tag to [param platform_variants].\nIf additional resource files are generated in the resource filesystem ([code]res://[/code]), add their full path to [param gen_files] so that the editor knows they depend on [param source_file].\nThis method must be overridden to do the actual importing work. See this class' description for an example of overriding this method."
+msgstr "A megadott [param options] beállításokkal importálja a [param source_file] fájlt. Sikeres importáláskor [constant @GlobalScope.OK] értéket kell visszaadnia. Minden más érték hibát jelez.\nAz importált erőforrást a [code]save_path + \".\" + _get_save_extension()[/code] útvonalra kell menteni. Ha egy [url=$DOCS_URL/tutorials/export/feature_tags.html]funkciócímkéhez[/url] külön változat tartozik, azt a [code]save_path + \".\" + tag + \".\" + _get_save_extension()[/code] útvonalra mentsd, a címkét pedig add hozzá a [param platform_variants] tömbhöz.\nHa további erőforrásfájlok jönnek létre az erőforrás-fájlrendszerben ([code]res://[/code]), add hozzá a teljes elérési útjukat a [param gen_files] tömbhöz. Így a szerkesztő tudni fogja, hogy ezek a [param source_file] fájltól függenek.\nAz importálás műveleteit ennek a metódusnak a felülírásában kell elvégezni. A felülírásra az osztályleírásban találsz példát."
+
+#: modules/gltf/doc_classes/EditorSceneFormatImporterBlend.xml
+msgid "Importer for Blender's [code].blend[/code] scene file format."
+msgstr "A Blender [code].blend[/code] jelenetfájljainak importálója."
+
+#: modules/fbx/doc_classes/EditorSceneFormatImporterFBX2GLTF.xml
+msgid "Importer for the [code].fbx[/code] scene file format."
+msgstr "A [code].fbx[/code] jelenetfájlok importálója."
+
+#: modules/fbx/doc_classes/EditorSceneFormatImporterUFBX.xml
+msgid "Import FBX files using the ufbx library."
+msgstr "Az ufbx könyvtárral importál FBX-fájlokat."
+
+#: doc/classes/DirAccess.xml
+msgid "Returns the result of the last [method open] call in the current thread."
+msgstr "Visszaadja az aktuális szálon legutóbb meghívott [method open] művelet eredményét."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the next 8 bits from the file as an integer. This advances the file cursor by 1 byte. See [method store_8] for details on what values can be stored and retrieved this way."
+msgstr "A fájl következő 8 bitjét egész számként adja vissza. A fájlpozíció 1 bájttal lép előre. Az így tárolható és kiolvasható értékekhez lásd a [method store_8] metódust."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the next 16 bits from the file as an integer. This advances the file cursor by 2 bytes. See [method store_16] for details on what values can be stored and retrieved this way."
+msgstr "A fájl következő 16 bitjét egész számként adja vissza. A fájlpozíció 2 bájttal lép előre. Az így tárolható és kiolvasható értékekhez lásd a [method store_16] metódust."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the next 32 bits from the file as an integer. This advances the file cursor by 4 bytes. See [method store_32] for details on what values can be stored and retrieved this way."
+msgstr "A fájl következő 32 bitjét egész számként adja vissza. A fájlpozíció 4 bájttal lép előre. Az így tárolható és kiolvasható értékekhez lásd a [method store_32] metódust."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the next 64 bits from the file as an integer. This advances the file cursor by 8 bytes. See [method store_64] for details on what values can be stored and retrieved this way."
+msgstr "A fájl következő 64 bitjét egész számként adja vissza. A fájlpozíció 8 bájttal lép előre. Az így tárolható és kiolvasható értékekhez lásd a [method store_64] metódust."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the last time the [param file] was accessed in Unix timestamp format, or [code]0[/code] on error. This Unix timestamp can be converted to another format using the [Time] singleton."
+msgstr "A [param file] fájl utolsó elérésének idejét adja vissza Unix-időbélyegként, hiba esetén pedig [code]0[/code] értéket ad vissza. Az időbélyeg a [Time] egypéldányos objektummal alakítható át más formátumra."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the whole file as a [String]. Text is interpreted as being UTF-8 encoded. This ignores the file cursor and does not affect it."
+msgstr "A teljes fájlt [String] értékként adja vissza, UTF-8 kódolású szövegként értelmezve a tartalmát. A fájlpozíció nem befolyásolja az olvasást, és utána is változatlan marad."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the next 64 bits from the file as a floating-point number. This advances the file cursor by 8 bytes."
+msgstr "A fájl következő 64 bitjét lebegőpontos számként adja vissza. A fájlpozíció 8 bájttal lép előre."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the last error that happened when trying to perform operations. Compare with the [code]ERR_FILE_*[/code] constants from [enum Error]."
+msgstr "Visszaadja a fájlműveletek során legutóbb előfordult hibát. Az eredményt az [enum Error] felsorolás [code]ERR_FILE_*[/code] állandóival hasonlíthatod össze."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the whole [param path] file contents as a [PackedByteArray] without any decoding.\nReturns an empty [PackedByteArray] if an error occurred while opening the file. You can use [method get_open_error] to check the error that occurred."
+msgstr "A [param path] útvonalon lévő fájl teljes tartalmát [PackedByteArray] értékként adja vissza, dekódolás nélkül.\nMegnyitási hiba esetén üres [PackedByteArray] értéket ad vissza. A hibát a [method get_open_error] metódussal kérdezheted le."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the whole [param path] file contents as a [String]. Text is interpreted as being UTF-8 encoded.\nReturns an empty [String] if an error occurred while opening the file. You can use [method get_open_error] to check the error that occurred."
+msgstr "A [param path] útvonalon lévő fájl teljes tartalmát [String] értékként adja vissza, UTF-8 kódolású szövegként értelmezve.\nMegnyitási hiba esetén üres [String] értéket ad vissza. A hibát a [method get_open_error] metódussal kérdezheted le."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the next 32 bits from the file as a floating-point number. This advances the file cursor by 4 bytes."
+msgstr "A fájl következő 32 bitjét lebegőpontos számként adja vissza. A fájlpozíció 4 bájttal lép előre."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the next 16 bits from the file as a half-precision floating-point number. This advances the file cursor by 2 bytes."
+msgstr "A fájl következő 16 bitjét félpontosságú lebegőpontos számként adja vissza. A fájlpozíció 2 bájttal lép előre."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns [code]true[/code] if the [b]hidden[/b] attribute is set on the file at the given path.\n[b]Note:[/b] This method is implemented on iOS, BSD, macOS, and Windows."
+msgstr "[code]true[/code] értéket ad vissza, ha a megadott útvonalon lévő fájl [b]rejtett[/b] attribútuma be van állítva.\n[b]Megjegyzés:[/b] A metódus iOS-en, BSD-n, macOS-en és Windowson érhető el."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns an MD5 String representing the file at the given path or an empty [String] on failure."
+msgstr "A megadott útvonalon lévő fájl MD5-ellenőrzőösszegét adja vissza karakterláncként. Hiba esetén üres [String] értéket ad vissza."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the last time the [param file] was modified in Unix timestamp format, or [code]0[/code] on error. This Unix timestamp can be converted to another format using the [Time] singleton."
+msgstr "A [param file] fájl utolsó módosításának idejét adja vissza Unix-időbélyegként, hiba esetén pedig [code]0[/code] értéket ad vissza. Az időbélyeg a [Time] egypéldányos objektummal alakítható át más formátumra."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns a [String] saved in Pascal format from the file, meaning that the length of the string is explicitly stored at the start. See [method store_pascal_string]. This may include newline characters. The file cursor is advanced after the bytes read.\nText is interpreted as being UTF-8 encoded."
+msgstr "A fájlból Pascal-formátumban tárolt [String] értéket olvas ki. Ebben a formátumban a karakterlánc hossza külön mezőben, a szöveg előtt szerepel. Lásd a [method store_pascal_string] metódust. A szöveg újsorjeleket is tartalmazhat. A fájlpozíció a beolvasott bájtok utánra lép.\nA metódus UTF-8 kódolásúként értelmezi a szöveget."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the path as a [String] for the current open file."
+msgstr "A megnyitott fájl útvonalát adja vissza [String] értékként."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the absolute path as a [String] for the current open file."
+msgstr "A megnyitott fájl abszolút útvonalát adja vissza [String] értékként."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the file cursor's position in bytes from the beginning of the file. This is the file reading/writing cursor set by [method seek] or [method seek_end] and advanced by read/write operations."
+msgstr "A fájlpozíciót adja vissza a fájl elejétől számított bájtokban. Ez az olvasási és írási pozíció, amely a [method seek] vagy a [method seek_end] metódussal állítható be, és az olvasási vagy írási műveletek során előrelép."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns [code]true[/code] if the [b]read only[/b] attribute is set on the file at the given path.\n[b]Note:[/b] This method is implemented on iOS, BSD, macOS, and Windows."
+msgstr "[code]true[/code] értéket ad vissza, ha a megadott útvonalon lévő fájl [b]írásvédett[/b] attribútuma be van állítva.\n[b]Megjegyzés:[/b] A metódus iOS-en, BSD-n, macOS-en és Windowson érhető el."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns an SHA-256 [String] representing the file at the given path or an empty [String] on failure."
+msgstr "A megadott útvonalon lévő fájl SHA-256-ellenőrzőösszegét adja vissza [String] értékként. Hiba esetén üres [String] értéket ad vissza."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the size of the file at the given path, in bytes, or [code]-1[/code] on error."
+msgstr "A megadott útvonalon lévő fájl méretét adja vissza bájtokban. Hiba esetén [code]-1[/code] értéket ad vissza."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns the UNIX permissions of the file at the given path.\n[b]Note:[/b] This method is implemented on iOS, Linux/BSD, and macOS."
+msgstr "A megadott útvonalon lévő fájl UNIX-jogosultságait adja vissza.\n[b]Megjegyzés:[/b] A metódus iOS-en, Linuxon, BSD-n és macOS-en érhető el."
+
+#: doc/classes/FileAccess.xml
+msgid "Returns [code]true[/code] if the file is currently opened."
+msgstr "[code]true[/code] értéket ad vissza, ha a fájl éppen meg van nyitva."
+
+#: doc/classes/FileAccess.xml
+msgid "Creates a new [FileAccess] object and opens the file for writing or reading, depending on the flags.\nReturns [code]null[/code] if opening the file failed. You can use [method get_open_error] to check the error that occurred."
+msgstr "Létrehoz egy [FileAccess] objektumot, és a megadott jelzőktől függően megnyitja a fájlt írásra vagy olvasásra.\nHa a megnyitás sikertelen, [code]null[/code] értéket ad vissza. A hibát a [method get_open_error] metódussal kérdezheted le."
