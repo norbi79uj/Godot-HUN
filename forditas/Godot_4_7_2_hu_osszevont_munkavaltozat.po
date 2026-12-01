@@ -73166,3 +73166,203 @@ msgstr "A leggyorsabb Deflate-tömörítési szinttel ([code]1[/code]) kezdi a f
 #: modules/zip/doc_classes/ZIPPacker.xml
 msgid "Start a file with the best Deflate compression level ([code]9[/code]). This is slow to compress, but results in smaller file sizes than [constant COMPRESSION_DEFAULT]. Decompression speed is generally unaffected by the chosen compression level."
 msgstr "A legerősebb Deflate-tömörítési szinttel ([code]9[/code]) kezdi a fájl írását. A tömörítés lassabb, de a fájl kisebb lesz, mint a [constant COMPRESSION_DEFAULT] beállítással. A kibontás sebességét a választott tömörítési szint általában nem befolyásolja."
+
+#: doc/classes/XMLParser.xml
+msgid "Provides a low-level interface for creating parsers for XML files."
+msgstr "Alacsony szintű felület XML-fájlok elemzéséhez."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the number of attributes in the currently parsed element.\n[b]Note:[/b] If this method is used while the currently parsed node is not [constant NODE_ELEMENT] or [constant NODE_ELEMENT_END], this count will not be updated and will still reflect the last element."
+msgstr "Visszaadja az éppen feldolgozott elem attribútumainak számát.\n[b]Megjegyzés:[/b] Ha az aktuális csomópont típusa sem [constant NODE_ELEMENT], sem [constant NODE_ELEMENT_END], a számláló nem frissül, és az előző elem értékét adja vissza."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the name of an attribute of the currently parsed element, specified by the [param idx] index."
+msgstr "Visszaadja az éppen feldolgozott elem [param idx] indexű attribútumának nevét."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the value of an attribute of the currently parsed element, specified by the [param idx] index."
+msgstr "Visszaadja az éppen feldolgozott elem [param idx] indexű attribútumának értékét."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the current line in the parsed file, counting from 0."
+msgstr "Visszaadja az elemző aktuális sorszámát a fájlban. A számozás 0-tól indul."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the value of an attribute of the currently parsed element, specified by its [param name]. This method will raise an error if the element has no such attribute."
+msgstr "Visszaadja az éppen feldolgozott elem [param name] nevű attribútumának értékét. Ha nincs ilyen attribútum, hibát jelez."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the value of an attribute of the currently parsed element, specified by its [param name]. This method will return an empty string if the element has no such attribute."
+msgstr "Visszaadja az éppen feldolgozott elem [param name] nevű attribútumának értékét. Ha nincs ilyen attribútum, üres karakterláncot ad vissza."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the contents of a text node. This method will raise an error if the current parsed node is of any other type."
+msgstr "Visszaadja egy szöveges csomópont tartalmát. Ha az aktuális csomópont más típusú, hibát jelez."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the name of a node. This method will raise an error if the currently parsed node is a text node.\n[b]Note:[/b] The content of a [constant NODE_CDATA] node and the comment string of a [constant NODE_COMMENT] node are also considered names."
+msgstr "Visszaadja a csomópont nevét. Ha az aktuális csomópont szöveges típusú, hibát jelez.\n[b]Megjegyzés:[/b] A metódus a [constant NODE_CDATA] típusnál a CDATA-szakasz tartalmát, a [constant NODE_COMMENT] típusnál pedig a megjegyzés szövegét adja vissza névként."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns the type of the current node. Compare with [enum NodeType] constants."
+msgstr "Visszaadja az aktuális csomópont típusát. Az eredmény a [enum NodeType] felsorolás állandóival hasonlítható össze."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns [code]true[/code] if the currently parsed element has an attribute with the [param name]."
+msgstr "[code]true[/code] értéket ad vissza, ha az éppen feldolgozott elemnek van [param name] nevű attribútuma."
+
+#: doc/classes/XMLParser.xml
+msgid "Returns [code]true[/code] if the currently parsed element is empty, e.g. [code]<element />[/code]."
+msgstr "[code]true[/code] értéket ad vissza, ha az éppen feldolgozott elem önzáró, például [code]<element />[/code]."
+
+#: doc/classes/XMLParser.xml
+msgid "Opens an XML [param file] for parsing. This method returns an error code."
+msgstr "Megnyitja a [param file] XML-fájlt elemzésre. Hibakódot ad vissza."
+
+#: doc/classes/XMLParser.xml
+msgid "Opens an XML raw [param buffer] for parsing. This method returns an error code."
+msgstr "Megnyitja a nyers XML-adatokat tartalmazó [param buffer] puffert elemzésre. Hibakódot ad vissza."
+
+#: doc/classes/XMLParser.xml
+msgid "Parses the next node in the file. This method returns an error code."
+msgstr "Feldolgozza a fájl következő csomópontját. Hibakódot ad vissza."
+
+#: doc/classes/XMLParser.xml
+msgid "Moves the buffer cursor to a certain offset (since the beginning) and reads the next node there. This method returns an error code."
+msgstr "A puffer elejétől számított eltolásra állítja az olvasási pozíciót, majd beolvassa az ott következő csomópontot. Hibakódot ad vissza."
+
+#: doc/classes/XMLParser.xml
+msgid "Skips the current section. If the currently parsed node contains more inner nodes, they will be ignored and the cursor will go to the closing of the current element."
+msgstr "Átugorja az aktuális szakaszt. Ha az elem belső csomópontokat tartalmaz, kihagyja őket, és az olvasási pozíció az elem lezárásához kerül."
+
+#: doc/classes/XMLParser.xml
+msgid "An element node type, also known as a tag, e.g. [code]<title>[/code]."
+msgstr "Elem típusú csomópont, más néven címke. Például [code]<title>[/code]."
+
+#: doc/classes/XMLParser.xml
+msgid "An end of element node type, e.g. [code]</title>[/code]."
+msgstr "Elemet lezáró csomópont. Például [code]</title>[/code]."
+
+#: doc/classes/XMLParser.xml
+msgid "A comment node type, e.g. [code]<!--A comment-->[/code]."
+msgstr "Megjegyzés típusú csomópont. Például [code]<!--A comment-->[/code]."
+
+#: doc/classes/XMLParser.xml
+msgid "A node type for CDATA (Character Data) sections, e.g. [code]<![CDATA[CDATA section]]>[/code]."
+msgstr "CDATA-szakaszt (karakteradatokat) jelölő csomópont. Például [code]<![CDATA[CDATA section]]>[/code]."
+
+#: doc/classes/XMLParser.xml
+msgid "An unknown node type."
+msgstr "Ismeretlen típusú csomópont."
+
+#: doc/classes/Translation.xml
+msgid "A language translation that maps a collection of strings to their individual translations."
+msgstr "Karakterláncokat és a hozzájuk tartozó fordításokat tároló erőforrás."
+
+#: doc/classes/Translation.xml
+msgid "[Translation] maps a collection of strings to their individual translations, and also provides convenience methods for pluralization.\nA [Translation] consists of messages. A message is identified by its context and untranslated string. Unlike [url=https://www.gnu.org/software/gettext/]gettext[/url], using an empty context string in Godot means not using any context."
+msgstr "A [Translation] a karakterláncokhoz rendeli a fordításukat, és a többes számú alakok kezeléséhez is kínál metódusokat.\nA [Translation] üzenetekből áll. Az üzenetet a szövegkörnyezete és a lefordítatlan karakterlánc azonosítja. A [url=https://www.gnu.org/software/gettext/]gettext[/url] működésétől eltérően a Godot az üres szövegkörnyezetet úgy kezeli, mintha nem adtál volna meg szövegkörnyezetet."
+
+#: doc/classes/Translation.xml
+msgid "Virtual method to override [method get_message]."
+msgstr "Virtuális metódus a [method get_message] működésének felülírásához."
+
+#: doc/classes/Translation.xml
+msgid "Virtual method to override [method get_plural_message]."
+msgstr "Virtuális metódus a [method get_plural_message] működésének felülírásához."
+
+#: doc/classes/Translation.xml
+msgid "Erases a message."
+msgstr "Törli a megadott üzenetet."
+
+#: doc/classes/Translation.xml
+msgid "Returns a message's translation."
+msgstr "Visszaadja a megadott üzenet fordítását."
+
+#: doc/classes/Translation.xml
+msgid "Returns the number of existing messages."
+msgstr "Visszaadja a tárolt üzenetek számát."
+
+#: doc/classes/Translation.xml
+msgid "Returns all the translated strings."
+msgstr "Visszaadja az összes lefordított karakterláncot."
+
+#: doc/classes/Translation.xml
+msgid "The locale of the translation."
+msgstr "A fordítás területi beállítása."
+
+#: doc/classes/Translation.xml
+msgid "The plural rules string to enforce. See [url=https://www.gnu.org/software/gettext/manual/html_node/Plural-forms.html]GNU gettext[/url] for examples and more info.\nIf empty or invalid, default plural rules from [method TranslationServer.get_plural_rules] are used. The English plural rules are used as a fallback."
+msgstr "A többes számú alakokhoz alkalmazandó szabályokat megadó karakterlánc. Példákat és további részleteket a [url=https://www.gnu.org/software/gettext/manual/html_node/Plural-forms.html]GNU gettext[/url] dokumentációjában találsz.\nÜres vagy érvénytelen szabály esetén a [method TranslationServer.get_plural_rules] által megadott alapértelmezett szabályokat használja. Ha ilyenek sincsenek, az angol többes szám szabályait alkalmazza."
+
+#: doc/classes/TranslationDomain.xml
+msgid "A self-contained collection of [Translation] resources."
+msgstr "[Translation] erőforrások önálló gyűjteménye."
+
+#: doc/classes/TranslationDomain.xml
+msgid "[TranslationDomain] is a self-contained collection of [Translation] resources. Translations can be added to or removed from it.\nIf you're working with the main translation domain, it is more convenient to use the wrap methods on [TranslationServer]."
+msgstr "Egy [TranslationDomain] önálló gyűjteményben tárolja a [Translation] erőforrásokat. A fordítások hozzáadhatók a gyűjteményhez, és eltávolíthatók belőle.\nA fő fordítási tartományt a [TranslationServer] erre szolgáló metódusaival kényelmesebben kezelheted."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Adds a translation."
+msgstr "Fordítást ad hozzá a tartományhoz."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Removes all translations."
+msgstr "Eltávolítja a tartomány összes fordítását."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns the [Translation] instances that match [param locale] (see [method TranslationServer.compare_locales]). If [param exact] is [code]true[/code], only instances whose locale exactly equals [param locale] will be returned."
+msgstr "Visszaadja a [param locale] területi beállításnak megfelelő [Translation] példányokat. Lásd a [method TranslationServer.compare_locales] metódust. Ha a [param exact] értéke [code]true[/code], csak azok a példányok kerülnek az eredménybe, amelyek területi beállítása pontosan egyezik a [param locale] értékével."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns the locale override of the domain. Returns an empty string if locale override is disabled."
+msgstr "Visszaadja a tartományhoz külön megadott területi beállítást. Ha nincs felülírás, üres karakterláncot ad vissza."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns the [Translation] instance that best matches [param locale]. Returns [code]null[/code] if there are no matches."
+msgstr "Visszaadja a [param locale] területi beállításnak legjobban megfelelő [Translation] példányt. Ha nincs találat, [code]null[/code] értéket ad vissza."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns all available [Translation] instances as added by [method add_translation]."
+msgstr "Visszaadja az [method add_translation] metódussal hozzáadott összes elérhető [Translation] példányt."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns [code]true[/code] if this translation domain contains the given [param translation]."
+msgstr "[code]true[/code] értéket ad vissza, ha a tartomány tartalmazza a megadott [param translation] fordítást."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns [code]true[/code] if there are any [Translation] instances that match [param locale] (see [method TranslationServer.compare_locales]). If [param exact] is [code]true[/code], only instances whose locale exactly equals [param locale] are considered."
+msgstr "[code]true[/code] értéket ad vissza, ha van a [param locale] területi beállításnak megfelelő [Translation] példány. Lásd a [method TranslationServer.compare_locales] metódust. Ha a [param exact] értéke [code]true[/code], csak akkor számít találatnak egy példány, ha a területi beállítása pontosan egyezik a [param locale] értékével."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns the pseudolocalized string based on the [param message] passed in."
+msgstr "Visszaadja a megadott [param message] pszeudolokalizált változatát."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Removes the given translation."
+msgstr "Eltávolítja a megadott fordítást a tartományból."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns the current locale's translation for the given message and context."
+msgstr "Visszaadja a megadott üzenet és szövegkörnyezet fordítását az aktuális területi beállítás szerint."
+
+#: doc/classes/TranslationDomain.xml
+msgid "Returns the current locale's translation for the given message, plural message and context.\nThe number [param n] is the number or quantity of the plural object. It will be used to guide the translation system to fetch the correct plural form for the selected language."
+msgstr "Visszaadja a megadott üzenet, többes számú üzenet és szövegkörnyezet alapján kiválasztott fordítást az aktuális területi beállítás szerint.\nA [param n] az érintett dolgok száma vagy mennyisége. A fordítási rendszer ennek alapján választja ki az adott nyelvhez illő többes számú alakot."
+
+#: doc/classes/TranslationDomain.xml
+msgid "If [code]true[/code], translation is enabled. Otherwise, [method translate] and [method translate_plural] will return the input message unchanged regardless of the current locale."
+msgstr "Ha [code]true[/code], a fordítás engedélyezett. Kikapcsolva a [method translate] és a [method translate_plural] az aktuális területi beállítástól függetlenül a megadott eredeti szöveget adja vissza."
+
+#: doc/classes/TranslationServer.xml
+msgid "The server responsible for language translations."
+msgstr "A nyelvi fordításokat kezelő kiszolgáló."
+
+#: doc/classes/TranslationServer.xml
+msgid "Adds a translation to the main translation domain."
+msgstr "Fordítást ad hozzá a fő fordítási tartományhoz."
+
+#: doc/classes/TranslationServer.xml
+msgid "Removes all translations from the main translation domain."
+msgstr "Eltávolítja az összes fordítást a fő fordítási tartományból."
