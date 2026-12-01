@@ -72566,3 +72566,203 @@ msgstr "Visszaadja az adott indexű előbeállítás opcióit és az alapértelm
 #: doc/classes/EditorImportPlugin.xml
 msgid "Gets the unique name of the importer."
 msgstr "Visszaadja az importáló egyedi nevét."
+
+#: doc/classes/ResourceImporterTexture.xml
+msgid "Specifies the data source of the output image's alpha channel.\n[b]Red:[/b] Use the values from the source image's red channel.\n[b]Green:[/b] Use the values from the source image's green channel.\n[b]Blue:[/b] Use the values from the source image's blue channel.\n[b]Alpha:[/b] Use the values from the source image's alpha channel.\n[b]Red Inverted:[/b] Use inverted values from the source image's red channel ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] Use inverted values from the source image's green channel ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] Use inverted values from the source image's blue channel ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] Use inverted values from the source image's alpha channel ([code]1.0 - A[/code]).\n[b]Unused:[/b] Set the color channel's value to the default ([code]1.0[/code] for alpha, [code]0.0[/code] for red, green or blue).\n[b]Zero:[/b] Set the color channel's value to [code]0.0[/code].\n[b]One:[/b] Set the color channel's value to [code]1.0[/code]."
+msgstr "A kimeneti kép alfa csatornájának adatforrását adja meg.\n[b]Red:[/b] A forráskép vörös csatornájának értékeit használja.\n[b]Green:[/b] A forráskép zöld csatornájának értékeit használja.\n[b]Blue:[/b] A forráskép kék csatornájának értékeit használja.\n[b]Alpha:[/b] A forráskép alfa csatornájának értékeit használja.\n[b]Red Inverted:[/b] A forráskép vörös csatornájának invertált értékeit használja ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] A forráskép zöld csatornájának invertált értékeit használja ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] A forráskép kék csatornájának invertált értékeit használja ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] A forráskép alfa csatornájának invertált értékeit használja ([code]1.0 - A[/code]).\n[b]Unused:[/b] A csatorna az alapértelmezett értéket kapja (az alfa [code]1.0[/code], a vörös, a zöld és a kék [code]0.0[/code]).\n[b]Zero:[/b] A csatorna értéke [code]0.0[/code].\n[b]One:[/b] A csatorna értéke [code]1.0[/code]."
+
+#: doc/classes/ResourceImporterTexture.xml
+msgid "Specifies the data source of the output image's blue channel.\n[b]Red:[/b] Use the values from the source image's red channel.\n[b]Green:[/b] Use the values from the source image's green channel.\n[b]Blue:[/b] Use the values from the source image's blue channel.\n[b]Alpha:[/b] Use the values from the source image's alpha channel.\n[b]Red Inverted:[/b] Use inverted values from the source image's red channel ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] Use inverted values from the source image's green channel ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] Use inverted values from the source image's blue channel ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] Use inverted values from the source image's alpha channel ([code]1.0 - A[/code]).\n[b]Unused:[/b] Set the color channel's value to the default ([code]1.0[/code] for alpha, [code]0.0[/code] for red, green or blue).\n[b]Zero:[/b] Set the color channel's value to [code]0.0[/code].\n[b]One:[/b] Set the color channel's value to [code]1.0[/code]."
+msgstr "A kimeneti kép kék csatornájának adatforrását adja meg.\n[b]Red:[/b] A forráskép vörös csatornájának értékeit használja.\n[b]Green:[/b] A forráskép zöld csatornájának értékeit használja.\n[b]Blue:[/b] A forráskép kék csatornájának értékeit használja.\n[b]Alpha:[/b] A forráskép alfa csatornájának értékeit használja.\n[b]Red Inverted:[/b] A forráskép vörös csatornájának invertált értékeit használja ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] A forráskép zöld csatornájának invertált értékeit használja ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] A forráskép kék csatornájának invertált értékeit használja ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] A forráskép alfa csatornájának invertált értékeit használja ([code]1.0 - A[/code]).\n[b]Unused:[/b] A csatorna az alapértelmezett értéket kapja (az alfa [code]1.0[/code], a vörös, a zöld és a kék [code]0.0[/code]).\n[b]Zero:[/b] A csatorna értéke [code]0.0[/code].\n[b]One:[/b] A csatorna értéke [code]1.0[/code]."
+
+#: doc/classes/ResourceImporterTexture.xml
+msgid "Specifies the data source of the output image's green channel.\n[b]Red:[/b] Use the values from the source image's red channel.\n[b]Green:[/b] Use the values from the source image's green channel.\n[b]Blue:[/b] Use the values from the source image's blue channel.\n[b]Alpha:[/b] Use the values from the source image's alpha channel.\n[b]Red Inverted:[/b] Use inverted values from the source image's red channel ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] Use inverted values from the source image's green channel ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] Use inverted values from the source image's blue channel ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] Use inverted values from the source image's alpha channel ([code]1.0 - A[/code]).\n[b]Unused:[/b] Set the color channel's value to the default ([code]1.0[/code] for alpha, [code]0.0[/code] for red, green or blue).\n[b]Zero:[/b] Set the color channel's value to [code]0.0[/code].\n[b]One:[/b] Set the color channel's value to [code]1.0[/code]."
+msgstr "A kimeneti kép zöld csatornájának adatforrását adja meg.\n[b]Red:[/b] A forráskép vörös csatornájának értékeit használja.\n[b]Green:[/b] A forráskép zöld csatornájának értékeit használja.\n[b]Blue:[/b] A forráskép kék csatornájának értékeit használja.\n[b]Alpha:[/b] A forráskép alfa csatornájának értékeit használja.\n[b]Red Inverted:[/b] A forráskép vörös csatornájának invertált értékeit használja ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] A forráskép zöld csatornájának invertált értékeit használja ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] A forráskép kék csatornájának invertált értékeit használja ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] A forráskép alfa csatornájának invertált értékeit használja ([code]1.0 - A[/code]).\n[b]Unused:[/b] A csatorna az alapértelmezett értéket kapja (az alfa [code]1.0[/code], a vörös, a zöld és a kék [code]0.0[/code]).\n[b]Zero:[/b] A csatorna értéke [code]0.0[/code].\n[b]One:[/b] A csatorna értéke [code]1.0[/code]."
+
+#: doc/classes/ResourceImporterTexture.xml
+msgid "Specifies the data source of the output image's red channel.\n[b]Red:[/b] Use the values from the source image's red channel.\n[b]Green:[/b] Use the values from the source image's green channel.\n[b]Blue:[/b] Use the values from the source image's blue channel.\n[b]Alpha:[/b] Use the values from the source image's alpha channel.\n[b]Red Inverted:[/b] Use inverted values from the source image's red channel ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] Use inverted values from the source image's green channel ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] Use inverted values from the source image's blue channel ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] Use inverted values from the source image's alpha channel ([code]1.0 - A[/code]).\n[b]Unused:[/b] Set the color channel's value to the default ([code]1.0[/code] for alpha, [code]0.0[/code] for red, green or blue).\n[b]Zero:[/b] Set the color channel's value to [code]0.0[/code].\n[b]One:[/b] Set the color channel's value to [code]1.0[/code]."
+msgstr "A kimeneti kép vörös csatornájának adatforrását adja meg.\n[b]Red:[/b] A forráskép vörös csatornájának értékeit használja.\n[b]Green:[/b] A forráskép zöld csatornájának értékeit használja.\n[b]Blue:[/b] A forráskép kék csatornájának értékeit használja.\n[b]Alpha:[/b] A forráskép alfa csatornájának értékeit használja.\n[b]Red Inverted:[/b] A forráskép vörös csatornájának invertált értékeit használja ([code]1.0 - R[/code]).\n[b]Green Inverted:[/b] A forráskép zöld csatornájának invertált értékeit használja ([code]1.0 - G[/code]).\n[b]Blue Inverted:[/b] A forráskép kék csatornájának invertált értékeit használja ([code]1.0 - B[/code]).\n[b]Alpha Inverted:[/b] A forráskép alfa csatornájának invertált értékeit használja ([code]1.0 - A[/code]).\n[b]Unused:[/b] A csatorna az alapértelmezett értéket kapja (az alfa [code]1.0[/code], a vörös, a zöld és a kék [code]0.0[/code]).\n[b]Zero:[/b] A csatorna értéke [code]0.0[/code].\n[b]One:[/b] A csatorna értéke [code]1.0[/code]."
+
+#: doc/classes/ResourceImporterLayeredTexture.xml
+msgid "Controls how color channels should be used in the imported texture.\n[b]sRGB Friendly:[/b], prevents the R and RG color formats from being used, as they do not support nonlinear sRGB encoding.\n[b]Optimized:[/b], allows the RG color format to be used if the texture does not use the blue channel. This reduces memory usage if the texture's blue channel can be discarded (all pixels must have a blue value of [code]0[/code]).\n[b]Normal Map (RG Channels):[/b] This forces all layers from the texture to be imported with the RG color format, with only the red and green channels preserved. RGTC (Red-Green Texture Compression) compression is able to preserve its detail much better, while using the same amount of memory as a standard RGBA VRAM-compressed texture. This only has an effect on textures with the VRAM Compressed or Basis Universal compression modes. This mode is only available in layered textures ([Cubemap], [CubemapArray], [Texture2DArray] and [Texture3D])."
+msgstr "Az importált textúra színcsatornáinak használatát szabályozza.\n[b]sRGB Friendly:[/b] Kizárja az R és RG színformátumot, mert ezek nem támogatják a nemlineáris sRGB-kódolást.\n[b]Optimized:[/b] Lehetővé teszi az RG színformátum használatát, ha a textúra nem használja a kék csatornát. Ha a kék csatorna elhagyható, ez csökkenti a memóriaigényt. Ehhez minden képpont kék értékének [code]0[/code]-nak kell lennie.\n[b]Normal Map (RG Channels):[/b] A textúra összes rétegét RG színformátumban importálja, és csak a vörös és a zöld csatornát tartja meg. Az RGTC (Red-Green Texture Compression) tömörítés jobban megőrzi a részleteket, miközben ugyanannyi memóriát használ, mint egy hagyományos VRAM-tömörített RGBA-textúra. A beállításnak csak VRAM Compressed vagy Basis Universal tömörítési módnál van hatása. Ez a mód csak rétegzett textúráknál érhető el ([Cubemap], [CubemapArray], [Texture2DArray] és [Texture3D])."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "Imports a TTF, TTC, OTF, OTC, WOFF or WOFF2 font file for font rendering that adapts to any size."
+msgstr "TTF-, TTC-, OTF-, OTC-, WOFF- vagy WOFF2-betűkészletfájlt importál tetszőleges méretű szöveg megjelenítéséhez."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "Unlike bitmap fonts, dynamic fonts can be resized to any size and still look crisp. Dynamic fonts also optionally support MSDF font rendering, which allows for run-time scale changes with no re-rasterization cost.\nWhile WOFF and especially WOFF2 tend to result in smaller file sizes, there is no universally \"better\" font format. In most situations, it's recommended to use the font format that was shipped on the font developer's website.\nSee also [ResourceImporterBMFont] and [ResourceImporterImageFont]."
+msgstr "A bittérképes betűkészletekkel ellentétben a dinamikus betűkészletek tetszőleges méretre átméretezhetők, és közben élesek maradnak. A dinamikus betűkészletek az MSDF-megjelenítést is támogathatják, így futás közbeni átméretezéskor nincs szükség ismételt raszterizálásra.\nA WOFF, és különösen a WOFF2, általában kisebb fájlokat eredményez. A megfelelő formátum azonban az adott felhasználástól függ. A legtöbb esetben érdemes azt a formátumot használni, amelyben a fejlesztő a betűkészletet közzétette.\nLásd még a [ResourceImporterBMFont] és a [ResourceImporterImageFont] osztályt."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If [code]true[/code], automatically use system fonts as a fallback if a glyph isn't found in this dynamic font. This makes supporting CJK characters or emoji more straightforward, as you don't need to include a CJK/emoji font in your project. See also [member fallbacks].\n[b]Note:[/b] The appearance of system fonts varies across platforms. Loading system fonts is only supported on Windows, macOS, Linux, Android and iOS."
+msgstr "Ha [code]true[/code], a hiányzó írásjegyeket automatikusan a rendszer betűkészleteiből pótolja. Ez egyszerűbbé teszi a CJK-írásjegyek és emodzsik támogatását, mert a projekthez nem kell külön CJK- vagy emodzsi-betűkészletet mellékelni. Lásd még a [member fallbacks] tulajdonságot.\n[b]Megjegyzés:[/b] A rendszerbetűk megjelenése platformonként eltérhet. A rendszer betűkészleteinek betöltése csak Windowson, macOS-en, Linuxon, Androidon és iOS-en támogatott."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "The font antialiasing method to use.\n[b]Disabled:[/b] Most suited for pixel art fonts, although you do not [i]have[/i] to change the antialiasing from the default [b]Grayscale[/b] if the font file was well-created and the font is used at an integer multiple of its intended size. If pixel art fonts have a bad appearance at their intended size, try setting [member subpixel_positioning] to [b]Disabled[/b] instead.\n[b]Grayscale:[/b] Use grayscale antialiasing. This is the approach used by the operating system on macOS, Android and iOS.\n[b]LCD Subpixel:[/b] Use antialiasing with subpixel patterns to make fonts sharper on LCD displays. This is the approach used by the operating system on Windows and most Linux distributions. The downside is that this can introduce \"fringing\" on edges, especially on display technologies that don't use standard RGB subpixels (such as OLED displays). The LCD subpixel layout is globally controlled by [member ProjectSettings.gui/theme/lcd_subpixel_layout], which also allows falling back to grayscale antialiasing."
+msgstr "A betűkészlet élsimítási módja.\n[b]Disabled:[/b] Elsősorban pixelgrafikus betűkhöz ajánlott. Ha a betűkészlet jól van elkészítve, és az eredeti méret egész számú többszörösében használod, [i]nem szükséges[/i] eltérni az alapértelmezett [b]Grayscale[/b] beállítástól. Ha a pixelgrafikus betűk a tervezett méretben rosszul jelennek meg, próbáld inkább a [member subpixel_positioning] értékét [b]Disabled[/b] értékre állítani.\n[b]Grayscale:[/b] Szürkeárnyalatos élsimítás. Ezt a módszert használja a macOS, az Android és az iOS is.\n[b]LCD Subpixel:[/b] Alképpontmintákkal élesebbé teszi a betűket az LCD-kijelzőkön. Ezt a módszert használja a Windows és a legtöbb Linux-disztribúció. A betűk széle elszíneződhet, különösen a szabványos RGB-alképpontoktól eltérő kijelzőkön, például OLED-en. Az LCD-alképpontok kiosztását az egész projektre a [member ProjectSettings.gui/theme/lcd_subpixel_layout] tulajdonság szabályozza. Ugyanitt szürkeárnyalatos élsimításra is vissza lehet váltani."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If [code]true[/code], uses lossless compression for the resulting font."
+msgstr "Ha [code]true[/code], veszteségmentesen tömöríti az importált betűkészletet."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If set to [code]true[/code], embedded font bitmap loading is disabled (bitmap-only and color fonts ignore this property)."
+msgstr "Ha [code]true[/code], kihagyja a betűkészletbe ágyazott bittérképek betöltését. A kizárólag bittérképes és a színes betűkészletek figyelmen kívül hagyják ezt a beállítást."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "List of font fallbacks to use if a glyph isn't found in this dynamic font. Fonts at the beginning of the array are attempted first, but fallback fonts that don't support the glyph's language and script are attempted last (see [member language_support] and [member script_support]). See also [member allow_system_fallback]."
+msgstr "A helyettesítő betűkészletek listája arra az esetre, ha egy írásjegy hiányzik a dinamikus betűkészletből. Alapesetben a tömb elején álló betűkészletekkel próbálkozik először. Azokat, amelyek az adott írásjegy nyelvét és írásrendszerét nem támogatják, utoljára próbálja ki (lásd a [member language_support] és a [member script_support] tulajdonságot). Lásd még a [member allow_system_fallback] tulajdonságot."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If [code]true[/code], forces generation of hinting data for the font using [url=https://freetype.org/]FreeType[/url]'s autohinter. This will make [member hinting] effective with fonts that don't include hinting data."
+msgstr "Ha [code]true[/code], a [url=https://freetype.org/]FreeType[/url] automatikus illesztőjével képpontrácshoz igazító adatokat generál a betűkészlethez. Így a [member hinting] olyan betűkészleteknél is működik, amelyek nem tartalmaznak ilyen adatokat."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If [code]true[/code], this font will have mipmaps generated. This prevents text from looking grainy when a [Control] is scaled down, or when a [Label3D] is viewed from a long distance (if [member Label3D.texture_filter] is set to a mode that displays mipmaps).\nEnabling [member generate_mipmaps] increases font generation time and memory usage. Only enable this setting if you actually need it."
+msgstr "Ha [code]true[/code], mipmapokat készít a betűkészlethez. Így a szöveg kevésbé lesz szemcsés, ha egy [Control] csomópontot lekicsinyítesz, vagy távolról nézel egy [Label3D] csomópontot, amennyiben a [member Label3D.texture_filter] beállítása mipmapokat használ.\nA [member generate_mipmaps] bekapcsolásával hosszabb lesz a betűkészlet előállítási ideje, és nő a memóriaigény. Csak akkor kapcsold be, ha szükséged van rá."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "The hinting mode to use. This controls how aggressively glyph edges should be snapped to pixels when rasterizing the font. Depending on personal preference, you may prefer using one hinting mode over the other. Hinting modes other than [b]None[/b] are only effective if the font contains hinting data (see [member force_autohinter]).\n[b]None:[/b] Smoothest appearance, which can make the font look blurry at small sizes.\n[b]Light:[/b] Sharp result by snapping glyph edges to pixels on the Y axis only.\n[b]Normal:[/b] Sharpest by snapping glyph edges to pixels on both X and Y axes.\n[b]Light (Except Pixel Fonts):[/b] [b]Disabled[/b] for pixel style fonts (each glyph's contours contain only straight horizontal and vertical lines), [b]Light[/b] for other fonts.\n[b]Normal (Except Pixel Fonts):[/b] [b]Disabled[/b] for pixel style fonts (each glyph's contours contain only straight horizontal and vertical lines), [b]Normal[/b] for other fonts."
+msgstr "A képpontrácshoz igazítás módja. Ez szabályozza, milyen erősen illeszkedjenek a betűk körvonalai a képpontrácshoz raszterizáláskor. A módok közül ízlés szerint választhatsz. A [b]None[/b] kivételével csak akkor működnek, ha a betűkészlet tartalmaz igazítási adatokat (lásd a [member force_autohinter] tulajdonságot).\n[b]None:[/b] A legsimább megjelenés, amely kis méretnél elmosódottnak tűnhet.\n[b]Light:[/b] Éles megjelenés. A körvonalakat csak az Y tengely mentén igazítja a képpontrácshoz.\n[b]Normal:[/b] A legélesebb megjelenés. A körvonalakat az X és az Y tengely mentén is a képpontrácshoz igazítja.\n[b]Light (Except Pixel Fonts):[/b] A csak függőleges és vízszintes egyenesekből álló körvonalú, pixelgrafikus betűkészleteknél [b]Disabled[/b], a többinél [b]Light[/b].\n[b]Normal (Except Pixel Fonts):[/b] A csak függőleges és vízszintes egyenesekből álló körvonalú, pixelgrafikus betűkészleteknél [b]Disabled[/b], a többinél [b]Normal[/b]."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If set to [code]true[/code], when aligning glyphs to the pixel boundaries rounding remainders are accumulated to ensure more uniform glyph distribution. This setting has no effect if subpixel positioning is enabled."
+msgstr "Ha [code]true[/code], az írásjegyek képponthatárhoz igazításakor összegzi a kerekítési maradékokat, így egyenletesebben oszlanak el az írásjegyek. A beállításnak alképpontos pozicionálás mellett nincs hatása."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "Override the list of languages supported by this font. If left empty, this is supplied by the font metadata. There is usually no need to change this. See also [member script_support]."
+msgstr "Felülírja a betűkészlet által támogatott nyelvek listáját. Ha üresen hagyod, a listát a betűkészlet metaadataiból veszi át. Általában nincs szükség a módosítására. Lásd még a [member script_support] tulajdonságot."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If set to [code]true[/code], color modulation is applied when drawing colored glyphs, otherwise it's applied to the monochrome glyphs only."
+msgstr "Ha [code]true[/code], rajzoláskor a színes írásjegyekre is alkalmazza a színmodulációt. Kikapcsolva csak az egyszínű írásjegyek színe módosul."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "The width of the range around the shape between the minimum and maximum representable signed distance. If using font outlines, [member msdf_pixel_range] must be set to at least [i]twice[/i] the size of the largest font outline. The default [member msdf_pixel_range] value of [code]8[/code] allows outline sizes up to [code]4[/code] to look correct."
+msgstr "A körvonal körüli sáv szélessége a legkisebb és a legnagyobb ábrázolható előjeles távolság között. Ha körvonalat használsz, a [member msdf_pixel_range] értékét legalább a legvastagabb körvonal méretének [i]kétszeresére[/i] állítsd. Az alapértelmezett [code]8[/code] értékű [member msdf_pixel_range] legfeljebb [code]4[/code] méretű körvonalat jelenít meg helyesen."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "Source font size used to generate MSDF textures. Higher values allow for more precision, but are slower to render and require more memory. Only increase this value if you notice a visible lack of precision in glyph rendering. Only effective if [member multichannel_signed_distance_field] is [code]true[/code]."
+msgstr "Az MSDF-textúrák előállításához használt betűméret. A nagyobb érték pontosabb megjelenítést tesz lehetővé, de lassabb a kirajzolás, és nő a memóriaigény. Csak akkor növeld, ha az írásjegyek megjelenítésén látható pontatlanságot tapasztalsz. Csak akkor van hatása, ha a [member multichannel_signed_distance_field] értéke [code]true[/code]."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "The OpenType features to enable, disable or set a value for this font. This can be used to enable optional features provided by the font, such as ligatures or alternative glyphs. The list of supported OpenType features varies on a per-font basis."
+msgstr "A betűkészletnél be- és kikapcsolandó, illetve beállítandó OpenType-funkciók. Így engedélyezheted például a ligatúrákat vagy az alternatív írásjegyeket. A támogatott OpenType-funkciók listája betűkészletenként változik."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "If set to a positive value, overrides the oversampling factor of the viewport this font is used in. See [member Viewport.oversampling]. This value doesn't override the [code skip-lint]oversampling[/code] parameter of [code skip-lint]draw_*[/code] methods."
+msgstr "Pozitív érték esetén felülírja annak a nézetablaknak a túlmintavételezési tényezőjét, amelyben a betűkészletet használod. Lásd a [member Viewport.oversampling] tulajdonságot. Ez az érték nem írja felül a [code skip-lint]draw_*[/code] metódusok [code skip-lint]oversampling[/code] paraméterét."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "The glyph ranges to prerender. This can avoid stuttering during gameplay when new characters need to be rendered, especially if [member subpixel_positioning] is enabled. The downside of using preloading is that initial project load times will increase, as well as memory usage."
+msgstr "Az előre kirajzolandó írásjegytartományok. Ezzel elkerülhető a játék közbeni akadozás, amikor új karaktereket kell kirajzolni, különösen bekapcsolt [member subpixel_positioning] esetén. Az előtöltés megnöveli a projekt kezdeti betöltési idejét és memóriaigényét."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "Override the list of language scripts supported by this font. If left empty, this is supplied by the font metadata. There is usually no need to change this. See also [member language_support]."
+msgstr "Felülírja a betűkészlet által támogatott írásrendszerek listáját. Ha üresen hagyod, a listát a betűkészlet metaadataiból veszi át. Általában nincs szükség a módosítására. Lásd még a [member language_support] tulajdonságot."
+
+#: doc/classes/ResourceImporterDynamicFont.xml
+msgid "Subpixel positioning improves font rendering appearance, especially at smaller font sizes. The downside is that it takes more time to initially render the font, which can cause stuttering during gameplay, especially if used with large font sizes. This should be set to [b]Disabled[/b] for fonts with a pixel art appearance.\n[b]Disabled:[/b] No subpixel positioning. Lowest quality, fastest rendering.\n[b]Auto:[/b] Use subpixel positioning at small font sizes (the chosen quality varies depending on font size). Large fonts will not use subpixel positioning. This is a good tradeoff between performance and quality.\n[b]One Half of a Pixel:[/b] Always perform intermediate subpixel positioning regardless of font size. High quality, slow rendering.\n[b]One Quarter of a Pixel:[/b] Always perform precise subpixel positioning regardless of font size. Highest quality, slowest rendering.\n[b]Auto (Except Pixel Fonts):[/b] [b]Disabled[/b] for pixel style fonts (each glyph's contours contain only straight horizontal and vertical lines), [b]Auto[/b] for other fonts."
+msgstr "Az alképpontos pozicionálás főleg kis méretben javítja a betűk megjelenését. A betűk kezdeti kirajzolása hosszabb időt vesz igénybe, ezért főleg nagy betűméretnél akadozhat a játék. Pixelgrafikus betűkhöz állítsd [b]Disabled[/b] értékre.\n[b]Disabled:[/b] Az alképpontos pozicionálás ki van kapcsolva. A minőség a legalacsonyabb, a kirajzolás a leggyorsabb.\n[b]Auto:[/b] Kis betűméretnél alképpontos pozicionálást használ. A minőség a betűmérettől függ. Nagy betűméretnél kikapcsol. Egyensúlyt teremt a teljesítmény és a minőség között.\n[b]One Half of a Pixel:[/b] Betűmérettől függetlenül fél képpontos pozicionálást használ. Jó minőség, lassú kirajzolás.\n[b]One Quarter of a Pixel:[/b] Betűmérettől függetlenül negyed képpontos pozicionálást használ. A legjobb minőség, a leglassabb kirajzolás.\n[b]Auto (Except Pixel Fonts):[/b] A csak függőleges és vízszintes egyenesekből álló körvonalú, pixelgrafikus betűkészleteknél [b]Disabled[/b], a többinél [b]Auto[/b]."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Imports a bitmap font where all glyphs have the same width and height."
+msgstr "Bittérképes betűkészletet importál, amelyben az összes írásjegy azonos szélességű és magasságú."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "This image-based workflow can be easier to use than [ResourceImporterBMFont], but it requires all glyphs to have the same width and height, glyph advances and drawing offsets can be customized. This makes [ResourceImporterImageFont] most suited to fixed-width fonts.\nSee also [ResourceImporterDynamicFont]."
+msgstr "A képalapú megoldás könnyebben használható lehet, mint a [ResourceImporterBMFont]. Az írásjegyek szélességének és magasságának azonosnak kell lennie, de a rajzolási eltolásuk és a következő írásjegyig megtett távolság külön beállítható. A [ResourceImporterImageFont] így elsősorban rögzített szélességű betűkészlethez használható.\nLásd még a [ResourceImporterDynamicFont] osztályt."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Font ascent (number of pixels above the baseline). If set to [code]0[/code], half of the character height is used."
+msgstr "A betűkészlet alapvonal fölötti magassága képpontban. [code]0[/code] értéknél a karakter magasságának felét használja."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Margin applied around every imported glyph. If your font image contains guides (in the form of lines between glyphs) or if spacing between characters appears incorrect, try adjusting [member character_margin]."
+msgstr "Az egyes importált írásjegyek körüli margó. A [member character_margin] beállításával kihagyhatod a képen az írásjegyek közötti segédvonalakat, illetve korrigálhatod a köztük lévő helytelen távolságot."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "The character ranges to import from the font image. This is an array that maps each position on the image (in tile coordinates, not pixels). The font atlas is traversed from left to right and top to bottom. Characters can be specified with decimal numbers (126), hexadecimal numbers ([code]0x007e[/code] or [code]U+007e[/code]), or between single quotes ([code]'~'[/code]). Ranges can be specified with a hyphen between characters.\nFor example, [code]0-127[/code] represents the full ASCII range. It can also be written as [code]0x0000-0x007f[/code] (or [code]U+0000-U+007f[/code]). As another example, [code]' '-'~'[/code] is equivalent to [code]32-126[/code] and represents the range of printable (visible) ASCII characters.\nFor any range, the character advance and offset can be customized by appending three space-separated integer values (additional advance, x offset, y offset) to the end. For example [code]'a'-'b' 4 5 2[/code] sets the advance to [code]char_width + 4[/code] and offset to [code]Vector2(5, 2)[/code] for both `a` and `b` characters.\n[b]Note:[/b] The overall number of characters must not exceed the number of [member columns] multiplied by [member rows]. Otherwise, the font will fail to import."
+msgstr "A betűkészlet képéből importálandó karaktertartományok. Ez a tömb a kép rekeszeihez rendel karaktereket. A pozíciók rekeszkoordinátákban értendők. Az atlaszt balról jobbra, felülről lefelé járja be. A karaktereket tízes számrendszerben (126), tizenhatos számrendszerben ([code]0x007e[/code] vagy [code]U+007e[/code]), illetve aposztrófok közé téve ([code]'~'[/code]) adhatod meg. Tartomány megadásához tegyél kötőjelet a két szélső karakter közé.\nPéldául a [code]0-127[/code] a teljes ASCII-tartomány. Ezt [code]0x0000-0x007f[/code] vagy [code]U+0000-U+007f[/code] alakban is megadhatod. A [code]' '-'~'[/code] és a [code]32-126[/code] egyaránt a nyomtatható (látható) ASCII-karakterek tartományát jelöli.\nA tartomány végére három, szóközzel elválasztott egész számot írhatsz az írásjegyek lépéstávolságának és eltolásának beállításához. Ezek rendre a lépéstávolság növekménye, az X és az Y irányú eltolás. A [code]'a'-'b' 4 5 2[/code] például mind az `a`, mind a `b` karakter lépéstávolságát [code]char_width + 4[/code], eltolását pedig [code]Vector2(5, 2)[/code] értékre állítja.\n[b]Megjegyzés:[/b] A karakterek teljes száma legfeljebb a [member columns] és a [member rows] szorzata lehet. Nagyobb karakterszámnál a betűkészlet importálása sikertelen."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Number of columns in the font image. See also [member rows]."
+msgstr "A betűkészlet képének oszlopszáma. Lásd még a [member rows] tulajdonságot."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Font descent (number of pixels below the baseline). If set to [code]0[/code], half of the character height is used."
+msgstr "A betűkészlet alapvonal alatti magassága képpontban. [code]0[/code] értéknél a karakter magasságának felét használja."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "List of font fallbacks to use if a glyph isn't found in this bitmap font. Fonts at the beginning of the array are attempted first."
+msgstr "A helyettesítő betűkészletek listája arra az esetre, ha egy írásjegy hiányzik ebből a bittérképes betűkészletből. Először a tömb elején álló betűkészletekkel próbálkozik."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Margin to cut on the sides of the entire image. This can be used to cut parts of the image that contain attribution information or similar."
+msgstr "A kép szélein levágandó margó. Így eltávolíthatók például a kép készítőjét feltüntető feliratok."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Kerning pairs for the font. Kerning pair adjust the spacing between two characters.\nEach string consist of three space separated values: \"from\" string, \"to\" string and integer offset. Each combination form the two string for a kerning pair, e.g, [code]ab cd -3[/code] will create kerning pairs [code]ac[/code], [code]ad[/code], [code]bc[/code], and [code]bd[/code] with offset [code]-3[/code]. [code]\\uXXXX[/code] escape sequences can be used to add Unicode characters."
+msgstr "A betűkészlet betűköz-igazítási párjai. Ezekkel két szomszédos karakter távolsága állítható.\nMinden karakterlánc három, szóközzel elválasztott értékből áll: a bal oldali és a jobb oldali karakterek sorából, valamint egy egész számú eltolásból. A bal és a jobb oldali sor minden karakterkombinációja külön párt alkot. A [code]ab cd -3[/code] például az [code]ac[/code], [code]ad[/code], [code]bc[/code] és [code]bd[/code] párt hozza létre [code]-3[/code] eltolással. Unicode-karakterek megadásához [code]\\uXXXX[/code] escape-szekvenciák használhatók."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Number of rows in the font image. See also [member columns]."
+msgstr "A betűkészlet képén lévő sorok száma. Lásd még a [member columns] tulajdonságot."
+
+#: doc/classes/ResourceImporterImageFont.xml
+msgid "Font scaling mode."
+msgstr "A betűkészlet átméretezési módja."
+
+#: doc/classes/ResourceImporterBMFont.xml
+msgid "Imports a bitmap font in the BMFont ([code].fnt[/code]) format."
+msgstr "BMFont ([code].fnt[/code]) formátumú bittérképes betűkészletet importál."
+
+#: doc/classes/ResourceImporterBMFont.xml
+msgid "The BMFont format is a format created by the [url=https://www.angelcode.com/products/bmfont/]BMFont[/url] program. Many BMFont-compatible programs also exist, like [url=https://www.bmglyph.com/]BMGlyph[/url].\nCompared to [ResourceImporterImageFont], [ResourceImporterBMFont] supports bitmap fonts with varying glyph widths/heights.\nSee also [ResourceImporterDynamicFont]."
+msgstr "A BMFont a [url=https://www.angelcode.com/products/bmfont/]BMFont[/url] program saját formátuma. Számos más program is támogatja, például a [url=https://www.bmglyph.com/]BMGlyph[/url].\nA [ResourceImporterImageFont] importálóval ellentétben a [ResourceImporterBMFont] olyan bittérképes betűkészleteket is támogat, amelyekben az írásjegyek szélessége és magassága eltérhet.\nLásd még a [ResourceImporterDynamicFont] osztályt."
+
+#: doc/classes/ResourceImporterCSVTranslation.xml
+msgid "Imports comma-separated values as [Translation]s."
+msgstr "Vesszővel elválasztott értékeket importál [Translation] erőforrásokként."
+
+#: doc/classes/ResourceImporterCSVTranslation.xml
+msgid "- [b]Disabled[/b]: Creates a [Translation].\n- [b]Auto[/b]: Creates an [OptimizedTranslation] when possible. This makes the resulting file smaller at the cost of a small CPU overhead. Falls back to [Translation] for translations with context or plural forms."
+msgstr "- [b]Disabled[/b]: [Translation] erőforrást hoz létre.\n- [b]Auto[/b]: Lehetőség szerint [OptimizedTranslation] erőforrást hoz létre. Ezzel kisebb kimeneti fájl készül, csekély többlet processzorterhelés mellett. A kontextussal vagy többes számú alakokkal rendelkező fordításokhoz [Translation] erőforrást hoz létre."
+
+#: doc/classes/ResourceImporterCSVTranslation.xml
+msgid "The delimiter to use in the CSV file. The default value matches the common CSV convention. Tab-separated values are sometimes called TSV files."
+msgstr "A CSV-fájl mezőelválasztó karaktere. Az alapértelmezett érték a szokásos CSV-konvenciót követi. A tabulátorral elválasztott értékeket tartalmazó fájlokat TSV-fájloknak is nevezik."
+
+#: doc/classes/ResourceImporterCSVTranslation.xml
+msgid "If [code]true[/code], message keys in the CSV file are unescaped using [method String.c_unescape] during the import process."
+msgstr "Ha [code]true[/code], importáláskor a [method String.c_unescape] metódussal feloldja a CSV-fájl üzenetkulcsaiban lévő escape-szekvenciákat."
+
+#: doc/classes/ResourceImporterCSVTranslation.xml
+msgid "If [code]true[/code], message translations in the CSV file are unescaped using [method String.c_unescape] during the import process."
+msgstr "Ha [code]true[/code], importáláskor a [method String.c_unescape] metódussal feloldja a CSV-fájl fordításaiban lévő escape-szekvenciákat."
+
+#: doc/classes/ResourceImporterShaderFile.xml
+msgid "Imports native GLSL shaders (not Godot shaders) as an [RDShaderFile]."
+msgstr "A natív GLSL-árnyalók importálója. A GLSL-fájlokból [RDShaderFile] erőforrást hoz létre, és csak natív GLSL-kódot kezel."
+
+#: doc/classes/ResourceImporterShaderFile.xml
+msgid "This imports native GLSL shaders as [RDShaderFile] resources, for use with low-level [RenderingDevice] operations. This importer does [i]not[/i] handle [code].gdshader[/code] files."
+msgstr "Natív GLSL-árnyalókat importál [RDShaderFile] erőforrásként, az alacsony szintű [RenderingDevice] műveletekhez. Ez az importáló [i]nem[/i] kezeli a [code].gdshader[/code] fájlokat."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Gets the number of initial presets defined by the plugin. Use [method _get_import_options] to get the default options for the preset and [method _get_preset_name] to get the name of the preset.\nBy default, there are no presets."
+msgstr "Visszaadja a bővítményben megadott kezdeti előbeállítások számát. Az adott előbeállítás alapértelmezett opcióit az [method _get_import_options] adja vissza, a nevét pedig az [method _get_preset_name].\nAlapértelmezés szerint nincsenek előbeállítások."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Gets the name of the options preset at this index."
+msgstr "Visszaadja az adott indexű importálási előbeállítás nevét."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Gets the priority of this plugin for the recognized extension. Higher priority plugins will be preferred. The default priority is [code]1.0[/code]."
+msgstr "Visszaadja a bővítmény prioritását a felismert fájlkiterjesztéshez. A szerkesztő a magasabb prioritású bővítményt részesíti előnyben. Az alapértelmezett prioritás [code]1.0[/code]."
+
+#: doc/classes/EditorImportPlugin.xml
+msgid "Gets the list of file extensions to associate with this loader (case-insensitive). e.g. [code][\"obj\"][/code]."
+msgstr "Visszaadja az importálóhoz társított fájlkiterjesztések listáját, például [code][\"obj\"][/code]. Az egyezésnél a kis- és nagybetűk között nincs különbség."
