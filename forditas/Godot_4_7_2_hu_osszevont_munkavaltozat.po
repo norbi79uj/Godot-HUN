@@ -73566,3 +73566,203 @@ msgstr "Egy jelenet alerőforrásainak előtöltésére szolgáló csomópont."
 #: doc/classes/ResourcePreloader.xml
 msgid "Returns the resource associated to [param name]."
 msgstr "Visszaadja a [param name] névhez tartozó erőforrást."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Identifies a supported export platform, and internally provides the functionality of exporting to that platform."
+msgstr "Egy támogatott exportálási platformot képvisel, és biztosítja a rá történő exportálás műveleteit."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Base resource that provides the functionality of exporting a release build of a project to a platform, from the editor. Stores platform-specific metadata such as the name and supported features of the platform, and performs the exporting of projects, PCK files, and ZIP files. Uses an export template for the platform provided at the time of project exporting.\nUsed in scripting by [EditorExportPlugin] to configure platform-specific customization of scenes and resources. See [method EditorExportPlugin._begin_customize_scenes] and [method EditorExportPlugin._begin_customize_resources] for more details."
+msgstr "A projekt kiadási változatának adott platformra exportálását végző erőforrás alaposztálya. A platformra jellemző metaadatokat, például a platform nevét és támogatott funkcióit tárolja. Projekteket, PCK- és ZIP-fájlokat exportál az exportáláskor megadott platformsablonnal.\nSzkriptekben az [EditorExportPlugin] használja a jelenetek és erőforrások platformfüggő testreszabásához. Lásd az [method EditorExportPlugin._begin_customize_scenes] és az [method EditorExportPlugin._begin_customize_resources] metódust."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Adds a message to the export log that will be displayed when exporting ends."
+msgstr "Üzenetet ad az exportnaplóhoz. Az üzenet az exportálás végén jelenik meg."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Clears the export log."
+msgstr "Kiüríti az exportnaplót."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Create a new preset for this platform."
+msgstr "Új exportprofilt hoz létre ehhez a platformhoz."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Creates a PCK archive at [param path] for the specified [param preset]."
+msgstr "PCK-archívumot hoz létre a megadott [param preset] exportprofil alapján a [param path] útvonalon."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Creates a full project at [param path] for the specified [param preset]. If [param notify] is [code]true[/code], plugins using [method EditorExportPlugin._export_begin] will be called during the process."
+msgstr "Exportálja a teljes projektet a [param path] útvonalra a megadott [param preset] exportprofil alapján. Ha a [param notify] értéke [code]true[/code], közben meghívja a bővítmények [method EditorExportPlugin._export_begin] metódusát."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Exports project files for the specified preset. This method can be used to implement custom export format, other than PCK and ZIP. One of the callbacks is called for each exported file.\n[param save_cb] is called for all exported files and have the following arguments: [code]file_path: String[/code], [code]file_data: PackedByteArray[/code], [code]file_index: int[/code], [code]file_count: int[/code], [code]encryption_include_filters: PackedStringArray[/code], [code]encryption_exclude_filters: PackedStringArray[/code], [code]encryption_key: PackedByteArray[/code].\n[param shared_cb] is called for exported native shared/static libraries and have the following arguments: [code]file_path: String[/code], [code]tags: PackedStringArray[/code], [code]target_folder: String[/code].\n[b]Note:[/b] [code]file_index[/code] and [code]file_count[/code] are intended for progress tracking only and aren't necessarily unique and precise."
+msgstr "Exportálja a projektfájlokat a megadott exportprofil szerint. Ezzel a metódussal a PCK- és ZIP-formátumon kívül egyéni exportformátum is megvalósítható. Minden exportált fájlhoz meghívja az egyik visszahívást.\nA [param save_cb] visszahívást minden exportált fájlhoz meghívja a következő argumentumokkal: [code]file_path: String[/code], [code]file_data: PackedByteArray[/code], [code]file_index: int[/code], [code]file_count: int[/code], [code]encryption_include_filters: PackedStringArray[/code], [code]encryption_exclude_filters: PackedStringArray[/code] és [code]encryption_key: PackedByteArray[/code].\nA [param shared_cb] visszahívást az exportált natív megosztott vagy statikus könyvtárakhoz hívja meg a következő argumentumokkal: [code]file_path: String[/code], [code]tags: PackedStringArray[/code] és [code]target_folder: String[/code].\n[b]Megjegyzés:[/b] A [code]file_index[/code] és a [code]file_count[/code] kizárólag az előrehaladás jelzésére szolgál. Az értékük nem feltétlenül egyedi vagy pontos."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Create a ZIP archive at [param path] for the specified [param preset]."
+msgstr "ZIP-archívumot hoz létre a megadott [param preset] exportprofil alapján a [param path] útvonalon."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Locates export template for the platform, and returns [Dictionary] with the following keys: [code]path: String[/code] and [code]error: String[/code]. This method is provided for convenience and custom export platforms aren't required to use it or keep export templates stored in the same way official templates are."
+msgstr "Megkeresi a platform exportsablonját, és egy [Dictionary] szótárban adja vissza a [code]path: String[/code] és az [code]error: String[/code] mezőt. Az egyéni exportplatformok számára ez kényelmi metódus. A saját sablonjaikat más módon is tárolhatják és kereshetik meg, mint a hivatalos platformok."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Generates array of command line arguments for the default export templates for the debug flags and editor settings."
+msgstr "Előállítja az alapértelmezett exportsablonok parancssori argumentumainak tömbjét a hibakeresési jelzők és a szerkesztő beállításai alapján."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns array of [EditorExportPreset]s for this platform."
+msgstr "Tömbben adja vissza a platform [EditorExportPreset] exportprofiljait."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns array of core file names that always should be exported regardless of preset config."
+msgstr "Visszaadja azoknak az alapvető fájloknak a nevét, amelyeket az exportprofil beállításaitól függetlenül mindig exportálni kell."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns additional files that should always be exported regardless of preset configuration, and are not part of the project source. The returned [Dictionary] contains filename keys ([String]) and their corresponding raw data ([PackedByteArray])."
+msgstr "Visszaadja a projekt forrásához nem tartozó kiegészítő fájlokat, amelyeket az exportprofil beállításaitól függetlenül mindig exportálni kell. Az eredményül kapott [Dictionary] kulcsai a fájlnevek ([String]), az értékei a hozzájuk tartozó nyers adatok ([PackedByteArray])."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns the message category for the message with the given [param index]."
+msgstr "Visszaadja a megadott [param index] indexű üzenet kategóriáját."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns the number of messages in the export log."
+msgstr "Visszaadja az exportnaplóban szereplő üzenetek számát."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns the text for the message with the given [param index]."
+msgstr "Visszaadja a megadott [param index] indexű üzenet szövegét."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns the type for the message with the given [param index]."
+msgstr "Visszaadja a megadott [param index] indexű üzenet típusát."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Returns most severe message type currently present in the export log."
+msgstr "Visszaadja az exportnaplóban szereplő legsúlyosabb üzenettípust."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Message type for informational messages that have no effect on the export."
+msgstr "Tájékoztató üzenet típusa. Az ilyen üzenet nincs hatással az exportálásra."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Message type for warning messages that should be addressed but still allow to complete the export."
+msgstr "Figyelmeztető üzenet típusa. A jelzett problémával foglalkozni kell, de az exportálás ettől még befejezhető."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Flag is set if the \"Visible Collision Shapes\" remote debug option is enabled. If set, [method gen_export_flags] will append the [code]--debug-collisions[/code] command line argument to the returned list."
+msgstr "A jelző akkor van beállítva, ha a távoli hibakeresés „Látható ütközési alakzatok” beállítása aktív. Ilyenkor a [method gen_export_flags] hozzáadja a [code]--debug-collisions[/code] parancssori argumentumot a visszaadott listához."
+
+#: doc/classes/EditorExportPlatform.xml
+msgid "Flag is set if the \"Visible Navigation\" remote debug option is enabled. If set, [method gen_export_flags] will append the [code]--debug-navigation[/code] command line argument to the returned list."
+msgstr "A jelző akkor van beállítva, ha a távoli hibakeresés „Látható navigáció” beállítása aktív. Ilyenkor a [method gen_export_flags] hozzáadja a [code]--debug-navigation[/code] parancssori argumentumot a visszaadott listához."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Exporter for Windows."
+msgstr "Exportáló Windowshoz."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "The Windows exporter customizes how a Windows build is handled. In the editor's \"Export\" window, it is created when adding a new \"Windows\" preset."
+msgstr "A Windows-exportáló a Windowsra készült változat összeállítását szabályozza. A szerkesztő „Exportálás” ablakában új „Windows” exportprofil hozzáadásakor jön létre."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Console wrapper icon file. If left empty, it will fallback to [member application/icon], then to [member ProjectSettings.application/config/windows_native_icon], and lastly, [member ProjectSettings.application/config/icon]."
+msgstr "A konzolindító ikonfájlja. Ha nincs megadva, sorrendben az [member application/icon], a [member ProjectSettings.application/config/windows_native_icon], majd a [member ProjectSettings.application/config/icon] értékét veszi alapul."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Copyright notice for the bundle visible to the user. Optional. See [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url]."
+msgstr "A felhasználó számára látható szerzői jogi megjegyzés. Opcionális. Lásd a [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If [code]true[/code], and [member application/export_d3d12] is set, the Agility SDK DLLs will be stored in arch-specific subdirectories."
+msgstr "Ha [code]true[/code], és az [member application/export_d3d12] beállítás engedélyezi az exportálásukat, az Agility SDK DLL-fájljai architektúránként külön alkönyvtárba kerülnek."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If set to [code]1[/code], ANGLE libraries are exported with the exported application. If set to [code]0[/code], ANGLE libraries are exported only if [member ProjectSettings.rendering/gl_compatibility/driver] is set to [code]\"opengl3_angle\"[/code]."
+msgstr "[code]1[/code] esetén az ANGLE könyvtárait az alkalmazással együtt exportálja. [code]0[/code] esetén csak akkor exportálja őket, ha a [member ProjectSettings.rendering/gl_compatibility/driver] értéke [code]\"opengl3_angle\"[/code]."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If set to [code]1[/code], the Direct3D 12 runtime libraries (Agility SDK, PIX) are exported with the exported application. If set to [code]0[/code], Direct3D 12 libraries are exported only if [member ProjectSettings.rendering/rendering_device/driver] is set to [code]\"d3d12\"[/code]."
+msgstr "[code]1[/code] esetén a Direct3D 12 futtatókörnyezeti könyvtárait (Agility SDK, PIX) az alkalmazással együtt exportálja. [code]0[/code] esetén csak akkor exportálja őket, ha a [member ProjectSettings.rendering/rendering_device/driver] értéke [code]\"d3d12\"[/code]."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Version number of the file. Falls back to [member ProjectSettings.application/config/version] if left empty. See [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url]."
+msgstr "A fájl verziószáma. Ha üres, a [member ProjectSettings.application/config/version] értékét használja. Lásd a [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Application icon file. If left empty, it will fallback to [member ProjectSettings.application/config/windows_native_icon], and then to [member ProjectSettings.application/config/icon]."
+msgstr "Az alkalmazás ikonfájlja. Ha üres, először a [member ProjectSettings.application/config/windows_native_icon], majd a [member ProjectSettings.application/config/icon] értékét használja."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Interpolation method used to resize application icon."
+msgstr "Az alkalmazás ikonjának átméretezéséhez használt interpolációs eljárás."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If enabled, icon and metadata of the exported executable is set according to the other [code]application/*[/code] values."
+msgstr "Bekapcsolva a többi [code]application/*[/code] beállítás alapján állítja be az exportált futtatható fájl ikonját és metaadatait."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Application version visible to the user. Falls back to [member ProjectSettings.application/config/version] if left empty. See [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url]."
+msgstr "A felhasználó számára látható alkalmazásverzió. Ha üres, a [member ProjectSettings.application/config/version] értékét használja. Lásd a [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Trademarks and registered trademarks that apply to the file. Optional. See [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url]."
+msgstr "A fájlhoz kapcsolódó védjegyek és bejegyzett védjegyek. Opcionális. Lásd a [url=https://learn.microsoft.com/en-us/windows/win32/menurc/stringfileinfo-block]StringFileInfo[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Application executable architecture.\nSupported architectures: [code]x86_32[/code], [code]x86_64[/code], and [code]arm64[/code]."
+msgstr "Az alkalmazás futtatható fájljának architektúrája.\nTámogatott architektúrák: [code]x86_32[/code], [code]x86_64[/code] és [code]arm64[/code]."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If [code]true[/code], project resources are embedded into the executable."
+msgstr "Ha [code]true[/code], beágyazza a projekt erőforrásait a futtatható fájlba."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Array of the additional command line arguments passed to the code signing tool. See [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url]."
+msgstr "A kódaláíró eszköznek átadott további parancssori argumentumok tömbje. Lásd a [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Description of the signed content. See [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url]."
+msgstr "Az aláírt tartalom leírása. Lásd a [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Digest algorithm to use for creating signature. See [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url]."
+msgstr "Az aláíráshoz használt kivonatoló algoritmus. Lásd a [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If [code]true[/code], executable signing is enabled."
+msgstr "Ha [code]true[/code], engedélyezi a futtatható fájl aláírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "PKCS #12 certificate file used to sign executable or certificate SHA-1 hash (if [member codesign/identity_type] is set to \"Use certificate store\"). See [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url].\nCan be overridden with the environment variable [code]GODOT_WINDOWS_CODESIGN_IDENTITY[/code]."
+msgstr "A futtatható fájl aláírásához használt PKCS #12 tanúsítványfájl vagy a tanúsítvány SHA-1 ujjlenyomata, ha a [member codesign/identity_type] beállítása „Use certificate store”. Lásd a [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url] leírását.\nA [code]GODOT_WINDOWS_CODESIGN_IDENTITY[/code] környezeti változóval felülírható."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Type of identity to use. See [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url].\nCan be overridden with the environment variable [code]GODOT_WINDOWS_CODESIGN_IDENTITY_TYPE[/code]."
+msgstr "Az aláíráshoz használt azonosító típusa. Lásd a [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url] leírását.\nA [code]GODOT_WINDOWS_CODESIGN_IDENTITY_TYPE[/code] környezeti változóval felülírható."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Password for the certificate file used to sign executable. See [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url].\nCan be overridden with the environment variable [code]GODOT_WINDOWS_CODESIGN_PASSWORD[/code]."
+msgstr "A futtatható fájl aláírásához használt tanúsítványfájl jelszava. Lásd a [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url] leírását.\nA [code]GODOT_WINDOWS_CODESIGN_PASSWORD[/code] környezeti változóval felülírható."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If [code]true[/code], time-stamp is added to the signature. See [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url]."
+msgstr "Ha [code]true[/code], az aláíráshoz időbélyeget ad. Lásd a [url=https://learn.microsoft.com/en-us/dotnet/framework/tools/signtool-exe]Sign Tool[/url] leírását."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "Path to the custom export template. If left empty, default template is used."
+msgstr "Az egyéni exportsablon útvonala. Ha üres, az alapértelmezett sablont használja."
+
+#: platform/windows/doc_classes/EditorExportPlatformWindows.xml
+msgid "If [code]true[/code], shaders will be compiled and embedded in the application. This option is only supported when using the Forward+ and Mobile renderers.\n[b]Note:[/b] When exporting as a dedicated server, the shader baker is always disabled since no rendering is performed."
+msgstr "Ha [code]true[/code], lefordítja és az alkalmazásba ágyazza az árnyalókat. Ez a beállítás csak a Forward+ és a Mobile renderelővel használható.\n[b]Megjegyzés:[/b] Dedikált kiszolgáló exportálásakor az árnyalók előfordítása mindig ki van kapcsolva, mert nincs képi megjelenítés."
+
+#: platform/linuxbsd/doc_classes/EditorExportPlatformLinuxBSD.xml
+msgid "Exporter for Linux/BSD."
+msgstr "Exportáló Linuxhoz és BSD-hez."
+
+#: platform/macos/doc_classes/EditorExportPlatformMacOS.xml
+msgid "Exporter for macOS."
+msgstr "Exportáló macOS-hez."
