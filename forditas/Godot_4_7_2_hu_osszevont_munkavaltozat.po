@@ -75366,3 +75366,203 @@ msgstr "Frissíti a 2D és 3D szerkesztő nézetablakának fedőrétegeit. Ennek
 #: doc/classes/EditorPlugin.xml
 msgid "The toolbar that appears when 3D editor is active."
 msgstr "A 3D szerkesztő megnyitásakor látható eszköztár."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Plugin for adding custom property editors on the inspector."
+msgstr "Bővítmény egyéni tulajdonságszerkesztők hozzáadásához a tulajdonságpanelen."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "[EditorInspectorPlugin] allows adding custom property editors to [EditorInspector].\nWhen an object is edited, the [method _can_handle] function is called and must return [code]true[/code] if the object type is supported.\nIf supported, the function [method _parse_begin] will be called, allowing to place custom controls at the beginning of the class.\nSubsequently, the [method _parse_category] and [method _parse_property] are called for every category and property. They offer the ability to add custom controls to the inspector too.\nFinally, [method _parse_end] will be called.\nOn each of these calls, the \"add\" functions can be called.\nTo use [EditorInspectorPlugin], register it using the [method EditorPlugin.add_inspector_plugin] method first."
+msgstr "Az [EditorInspectorPlugin] egyéni tulajdonságszerkesztők hozzáadását teszi lehetővé az [EditorInspector] panelen.\nObjektum szerkesztésekor a motor meghívja az [method _can_handle] metódust. Ennek [code]true[/code] értéket kell visszaadnia, ha az objektum típusa támogatott.\nTámogatott típusnál a motor meghívja az [method _parse_begin] metódust. Ekkor egyéni vezérlőelemek helyezhetők el az osztály tulajdonságlistájának elején.\nEzután minden kategóriánál az [method _parse_category], minden tulajdonságnál pedig az [method _parse_property] metódus fut le. Ezekből is hozzáadhatók egyéni vezérlőelemek a tulajdonságpanelhez.\nVégül az [method _parse_end] metódus fut le.\nE hívások során használhatók a vezérlőelemek hozzáadására szolgáló metódusok.\nAz [EditorInspectorPlugin] használatához először regisztráld a bővítményt az [method EditorPlugin.add_inspector_plugin] metódussal."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Returns [code]true[/code] if this object can be handled by this plugin."
+msgstr "[code]true[/code] értéket ad vissza, ha a bővítmény kezelni tudja ezt az objektumot."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Called to allow adding controls at the beginning of the property list for [param object]."
+msgstr "A motor azért hívja meg, hogy vezérlőelemeket adhass a [param object] tulajdonságlistájának elejéhez."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Called to allow adding controls at the beginning of a category in the property list for [param object]."
+msgstr "A motor azért hívja meg, hogy vezérlőelemeket adhass a [param object] tulajdonságlistájában lévő kategória elejéhez."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Called to allow adding controls at the end of the property list for [param object]."
+msgstr "A motor azért hívja meg, hogy vezérlőelemeket adhass a [param object] tulajdonságlistájának végéhez."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Called to allow adding controls at the beginning of a group or a sub-group in the property list for [param object]."
+msgstr "A motor azért hívja meg, hogy vezérlőelemeket adhass a [param object] tulajdonságlistájában lévő csoport vagy alcsoport elejéhez."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Called to allow adding property-specific editors to the property list for [param object]. The added editor control must extend [EditorProperty]. Returning [code]true[/code] removes the built-in editor for this property, otherwise allows to insert a custom editor before the built-in one."
+msgstr "A motor azért hívja meg, hogy egy adott tulajdonsághoz egyéni szerkesztőt adhass a [param object] tulajdonságlistájában. A hozzáadott szerkesztő vezérlőelemének az [EditorProperty] osztályból kell származnia. Ha [code]true[/code] értéket adsz vissza, a beépített szerkesztő kimarad ennél a tulajdonságnál. Egyébként az egyéni szerkesztő a beépített elé kerülhet."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Adds a custom control, which is not necessarily a property editor."
+msgstr "Egyéni vezérlőelemet ad hozzá. Az elemnek nem kell tulajdonságszerkesztőnek lennie."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Adds a property editor for an individual property. The [param editor] control must extend [EditorProperty].\nThere can be multiple property editors for a property. If [param add_to_end] is [code]true[/code], this newly added editor will be displayed after all the other editors of the property whose [param add_to_end] is [code]false[/code]. For example, the editor uses this parameter to add an \"Edit Region\" button for [member Sprite2D.region_rect] below the regular [Rect2] editor.\n[param label] can be used to choose a custom label for the property editor in the inspector. If left empty, the label is computed from the name of the property instead."
+msgstr "Szerkesztőt ad hozzá egy adott tulajdonsághoz. A [param editor] vezérlőelemnek az [EditorProperty] osztályból kell származnia.\nEgy tulajdonsághoz több szerkesztő is tartozhat. Ha a [param add_to_end] értéke [code]true[/code], az új szerkesztő azok után jelenik meg, amelyeknél a [param add_to_end] értéke [code]false[/code]. A szerkesztő például így helyezi a [member Sprite2D.region_rect] „Régió szerkesztése” gombját a szokásos [Rect2] szerkesztő alá.\nA [param label] paraméterrel saját feliratot adhatsz a tulajdonságpanelen megjelenő szerkesztőnek. Ha üresen hagyod, a felirat a tulajdonság nevéből készül."
+
+#: doc/classes/EditorInspectorPlugin.xml
+msgid "Adds an editor that allows modifying multiple properties. The [param editor] control must extend [EditorProperty]."
+msgstr "Több tulajdonság együttes módosítására alkalmas szerkesztőt ad hozzá. A [param editor] vezérlőelemnek az [EditorProperty] osztályból kell származnia."
+
+#: doc/classes/EditorProperty.xml
+msgid "Custom control for editing properties that can be added to the [EditorInspector]."
+msgstr "Egyéni tulajdonságszerkesztő vezérlőelem az [EditorInspector] panelhez."
+
+#: doc/classes/EditorProperty.xml
+msgid "A custom control for editing properties that can be added to the [EditorInspector]. It is added via [EditorInspectorPlugin]."
+msgstr "Egyéni vezérlőelem az [EditorInspector] panelen megjelenő tulajdonságok szerkesztéséhez. Az [EditorInspectorPlugin] segítségével adható hozzá."
+
+#: doc/classes/EditorProperty.xml
+msgid "Called when the read-only status of the property is changed. It may be used to change custom controls into a read-only or modifiable state."
+msgstr "A motor akkor hívja meg, amikor változik a tulajdonság írásvédettsége. Ezzel az egyéni vezérlőelemek írásvédetté vagy ismét szerkeszthetővé tehetők."
+
+#: doc/classes/EditorProperty.xml
+msgid "When this virtual function is called, you must update your editor."
+msgstr "Amikor a motor meghívja ezt a virtuális metódust, frissítsd az egyéni szerkesztőt."
+
+#: doc/classes/EditorProperty.xml
+msgid "If any of the controls added can gain keyboard focus, add it here. This ensures that focus will be restored if the inspector is refreshed."
+msgstr "Itt regisztráld azokat a hozzáadott vezérlőelemeket, amelyek billentyűzetfókuszt kaphatnak. Így a tulajdonságpanel frissítése után visszaáll a fókusz."
+
+#: doc/classes/EditorProperty.xml
+msgid "Draw property as not selected. Used by the inspector."
+msgstr "Kijelölés nélkül rajzolja ki a tulajdonságot. A tulajdonságpanel használja."
+
+#: doc/classes/EditorProperty.xml
+msgid "If one or several properties have changed, this must be called. [param field] is used in case your editor can modify fields separately (as an example, Vector3.x). The [param changing] argument avoids the editor requesting this property to be refreshed (leave as [code]false[/code] if unsure)."
+msgstr "Hívd meg ezt a metódust, ha egy vagy több tulajdonság megváltozott. A [param field] akkor használható, ha a szerkesztő külön mezőket is módosíthat, például a Vector3.x értékét. A [param changing] argumentummal elkerülhető, hogy a szerkesztő kérje a tulajdonság frissítését. Ha bizonytalan vagy, hagyd [code]false[/code] értéken."
+
+#: doc/classes/EditorProperty.xml
+msgid "Returns the edited object.\n[b]Note:[/b] This method could return [code]null[/code] if the editor has not yet been associated with a property. However, in [method _update_property] and [method _set_read_only], this value is [i]guaranteed[/i] to be non-[code]null[/code]."
+msgstr "Visszaadja a szerkesztett objektumot.\n[b]Megjegyzés:[/b] A metódus [code]null[/code] értéket is visszaadhat, ha a szerkesztő még nem tartozik tulajdonsághoz. Az [method _update_property] és az [method _set_read_only] metódusban azonban [i]garantáltan[/i] eltér [code]null[/code] értéktől."
+
+#: doc/classes/EditorProperty.xml
+msgid "Returns [code]true[/code] if property is drawn as selected. Used by the inspector."
+msgstr "[code]true[/code] értéket ad vissza, ha a tulajdonság kijelöltként jelenik meg. A tulajdonságpanel használja."
+
+#: doc/classes/EditorProperty.xml
+msgid "Draw property as selected. Used by the inspector."
+msgstr "Kijelöltként rajzolja ki a tulajdonságot. A tulajdonságpanel használja."
+
+#: doc/classes/EditorProperty.xml
+msgid "Puts the [param editor] control below the property label. The control must be previously added using [method Node.add_child]."
+msgstr "A [param editor] vezérlőelemet a tulajdonság felirata alá helyezi. A vezérlőelemet előtte hozzá kell adni a [method Node.add_child] metódussal."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to a control that will be used as a reference to calculate the size of the label."
+msgstr "A tulajdonságpanel használja. Megadja, melyik vezérlőelem alapján számítsa ki a felirat méretét."
+
+#: doc/classes/EditorProperty.xml
+msgid "Assigns object and property to edit."
+msgstr "Megadja a szerkesztendő objektumot és tulajdonságot."
+
+#: doc/classes/EditorProperty.xml
+msgid "Forces a refresh of the property display."
+msgstr "Azonnal frissíti a tulajdonság megjelenítését."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property is checkable."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonsághoz jelölőnégyzet tartozik."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property is checked."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonság jelölőnégyzete be van jelölve."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property can be deleted by the user."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a felhasználó törölheti a tulajdonságot."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property background is drawn."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonság háttere látható."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property label is drawn."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonság felirata látható."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property is drawn with the editor theme's warning color. This is used for editable children's properties."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonságot a szerkesztő témájának figyelmeztető színével jeleníti meg. A szerkeszthető gyermekcsomópontok tulajdonságainál használatos."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property can add keys for animation."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonsághoz animációs kulcsok adhatók."
+
+#: doc/classes/EditorProperty.xml
+msgid "Set this property to change the label (if you want to show one)."
+msgstr "Itt módosíthatod a tulajdonság feliratát, ha szeretnél feliratot megjeleníteni."
+
+#: doc/classes/EditorProperty.xml
+msgid "Space distribution ratio between the label and the editing field."
+msgstr "A felirat és a szerkesztőmező közötti helyelosztás aránya."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property is read-only."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonság csak olvasható."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property is selectable."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonság kijelölhető."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by the inspector, set to [code]true[/code] when the property is using folding."
+msgstr "A tulajdonságpanel [code]true[/code] értékre állítja, ha a tulajdonság összecsukható."
+
+#: doc/classes/EditorProperty.xml
+msgid "Emit it if you want multiple properties modified at the same time. Do not use if added via [method EditorInspectorPlugin._parse_property]."
+msgstr "Bocsásd ki ezt a jelzést, ha több tulajdonságot szeretnél egyszerre módosítani. Ha a szerkesztőt az [method EditorInspectorPlugin._parse_property] metódusban adtad hozzá, ne használd."
+
+#: doc/classes/EditorProperty.xml
+msgid "Used by sub-inspectors. Emit it if what was selected was an Object ID."
+msgstr "A beágyazott tulajdonságpanelek használják. Bocsásd ki, ha egy objektumazonosítót választottak ki."
+
+#: doc/classes/EditorProperty.xml
+msgid "Emitted when the revertability (i.e., whether it has a non-default value and thus is displayed with a revert icon) of a property has changed."
+msgstr "Akkor bocsátja ki a jelzést, amikor egy tulajdonság visszaállíthatósága változik, vagyis amikor az értéke eltérni kezd az alapértelmezettől, vagy ismét megegyezik vele. A visszaállítás ikonja ennek megfelelően jelenik meg vagy tűnik el."
+
+#: doc/classes/EditorProperty.xml
+msgid "Do not emit this manually, use the [method emit_changed] method instead."
+msgstr "A jelzés kézi kibocsátása helyett az [method emit_changed] metódust használd."
+
+#: doc/classes/EditorProperty.xml
+msgid "Emit it if you want to add this value as an animation key (check for keying being enabled first)."
+msgstr "Bocsásd ki, ha animációs kulcsot szeretnél hozzáadni ezzel az értékkel. Előtte ellenőrizd, hogy a kulcsok felvétele engedélyezett-e."
+
+#: doc/classes/EditorProperty.xml
+msgid "Emit it if you want to key a property with a single value."
+msgstr "Bocsásd ki, ha egy adott értékkel szeretnél animációs kulcsot felvenni a tulajdonsághoz."
+
+#: doc/classes/EditorProperty.xml
+msgid "Emitted when a setting override for the current project is requested."
+msgstr "Akkor bocsátja ki a jelzést, amikor az aktuális projekthez egy beállítás felülírását kérik."
+
+#: doc/classes/EditorProperty.xml
+msgid "Emit it if you want to mark (or unmark) the value of a property for being saved regardless of being equal to the default value.\nThe default value is the one the property will get when the node is just instantiated and can come from an ancestor scene in the inheritance/instantiation chain, a script or a builtin class."
+msgstr "Bocsásd ki, ha rögzíteni szeretnéd egy tulajdonság értékét, hogy akkor is mentésre kerüljön, ha egyezik az alapértelmezett értékkel. Ugyanezzel a jelzéssel a rögzítés meg is szüntethető.\nAz alapértelmezett értéket a csomópont a példányosításakor kapja. Származhat az öröklési vagy példányosítási lánc egyik felmenő jelenetéből, szkriptből vagy beépített osztályból."
+
+#: doc/classes/EditorProperty.xml
+msgid "If you want a sub-resource to be edited, emit this signal with the resource."
+msgstr "Ha egy alerőforrást szeretnél szerkesztésre megnyitni, ezzel az erőforrással bocsásd ki a jelzést."
+
+#: doc/classes/EditorProperty.xml
+msgid "Emitted when selected. Used internally."
+msgstr "A kijelöléskor kibocsátott belső jelzés."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Resource filesystem, as the editor sees it."
+msgstr "Az erőforrások fájlrendszere a szerkesztő nézetében."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "This object holds information of all resources in the filesystem, their types, etc.\n[b]Note:[/b] This class shouldn't be instantiated directly. Instead, access the singleton using [method EditorInterface.get_resource_filesystem]."
+msgstr "A fájlrendszer erőforrásainak adatait, típusait és egyéb jellemzőit tárolja.\n[b]Megjegyzés:[/b] Ebből az osztályból ne hozz létre közvetlenül példányt. Az egypéldányos objektumot az [method EditorInterface.get_resource_filesystem] metódussal éred el."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Gets the root directory object."
+msgstr "Visszaadja a fájlrendszer gyökérkönyvtárát képviselő objektumot."
