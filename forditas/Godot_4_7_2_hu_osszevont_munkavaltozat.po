@@ -75166,3 +75166,203 @@ msgstr "A felhasználó fotókönyvtárához való hozzáférés kérésekor meg
 #: platform/ios/doc_classes/EditorExportPlatformIOS.xml
 msgid "The reasons your app use user defaults API. See [url=https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api]Describing use of required reason API[/url]."
 msgstr "Az indokok, amelyek miatt az alkalmazás a felhasználói beállításokat kezelő API-t használja. Lásd az [url=https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api]Az indokláshoz kötött API-k használatának dokumentálása[/url] című útmutatót."
+
+#: doc/classes/EditorInterface.xml
+msgid "Returns the amount of degrees the 3D editor's rotational snapping is set to."
+msgstr "Visszaadja a 3D szerkesztőben beállított forgatási illesztés lépésközét fokban."
+
+#: doc/classes/EditorInterface.xml
+msgid "Returns the amount of units the 3D editor's scale snapping is set to."
+msgstr "Visszaadja a 3D szerkesztőben beállított méretezési illesztés lépésközét."
+
+#: doc/classes/EditorInterface.xml
+msgid "Returns the amount of units the 3D editor's translation snapping is set to."
+msgstr "Visszaadja a 3D szerkesztőben beállított eltolási illesztés lépésközét."
+
+#: doc/classes/EditorInterface.xml
+msgid "Returns [code]true[/code] if the 3D editor currently has snapping mode enabled, and [code]false[/code] otherwise."
+msgstr "[code]true[/code] értéket ad vissza, ha a 3D szerkesztő illesztési módja be van kapcsolva, egyébként [code]false[/code] értéket ad."
+
+#: doc/classes/EditorInterface.xml
+msgid "Pops up an editor dialog for creating an object.\nThe [param callback] must take a single argument of type [String], which will contain the type name of the selected object (or the script path of the type, if the type is created from a script), or be an empty string if no item is selected.\nThe [param base_type] specifies the base type of objects to display. For example, if you set this to \"Resource\", all types derived from [Resource] will display in the create dialog.\nThe [param current_type] will be passed in the search box of the create dialog, and the specified type can be immediately selected when the dialog pops up. If the [param current_type] is not derived from [param base_type], there will be no result of the type in the dialog.\nThe [param dialog_title] allows you to define a custom title for the dialog. This is useful if you want to accurately hint the usage of the dialog. If the [param dialog_title] is an empty string, the dialog will use \"Create New 'Base Type'\" as the default title.\nThe [param type_blocklist] contains a list of type names, and the types in the blocklist will be hidden from the create dialog.\n[b]Note:[/b] Trying to list the base type in the [param type_blocklist] will hide all types derived from the base type from the create dialog."
+msgstr "Megnyitja a szerkesztő objektumlétrehozó párbeszédablakát.\nA [param callback] visszahívás egyetlen [String] típusú argumentumot fogad. Ez a kiválasztott objektum típusneve, szkriptből létrehozott típusnál pedig a szkript útvonala. Ha nem választottak elemet, az argumentum üres.\nA [param base_type] adja meg a megjelenítendő objektumok alaptípusát. A „Resource” érték például a [Resource] összes származtatott típusát megjeleníti a párbeszédablakban.\nA [param current_type] bekerül a keresőmezőbe, így a párbeszédablak megnyitásakor rögtön kiválasztható a megadott típus. Ha a [param current_type] nem a [param base_type] leszármazottja, a típus nem jelenik meg a találatok között.\nA [param dialog_title] paraméterrel saját címet adhatsz, amely jelzi a párbeszédablak célját. Ha a [param dialog_title] üres, az alapértelmezett cím az új alaptípus létrehozására utal.\nA [param type_blocklist] a párbeszédablakban elrejtendő típusok neveit tartalmazza.\n[b]Megjegyzés:[/b] Ha a [param type_blocklist] magát az alaptípust is tartalmazza, az összes leszármazott típust elrejti."
+
+#: doc/classes/EditorInterface.xml
+msgid "Pops up an editor dialog for selecting a method from [param object]. The [param callback] must take a single argument of type [String] which will contain the name of the selected method or be empty if the dialog is canceled. If [param current_value] is provided, the method will be selected automatically in the method list, if it exists."
+msgstr "Megnyitja a szerkesztő párbeszédablakát a [param object] egyik metódusának kiválasztásához. A [param callback] visszahívás egyetlen [String] típusú argumentumot fogad, amely a kiválasztott metódus neve. A párbeszédablak megszakításakor ez üres. Ha megadod a [param current_value] értékét, és a metódus szerepel a listában, automatikusan kijelöli."
+
+#: doc/classes/EditorInterface.xml
+msgid "Pops up an editor dialog for quick selecting a resource file. The [param callback] must take a single argument of type [String] which will contain the path of the selected resource or be empty if the dialog is canceled. If [param base_types] is provided, the dialog will only show resources that match these types. Only types deriving from [Resource] are supported."
+msgstr "Megnyitja a szerkesztő párbeszédablakát egy erőforrásfájl gyors kiválasztásához. A [param callback] visszahívás egyetlen [String] típusú argumentumot fogad, amely a kiválasztott erőforrás útvonala. A párbeszédablak megszakításakor ez üres. A [param base_types] megadásakor csak az ezeknek megfelelő erőforrások jelennek meg. A párbeszédablak a [Resource] osztályból származó típusokat támogatja."
+
+#: doc/classes/EditorInterface.xml
+msgid "Restarts the editor. This closes the editor and then opens the same project. If [param save] is [code]true[/code], the project will be saved before restarting."
+msgstr "Újraindítja a szerkesztőt. Bezárás után ugyanazt a projektet nyitja meg ismét. Ha a [param save] értéke [code]true[/code], újraindítás előtt menti a projektet."
+
+#: doc/classes/EditorInterface.xml
+msgid "Saves the currently active scene. Returns either [constant OK] or [constant ERR_CANT_CREATE]."
+msgstr "Menti az aktuális jelenetet. [constant OK] vagy [constant ERR_CANT_CREATE] értéket ad vissza."
+
+#: doc/classes/EditorInterface.xml
+msgid "Saves the currently active scene as a file at [param path]."
+msgstr "Az aktuális jelenetet fájlba menti a [param path] útvonalon."
+
+#: doc/classes/EditorInterface.xml
+msgid "Selects the file, with the path provided by [param file], in the FileSystem dock."
+msgstr "Kijelöli a [param file] útvonalon megadott fájlt a Fájlrendszer dokkban."
+
+#: doc/classes/EditorInterface.xml
+msgid "Selects and activates the specified feature profile with the given [param profile_name]. Set [param profile_name] to an empty string to reset to the default feature profile.\nA feature profile can be created programmatically using the [EditorFeatureProfile] class.\n[b]Note:[/b] The feature profile that gets activated must be located in the [code]feature_profiles[/code] directory, as a file with the [code].profile[/code] extension. If a profile could not be found, an error occurs. The editor configuration folder can be found by using [method EditorPaths.get_config_dir]."
+msgstr "Kiválasztja és bekapcsolja a [param profile_name] nevű funkcióprofilt. Állítsd a [param profile_name] értékét üres karakterláncra az alapértelmezett profil visszaállításához.\nA [EditorFeatureProfile] osztállyal programból is létrehozhatsz funkcióprofilt.\n[b]Megjegyzés:[/b] Az aktiválandó profilnak a [code]feature_profiles[/code] könyvtárban kell lennie, [code].profile[/code] kiterjesztésű fájlként. Ha a profil nem található, a metódus hibát jelez. A szerkesztő beállítási könyvtárát a [method EditorPaths.get_config_dir] metódussal kérdezheted le."
+
+#: doc/classes/EditorInterface.xml
+msgid "Sets the editor's current main screen to the one specified in [param name]. [param name] must match the title of the tab in question exactly (e.g. [code]2D[/code], [code]3D[/code], [code skip-lint]Script[/code], [code]Game[/code], or [code]Asset Store[/code] for default tabs)."
+msgstr "A szerkesztő fő nézetét a [param name] szerinti nézetre váltja. A [param name] értékének pontosan egyeznie kell a fül címével. Az alapértelmezett fülek például [code]2D[/code], [code]3D[/code], [code skip-lint]Script[/code], [code]Game[/code] és [code]Asset Store[/code]."
+
+#: doc/classes/EditorInterface.xml
+msgid "If [param edited] is [code]true[/code], the object is marked as edited.\n[b]Note:[/b] This is primarily used by the editor for [Resource] based objects to track their modified state. For example, any changes to an open scene, a resource in the inspector, or an edited script will cause this method to be called with [code]true[/code]. Saving the scene, script, or resource resets the edited state by calling this method with [code]false[/code].\n[b]Note:[/b] Each call to this method increments the object's edited version. This is used to track changes in the editor and to trigger when thumbnails should be regenerated for resources."
+msgstr "Ha a [param edited] értéke [code]true[/code], módosítottként jelöli meg az objektumot.\n[b]Megjegyzés:[/b] A szerkesztő ezzel elsősorban a [Resource] alapú objektumok módosításait követi. A megnyitott jelenet, a tulajdonságpanelen szerkesztett erőforrás vagy a szerkesztett szkript változásakor [code]true[/code] értékkel hívja meg a metódust. A jelenet, a szkript vagy az erőforrás mentésekor [code]false[/code] értékkel állítja vissza a módosított állapotot.\n[b]Megjegyzés:[/b] A metódus minden hívása növeli az objektum módosítási verziószámát. A szerkesztő ezzel követi a változásokat, és ez alapján készíti újra az erőforrások bélyegképeit."
+
+#: doc/classes/EditorInterface.xml
+msgid "Sets the enabled status of a plugin. The plugin name is the same as its directory name."
+msgstr "Beállítja, hogy a bővítmény engedélyezett-e. A bővítmény neve megegyezik a könyvtára nevével."
+
+#: doc/classes/EditorInterface.xml
+msgid "Stops the scene that is currently playing."
+msgstr "Leállítja az éppen futó jelenetet."
+
+#: doc/classes/EditorInterface.xml
+msgid "If [code]true[/code], enables distraction-free mode which hides side docks to increase the space available for the main view."
+msgstr "Ha [code]true[/code], bekapcsolja a zavartalan módot. Ekkor az oldalsó dokkok eltűnnek, hogy több hely maradjon a fő nézetnek."
+
+#: doc/classes/EditorInterface.xml
+msgid "If [code]true[/code], the Movie Maker mode is enabled in the editor. See [MovieWriter] for more information."
+msgstr "Ha [code]true[/code], a filmkészítő mód aktív a szerkesztőben. További részletekért lásd a [MovieWriter] osztályt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Clear all the state and reset the object being edited to zero. This ensures your plugin does not keep editing a currently existing node, or a node from the wrong scene."
+msgstr "Töröld a bővítmény állapotát és ürítsd a szerkesztett objektum hivatkozását. Így a bővítmény nem folytatja egy meglévő vagy másik jelenethez tartozó csomópont szerkesztését."
+
+#: doc/classes/EditorPlugin.xml
+msgid "This method is the same as [method _forward_3d_draw_over_viewport], except it draws on top of everything. Useful when you need an extra layer that shows over anything else.\nYou need to enable calling of this method by using [method set_force_draw_over_forwarding_enabled]."
+msgstr "Ugyanúgy működik, mint az [method _forward_3d_draw_over_viewport], de minden más fölé rajzol. Akkor hasznos, ha a többi elem fölött megjelenő külön rétegre van szükség.\nA metódus meghívását a [method set_force_draw_over_forwarding_enabled] metódussal engedélyezd."
+
+#: doc/classes/EditorPlugin.xml
+msgid "This is for editors that edit script-based objects. You can return a list of breakpoints in the format ([code]script:line[/code]), for example: [code]res://path_to_script.gd:25[/code]."
+msgstr "Szkriptalapú objektumokat szerkesztő bővítményekhez használható. A töréspontok listája [code]script:line[/code] formátumban adható vissza, például [code]res://path_to_script.gd:25[/code]."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Implement this function if your plugin edits a specific type of object (Resource or Node). If you return [code]true[/code], then you will get the functions [method _edit] and [method _make_visible] called when the editor requests them. If you have declared the methods [method _forward_canvas_gui_input] and [method _forward_3d_gui_input] these will be called too.\n[b]Note:[/b] Each plugin should handle only one type of objects at a time. If a plugin handles more types of objects and they are edited at the same time, it will result in errors."
+msgstr "Valósítsd meg ezt a metódust, ha a bővítmény egy adott objektumtípust szerkeszt, például erőforrást vagy csomópontot. Ha [code]true[/code] értéket adsz vissza, kérésre a szerkesztő meghívja az [method _edit] és az [method _make_visible] metódust. Ha megadtad az [method _forward_canvas_gui_input] és az [method _forward_3d_gui_input] metódust, a szerkesztő ezeket is meghívja.\n[b]Megjegyzés:[/b] Egy bővítmény egyszerre csak egy objektumtípust kezeljen. Ha több típust kezel és azokat egyszerre szerkesztik, hibák léphetnek fel."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Adds a script at [param path] to the Autoload list as [param name]."
+msgstr "A [param path] útvonalon lévő szkriptet [param name] néven hozzáadja az automatikus betöltések listájához."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Registers a new [EditorExportPlatform]. Export platforms provides functionality of exporting to the specific platform."
+msgstr "Új [EditorExportPlatform] példányt regisztrál. Az exportplatform biztosítja az adott platformra történő exportálást."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Registers a new [EditorExportPlugin]. Export plugins are used to perform tasks when the project is being exported.\nSee [method add_inspector_plugin] for an example of how to register a plugin."
+msgstr "Új [EditorExportPlugin] példányt regisztrál. Az exportálóbővítmények a projekt exportálásakor végeznek feladatokat.\nA bővítmény regisztrálására az [method add_inspector_plugin] metódusnál találsz példát."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Registers a new [EditorImportPlugin]. Import plugins are used to import custom and unsupported assets as a custom [Resource] type.\nIf [param first_priority] is [code]true[/code], the new import plugin is inserted first in the list and takes precedence over pre-existing plugins.\n[b]Note:[/b] If you want to import custom 3D asset formats use [method add_scene_format_importer_plugin] instead.\nSee [method add_inspector_plugin] for an example of how to register a plugin."
+msgstr "Új [EditorImportPlugin] példányt regisztrál. Az importálóbővítmények egyéni vagy nem támogatott tartalmakat alakítanak át egyéni [Resource] típussá.\nHa a [param first_priority] értéke [code]true[/code], az új bővítmény a lista elejére kerül, a meglévő bővítmények elé.\n[b]Megjegyzés:[/b] Egyéni 3D fájlformátumok importálásához az [method add_scene_format_importer_plugin] metódust használd.\nA bővítmény regisztrálására az [method add_inspector_plugin] metódusnál találsz példát."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Registers a new [EditorNode3DGizmoPlugin]. Gizmo plugins are used to add custom gizmos to the 3D preview viewport for a [Node3D].\nSee [method add_inspector_plugin] for an example of how to register a plugin."
+msgstr "Új [EditorNode3DGizmoPlugin] példányt regisztrál. A bővítménnyel egyéni szerkesztőfogantyúkat adhatsz egy [Node3D] csomóponthoz a 3D előnézetben.\nA bővítmény regisztrálására az [method add_inspector_plugin] metódusnál találsz példát."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Registers a new [EditorResourceConversionPlugin]. Resource conversion plugins are used to add custom resource converters to the editor inspector.\nSee [EditorResourceConversionPlugin] for an example of how to create a resource conversion plugin."
+msgstr "Új [EditorResourceConversionPlugin] példányt regisztrál. Ezzel egyéni erőforrás-átalakítókat adhatsz a szerkesztő tulajdonságpaneljéhez.\nAz [EditorResourceConversionPlugin] osztály leírásában példát találsz az átalakítóbővítmény létrehozására."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Registers a new [EditorSceneFormatImporter]. Scene importers are used to import custom 3D asset formats as scenes.\nIf [param first_priority] is [code]true[/code], the new import plugin is inserted first in the list and takes precedence over pre-existing plugins."
+msgstr "Új [EditorSceneFormatImporter] példányt regisztrál. A jelenetimportálók egyéni 3D fájlformátumokat importálnak jelenetként.\nHa a [param first_priority] értéke [code]true[/code], az új importáló a lista elejére kerül, a meglévő bővítmények elé."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Add an [EditorScenePostImportPlugin]. These plugins allow customizing the import process of 3D assets by adding new options to the import dialogs.\nIf [param first_priority] is [code]true[/code], the new import plugin is inserted first in the list and takes precedence over pre-existing plugins."
+msgstr "[EditorScenePostImportPlugin] példányt ad hozzá. Ezzel új beállításokat vehetsz fel az importálási párbeszédablakokba, így testre szabhatod a 3D tartalmak importálását.\nHa a [param first_priority] értéke [code]true[/code], az új importálóbővítmény a lista elejére kerül, a meglévő bővítmények elé."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Registers a custom translation parser plugin for extracting translatable strings from custom files."
+msgstr "Egyéni fordítási elemzőbővítményt regisztrál, amely egyéni fájlokból gyűjti ki a fordítható karakterláncokat."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Returns the [EditorInterface] singleton instance."
+msgstr "Visszaadja az [EditorInterface] egypéldányos objektumot."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Returns the [PopupMenu] under [b]Scene > Export As...[/b]."
+msgstr "Visszaadja a [b]Jelenet > Exportálás másként…[/b] menühöz tartozó [PopupMenu] objektumot."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Provide the version of the plugin declared in the [code]plugin.cfg[/code] config file."
+msgstr "Visszaadja a bővítmény [code]plugin.cfg[/code] beállításfájljában megadott verzióját."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Gets the Editor's dialog used for making scripts.\n[b]Note:[/b] Users can configure it before use.\n[b]Warning:[/b] Removing and freeing this node will render a part of the editor useless and may cause a crash."
+msgstr "Visszaadja a szerkesztő szkriptlétrehozó párbeszédablakát.\n[b]Megjegyzés:[/b] Használat előtt testre szabható.\n[b]Figyelem:[/b] A csomópont eltávolítása és felszabadítása a szerkesztő egy részét használhatatlanná teszi, és összeomlást okozhat."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes an Autoload [param name] from the list."
+msgstr "Eltávolítja a [param name] nevű elemet az automatikus betöltések listájából."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes the specified context menu plugin."
+msgstr "Eltávolítja a megadott helyi menübővítményt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes an export platform registered by [method add_export_platform]."
+msgstr "Eltávolítja az [method add_export_platform] metódussal regisztrált exportplatformot."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes an export plugin registered by [method add_export_plugin]."
+msgstr "Eltávolítja az [method add_export_plugin] metódussal regisztrált exportálóbővítményt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes an import plugin registered by [method add_import_plugin]."
+msgstr "Eltávolítja az [method add_import_plugin] metódussal regisztrált importálóbővítményt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes a gizmo plugin registered by [method add_node_3d_gizmo_plugin]."
+msgstr "Eltávolítja az [method add_node_3d_gizmo_plugin] metódussal regisztrált szerkesztőfogantyú-bővítményt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes a resource conversion plugin registered by [method add_resource_conversion_plugin]."
+msgstr "Eltávolítja az [method add_resource_conversion_plugin] metódussal regisztrált erőforrás-átalakító bővítményt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes a scene format importer registered by [method add_scene_format_importer_plugin]."
+msgstr "Eltávolítja az [method add_scene_format_importer_plugin] metódussal regisztrált jelenetimportálót."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Remove the [EditorScenePostImportPlugin], added with [method add_scene_post_import_plugin]."
+msgstr "Eltávolítja az [method add_scene_post_import_plugin] metódussal hozzáadott [EditorScenePostImportPlugin] példányt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes a menu [param name] from [b]Project > Tools[/b]."
+msgstr "Eltávolítja a [param name] nevű menüpontot a [b]Projekt > Eszközök[/b] menüből."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes a custom translation parser plugin registered by [method add_translation_parser_plugin]."
+msgstr "Eltávolítja az [method add_translation_parser_plugin] metódussal regisztrált egyéni fordítási elemzőbővítményt."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Removes a callback previously added by [method add_undo_redo_inspector_hook_callback]."
+msgstr "Eltávolítja az [method add_undo_redo_inspector_hook_callback] metódussal korábban hozzáadott visszahívást."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Use this method if you always want to receive inputs from 3D view screen inside [method _forward_3d_gui_input]. It might be especially usable if your plugin will want to use raycast in the scene."
+msgstr "Ezzel a metódussal elérheted, hogy az [method _forward_3d_gui_input] mindig megkapja a 3D nézet bemeneti eseményeit. Hasznos például, ha a bővítmény sugárvetéssel végez lekérdezést a jelenetben."
+
+#: doc/classes/EditorPlugin.xml
+msgid "Updates the overlays of the 2D and 3D editor viewport. Causes methods [method _forward_canvas_draw_over_viewport], [method _forward_canvas_force_draw_over_viewport], [method _forward_3d_draw_over_viewport] and [method _forward_3d_force_draw_over_viewport] to be called."
+msgstr "Frissíti a 2D és 3D szerkesztő nézetablakának fedőrétegeit. Ennek hatására a szerkesztő meghívja az [method _forward_canvas_draw_over_viewport], az [method _forward_canvas_force_draw_over_viewport], az [method _forward_3d_draw_over_viewport] és az [method _forward_3d_force_draw_over_viewport] metódust."
+
+#: doc/classes/EditorPlugin.xml
+msgid "The toolbar that appears when 3D editor is active."
+msgstr "A 3D szerkesztő megnyitásakor látható eszköztár."
