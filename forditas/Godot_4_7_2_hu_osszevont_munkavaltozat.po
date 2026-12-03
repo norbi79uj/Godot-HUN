@@ -73966,3 +73966,203 @@ msgstr "A motor az Xcode-projekt létrehozása után hívja meg, még a projekt 
 #: doc/classes/EditorExportPlugin.xml
 msgid "Virtual method to be overridden by the user. Called when the export is finished."
 msgstr "Felülírható virtuális metódus. A motor az exportálás befejezésekor hívja meg."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Exporter for Android."
+msgstr "Exportáló Androidhoz."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], [code]arm64[/code] binaries are included into exported project."
+msgstr "Ha [code]true[/code], az exportált projekt tartalmazza az [code]arm64[/code] binárisokat."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], [code]arm32[/code] binaries are included into exported project."
+msgstr "Ha [code]true[/code], az exportált projekt tartalmazza az [code]arm32[/code] binárisokat."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], [code]x86_32[/code] binaries are included into exported project."
+msgstr "Ha [code]true[/code], az exportált projekt tartalmazza az [code]x86_32[/code] binárisokat."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], [code]x86_64[/code] binaries are included into exported project."
+msgstr "Ha [code]true[/code], az exportált projekt tartalmazza az [code]x86_64[/code] binárisokat."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "A list of additional command line arguments, separated by space, which the exported project will receive when started."
+msgstr "Szóközzel elválasztott további parancssori argumentumok, amelyeket az exportált projekt indításkor kap meg."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Path to an APK file to use as a custom export template for debug exports. If left empty, default template is used.\n[b]Note:[/b] This is only used if [member EditorExportPlatformAndroid.gradle_build/use_gradle_build] is disabled."
+msgstr "A hibakeresési exportáláshoz egyéni sablonként használt APK-fájl útvonala. Ha üres, az alapértelmezett sablont használja.\n[b]Megjegyzés:[/b] Csak akkor van hatása, ha az [member EditorExportPlatformAndroid.gradle_build/use_gradle_build] ki van kapcsolva."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Path to an APK file to use as a custom export template for release exports. If left empty, default template is used.\n[b]Note:[/b] This is only used if [member EditorExportPlatformAndroid.gradle_build/use_gradle_build] is disabled."
+msgstr "A kiadási exportáláshoz egyéni sablonként használt APK-fájl útvonala. Ha üres, az alapértelmezett sablont használja.\n[b]Megjegyzés:[/b] Csak akkor van hatása, ha az [member EditorExportPlatformAndroid.gradle_build/use_gradle_build] ki van kapcsolva."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], [url=https://developer.android.com/design/ui/wear/guides/components/swipe-to-dismiss]Swipe to dismiss[/url] will be enabled.\nThis functionality is intended for smartwatches and is generally ignored on standard Android devices. However, some devices may not ignore it. Therefore, it is recommended to keep this feature disabled for standard Android apps to avoid unexpected behavior.\n[b]Note:[/b] This is [code]false[/code] by default. To enable this behavior, [member EditorExportPlatformAndroid.gradle_build/use_gradle_build] is required."
+msgstr "Ha [code]true[/code], engedélyezi a [url=https://developer.android.com/design/ui/wear/guides/components/swipe-to-dismiss]bezárást ujjhúzással[/url].\nEz a funkció okosórákhoz készült. A hagyományos androidos eszközök általában figyelmen kívül hagyják, de van, amelyik kezeli. Érdemes kikapcsolva hagyni a hagyományos Android-alkalmazásoknál, így elkerülhető a váratlan működés.\n[b]Megjegyzés:[/b] Alapértelmezés szerint [code]false[/code]. A funkcióhoz engedélyezni kell az [member EditorExportPlatformAndroid.gradle_build/use_gradle_build] beállítást."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Path to a ZIP file holding the source for the export template used in a Gradle build. If left empty, the default template is used."
+msgstr "A Gradle-összeállítás során használt exportsablon forrását tartalmazó ZIP-fájl útvonala. Ha üres, az alapértelmezett sablont használja."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], native libraries are compressed when performing a Gradle build.\n[b]Note:[/b] While enabling compression can reduce the size of the binary, it may result in slower application startup because the native libraries must be extracted before use, rather than being loaded directly.\nIf you're distributing your app via the Play Store, it's generally recommended to keep this option [code]false[/code], see [url=https://developer.android.com/build/releases/past-releases/agp-3-6-0-release-notes#extractNativeLibs]official documentation[/url]."
+msgstr "Ha [code]true[/code], a Gradle-összeállítás tömöríti a natív könyvtárakat.\n[b]Megjegyzés:[/b] A tömörítés csökkentheti a bináris méretét, de lassíthatja az alkalmazás indítását, mert a natív könyvtárakat használat előtt ki kell bontani.\nHa a Play Áruházban terjeszted az alkalmazást, általában érdemes [code]false[/code] értéken hagyni. Lásd a [url=https://developer.android.com/build/releases/past-releases/agp-3-6-0-release-notes#extractNativeLibs]hivatalos dokumentációt[/url]."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "A dictionary of custom theme attributes to include in the exported Android project. Each entry defines a theme attribute name and its value, and will be added to the [b]GodotAppMainTheme[/b].\nFor example, the key [code]android:windowSwipeToDismiss[/code] with the value [code]false[/code] is resolved to [code]<item name=\"android:windowSwipeToDismiss\">false</item>[/code].\n[b]Note:[/b] To add a custom attribute to the [b]GodotAppSplashTheme[/b], prefix the attribute name with [code][splash][/code].\n[b]Note:[/b] Reserved attributes configured via other export options or project settings cannot be overridden by [code]custom_theme_attributes[/code] and are skipped during export."
+msgstr "Szótár az exportált Android-projekthez hozzáadandó egyéni témaattribútumokkal. Minden bejegyzés egy attribútum nevét és értékét adja meg, és a [b]GodotAppMainTheme[/b] témába kerül.\nA [code]android:windowSwipeToDismiss[/code] kulcs [code]false[/code] értékéből például [code]<item name=\"android:windowSwipeToDismiss\">false</item>[/code] lesz.\n[b]Megjegyzés:[/b] A [b]GodotAppSplashTheme[/b] témához úgy adhatsz hozzá egyéni attribútumot, ha a neve elé írod a [code][splash][/code] előtagot.\n[b]Megjegyzés:[/b] Az egyéb exportálási vagy projektbeállítások által kezelt, fenntartott attribútumok nem írhatók felül a [code]custom_theme_attributes[/code] beállítással. Ezeket a rendszer exportáláskor kihagyja az egyéni attribútumok közül."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Application export format (*.apk or *.aab)."
+msgstr "Az alkalmazás exportálási formátuma (*.apk vagy *.aab)."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Path to the Gradle build directory. If left empty, then [code]res://android[/code] will be used."
+msgstr "A Gradle összeállítási könyvtárának útvonala. Ha üres, a [code]res://android[/code] útvonalat használja."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Minimum Android API level required for the application to run (used during Gradle build). See [url=https://developer.android.com/guide/topics/manifest/uses-sdk-element#uses]android:minSdkVersion[/url]."
+msgstr "Az alkalmazás futtatásához szükséges legalacsonyabb Android API-szint. A Gradle-összeállítás használja. Lásd az [url=https://developer.android.com/guide/topics/manifest/uses-sdk-element#uses]android:minSdkVersion[/url] leírását."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "The Android API level on which the application is designed to run (used during Gradle build). See [url=https://developer.android.com/guide/topics/manifest/uses-sdk-element#uses]android:targetSdkVersion[/url]."
+msgstr "Az Android API-szint, amelyre az alkalmazást tervezték. A Gradle-összeállítás használja. Lásd az [url=https://developer.android.com/guide/topics/manifest/uses-sdk-element#uses]android:targetSdkVersion[/url] leírását."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], Gradle build is used instead of pre-built APK."
+msgstr "Ha [code]true[/code], előre elkészített APK helyett Gradle-lel állítja össze az alkalmazást."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], OpenGL ES debug context will be created (additional runtime checking, validation, and logging)."
+msgstr "Ha [code]true[/code], OpenGL ES hibakeresési környezetet hoz létre további futásidejű ellenőrzésekkel, érvényesítéssel és naplózással."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Path of the debug keystore file.\nCan be overridden with the environment variable [code]GODOT_ANDROID_KEYSTORE_DEBUG_PATH[/code].\nFallbacks to [code]EditorSettings.export/android/debug_keystore[/code] if empty."
+msgstr "A hibakereséshez használt kulcstárfájl útvonala.\nFelülírható a [code]GODOT_ANDROID_KEYSTORE_DEBUG_PATH[/code] környezeti változóval.\nHa üres, a [code]EditorSettings.export/android/debug_keystore[/code] értékét használja."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Path of the release keystore file.\nCan be overridden with the environment variable [code]GODOT_ANDROID_KEYSTORE_RELEASE_PATH[/code]."
+msgstr "A kiadáshoz használt kulcstárfájl útvonala.\nFelülírható a [code]GODOT_ANDROID_KEYSTORE_RELEASE_PATH[/code] környezeti változóval."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Password for the release keystore file.\nCan be overridden with the environment variable [code]GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD[/code]."
+msgstr "A kiadáshoz használt kulcstárfájl jelszava.\nFelülírható a [code]GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD[/code] környezeti változóval."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Background layer of the application adaptive icon file. See [url=https://developer.android.com/develop/ui/views/launch/icon_design_adaptive#design-adaptive-icons]Design adaptive icons[/url]."
+msgstr "Az alkalmazás adaptív ikonjának háttérrétege. Lásd az [url=https://developer.android.com/develop/ui/views/launch/icon_design_adaptive#design-adaptive-icons]Adaptív ikonok tervezése[/url] című útmutatót."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Foreground layer of the application adaptive icon file. See [url=https://developer.android.com/develop/ui/views/launch/icon_design_adaptive#design-adaptive-icons]Design adaptive icons[/url]."
+msgstr "Az alkalmazás adaptív ikonjának előtérrétege. Lásd az [url=https://developer.android.com/develop/ui/views/launch/icon_design_adaptive#design-adaptive-icons]Adaptív ikonok tervezése[/url] című útmutatót."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Monochrome layer of the application adaptive icon file. See [url=https://developer.android.com/develop/ui/views/launch/icon_design_adaptive#design-adaptive-icons]Design adaptive icons[/url]."
+msgstr "Az alkalmazás adaptív ikonjának egyszínű rétege. Lásd az [url=https://developer.android.com/develop/ui/views/launch/icon_design_adaptive#design-adaptive-icons]Adaptív ikonok tervezése[/url] című útmutatót."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Application icon file. If left empty, it will fallback to [member ProjectSettings.application/config/icon]."
+msgstr "Az alkalmazás ikonfájlja. Ha nincs megadva, a [member ProjectSettings.application/config/icon] értékét használja."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], task initiated by main activity will be excluded from the list of recently used applications. See [url=https://developer.android.com/guide/topics/manifest/activity-element#exclude]android:excludeFromRecents[/url]."
+msgstr "Ha [code]true[/code], a fő tevékenység által indított feladat nem jelenik meg a legutóbb használt alkalmazások listájában. Lásd az [url=https://developer.android.com/guide/topics/manifest/activity-element#exclude]android:excludeFromRecents[/url] leírását."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Name of the application."
+msgstr "Az alkalmazás neve."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], when the user uninstalls an app, a prompt to keep the app's data will be shown. See [url=https://developer.android.com/guide/topics/manifest/application-element#fragileuserdata]android:hasFragileUserData[/url]."
+msgstr "Ha [code]true[/code], az alkalmazás eltávolításakor a felhasználó kérdést kap arról, hogy megtartja-e az alkalmazás adatait. Lásd az [url=https://developer.android.com/guide/topics/manifest/application-element#fragileuserdata]android:hasFragileUserData[/url] leírását."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], the user will be able to set this app as the system launcher in Android preferences."
+msgstr "Ha [code]true[/code], a felhasználó az Android beállításaiban alapértelmezett kezdőképernyő-alkalmazásként választhatja ki ezt az alkalmazást."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], this app will show in Android TV launcher UI."
+msgstr "Ha [code]true[/code], az alkalmazás megjelenik az Android TV indítófelületén."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], this app will show in the device's app library.\n[b]Note:[/b] This is [code]true[/code] by default."
+msgstr "Ha [code]true[/code], az alkalmazás megjelenik az eszköz alkalmazáslistájában.\n[b]Megjegyzés:[/b] Alapértelmezés szerint [code]true[/code]."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], package signing is enabled."
+msgstr "Ha [code]true[/code], a csomag aláírása engedélyezett."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Allows access to the information about networks. See [url=https://developer.android.com/reference/android/Manifest.permission#ACCESS_NETWORK_STATE]ACCESS_NETWORK_STATE[/url]."
+msgstr "Lehetővé teszi a hálózatok adatainak lekérdezését. Lásd az [url=https://developer.android.com/reference/android/Manifest.permission#ACCESS_NETWORK_STATE]ACCESS_NETWORK_STATE[/url] engedélyt."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Array of custom permission strings."
+msgstr "Egyéni engedélyeket megadó karakterláncok tömbje."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Allows an application to post notifications. Added in API level 33. See [url=https://developer.android.com/develop/ui/views/notifications/notification-permission]Notification runtime permission[/url]."
+msgstr "Engedélyezi, hogy az alkalmazás értesítéseket jelenítsen meg. A 33-as API-szinten vezették be. Lásd az [url=https://developer.android.com/develop/ui/views/notifications/notification-permission]Értesítések futásidejű engedélye[/url] című útmutatót."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Allows access to the vibrator. See [url=https://developer.android.com/reference/android/Manifest.permission#VIBRATE]VIBRATE[/url]."
+msgstr "Hozzáférést ad az eszköz rezgőmotorjához. Lásd a [url=https://developer.android.com/reference/android/Manifest.permission#VIBRATE]VIBRATE[/url] engedélyt."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "The background color used for the root window. By default it's [constant Color.BLACK]."
+msgstr "A gyökérablak háttérszíne. Alapértelmezés szerint [constant Color.BLACK]."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], this makes the navigation and status bars translucent and allows the application content to extend edge to edge.\n[b]Note:[/b] You should ensure that none of the application content is occluded by system elements by using the [method DisplayServer.get_display_safe_area] and [method DisplayServer.get_display_cutouts] methods."
+msgstr "Ha [code]true[/code], áttetszővé teszi a navigációs és az állapotsávot, így az alkalmazás tartalma a képernyő széleiig kiterjedhet.\n[b]Megjegyzés:[/b] A [method DisplayServer.get_display_safe_area] és a [method DisplayServer.get_display_cutouts] metódusokkal gondoskodhatsz róla, hogy a rendszerelemek ne takarják el az alkalmazás tartalmát."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], hides the navigation and status bar. Set [method DisplayServer.window_set_mode] to change this at runtime."
+msgstr "Ha [code]true[/code], elrejti a navigációs és az állapotsávot. Futás közben a [method DisplayServer.window_set_mode] metódussal módosíthatod."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Indicates whether the application supports larger screen form-factors."
+msgstr "Megadja, hogy az alkalmazás támogatja-e a nagyméretű képernyőket."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Indicates whether an application supports the \"normal\" screen form-factors."
+msgstr "Megadja, hogy az alkalmazás támogatja-e a normál méretű képernyőket."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Indicates whether the application supports smaller screen form-factors."
+msgstr "Megadja, hogy az alkalmazás támogatja-e a kisméretű képernyőket."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Indicates whether the application supports extra large screen form-factors."
+msgstr "Megadja, hogy az alkalmazás támogatja-e az extra nagy képernyőket."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], shaders will be compiled and embedded in the application. This option is only supported when using the Forward+ or Mobile renderers.\n[b]Note:[/b] When exporting as a dedicated server, the shader baker is always disabled since no rendering is performed."
+msgstr "Ha [code]true[/code], az árnyalókat lefordítja és az alkalmazásba ágyazza. A beállítás csak a Forward+ vagy a Mobile renderelővel használható.\n[b]Megjegyzés:[/b] Dedikált kiszolgáló exportálásakor az árnyalók előfordítása mindig ki van kapcsolva, mert nincs képi megjelenítés."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "System splash screen branding image file. If left empty, no branding image will be used. See [url=https://developer.android.com/develop/ui/views/launch/splash-screen#dimensions]splash-screen dimensions[/url].\n[b]Note:[/b] Can be used to set an image to be shown at the bottom of the splash screen."
+msgstr "A rendszer indítóképernyőjén megjelenő arculati kép fájlja. Ha üres, nem jelenik meg arculati kép. Lásd az [url=https://developer.android.com/develop/ui/views/launch/splash-screen#dimensions]indítóképernyő méreteit[/url].\n[b]Megjegyzés:[/b] Ezzel a beállítással az indítóképernyő alján helyezhetsz el képet."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], Godot's boot splash will not be shown, and the system boot splash will remain visible for a longer time, until the mainloop starts."
+msgstr "Ha [code]true[/code], a Godot indítóképernyője kimarad. A rendszer indítóképernyője tovább marad látható, egészen a fő ciklus elindulásáig."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "If [code]true[/code], allows the application to participate in the backup and restore infrastructure."
+msgstr "Ha [code]true[/code], az alkalmazás használhatja a rendszer biztonsági mentési és visszaállítási szolgáltatásait."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Machine-readable application version. This must be incremented for every new release pushed to the Play Store."
+msgstr "Az alkalmazás géppel olvasható verziószáma. A Play Áruházban közzétett minden új kiadásnál növelni kell."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "Application version visible to the user. Falls back to [member ProjectSettings.application/config/version] if left empty."
+msgstr "A felhasználó számára látható alkalmazásverzió. Ha üres, a [member ProjectSettings.application/config/version] értékét használja."
+
+#: platform/android/doc_classes/EditorExportPlatformAndroid.xml
+msgid "The extended reality (XR) mode for this application."
+msgstr "Az alkalmazás kiterjesztett valóságot érintő (XR) üzemmódja."
