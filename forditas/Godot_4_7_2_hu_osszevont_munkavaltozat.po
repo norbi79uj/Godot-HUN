@@ -74166,3 +74166,203 @@ msgstr "A felhasználó számára látható alkalmazásverzió. Ha üres, a [mem
 #: platform/android/doc_classes/EditorExportPlatformAndroid.xml
 msgid "The extended reality (XR) mode for this application."
 msgstr "Az alkalmazás kiterjesztett valóságot érintő (XR) üzemmódja."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Exporter for iOS."
+msgstr "Exportáló iOS-hez."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Apple Team ID, unique 10-character string. To locate your Team ID check \"Membership details\" section in your Apple developer account dashboard, or \"Organizational Unit\" of your code signing certificate. See [url=https://developer.apple.com/help/account/manage-your-team/locate-your-team-id]Locate your Team ID[/url]."
+msgstr "Az Apple fejlesztői csapatának egyedi, 10 karakteres azonosítója. A fejlesztői fiók felületén a „Membership details” résznél vagy a kódaláíró tanúsítvány „Organizational Unit” mezőjében találod. Lásd a [url=https://developer.apple.com/help/account/manage-your-team/locate-your-team-id]Csapatazonosító keresése[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Unique application identifier in a reverse-DNS format, can only contain alphanumeric characters ([code]A-Z[/code], [code]a-z[/code], and [code]0-9[/code]), hyphens ([code]-[/code]), and periods ([code].[/code])."
+msgstr "Az alkalmazás egyedi azonosítója fordított DNS-formátumban. Csak betűket és számjegyeket ([code]A-Z[/code], [code]a-z[/code] és [code]0-9[/code]), kötőjelet ([code]-[/code]) és pontot ([code].[/code]) tartalmazhat."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "The \"Full Name\", \"Common Name\", or SHA-1 hash of the signing identity used for debug export."
+msgstr "A hibakeresési export aláíróazonosítójának teljes neve („Full Name”), CN-mezője („Common Name”) vagy SHA-1 ujjlenyomata."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "The \"Full Name\", \"Common Name\", or SHA-1 hash of the signing identity used for release export."
+msgstr "A kiadási export aláíróazonosítójának teljes neve („Full Name”), CN-mezője („Common Name”) vagy SHA-1 ujjlenyomata."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "If [code]true[/code], existing \"project name\" and \"project name.xcodeproj\" in the export destination directory will be unconditionally deleted during export."
+msgstr "Ha [code]true[/code], az exportálás feltétel nélkül törli a célkönyvtárban lévő, a projekt nevét viselő könyvtárat és a hozzá tartozó „.xcodeproj” projektet."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Application distribution target (debug export)."
+msgstr "Az alkalmazás terjesztési célja hibakeresési exportáláskor."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Application distribution target (release export)."
+msgstr "Az alkalmazás terjesztési célja kiadási exportáláskor."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Minimum version of iOS required for this application to run in the [code]major.minor.patch[/code] or [code]major.minor[/code] format, can only contain numeric characters ([code]0-9[/code]) and periods ([code].[/code])."
+msgstr "Az alkalmazás futtatásához szükséges legkorábbi iOS-verzió [code]major.minor.patch[/code] vagy [code]major.minor[/code] formátumban. Csak számjegyeket ([code]0-9[/code]) és pontot ([code].[/code]) tartalmazhat."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Name of the provisioning profile. Sets Xcode PROVISIONING_PROFILE_SPECIFIER for debug. [url=https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile]Used for manual provisioning[/url].\nCan be overridden with the environment variable [code]GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_DEBUG[/code]."
+msgstr "Az alkalmazáskiépítési profil neve. Hibakeresési változatnál ez adja meg az Xcode PROVISIONING_PROFILE_SPECIFIER értékét. [url=https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile]Kézi profilbeállításhoz használható[/url].\nFelülírható a [code]GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_DEBUG[/code] környezeti változóval."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Name of the provisioning profile. Sets Xcode PROVISIONING_PROFILE_SPECIFIER for release. [url=https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile]Used for manual provisioning[/url].\nCan be overridden with the environment variable [code]GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_RELEASE[/code]."
+msgstr "Az alkalmazáskiépítési profil neve. Kiadási változatnál ez adja meg az Xcode PROVISIONING_PROFILE_SPECIFIER értékét. [url=https://developer.apple.com/documentation/xcode/build-settings-reference#Provisioning-Profile]Kézi profilbeállításhoz használható[/url].\nFelülírható a [code]GODOT_APPLE_PLATFORM_PROFILE_SPECIFIER_RELEASE[/code] környezeti változóval."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Application version visible to the user. Can only contain numeric characters ([code]0-9[/code]) and periods ([code].[/code]). Falls back to [member ProjectSettings.application/config/version] if left empty.\n[b]Note:[/b] This value is used for the [i]Identity > Version[/i] value in the generated Xcode project."
+msgstr "A felhasználó számára látható alkalmazásverzió. Csak számjegyeket ([code]0-9[/code]) és pontot ([code].[/code]) tartalmazhat. Ha üres, a [member ProjectSettings.application/config/version] értékét használja.\n[b]Megjegyzés:[/b] A létrehozott Xcode-projektben ez lesz az [i]Identity > Version[/i] mező értéke."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "A four-character creator code that is specific to the bundle. Optional."
+msgstr "A csomaghoz tartozó négykarakteres készítői kód. Opcionális."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Supported device family."
+msgstr "A támogatott eszközcsalád."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Machine-readable application version in the [code]major.minor.patch[/code] format. Can only contain numeric characters ([code]0-9[/code]) and periods ([code].[/code]). This must be incremented with every new release pushed to the App Store. Falls back to [member ProjectSettings.application/config/version] if left empty.\n[b]Note:[/b] This value is used for the [i]Identity > Build[/i] value in the generated Xcode project."
+msgstr "Az alkalmazás géppel olvasható verziószáma [code]major.minor.patch[/code] formátumban. Csak számjegyeket ([code]0-9[/code]) és pontot ([code].[/code]) tartalmazhat. Az App Store-ban közzétett minden új kiadásnál növelni kell. Ha üres, a [member ProjectSettings.application/config/version] értékét használja.\n[b]Megjegyzés:[/b] A létrehozott Xcode-projektben ez lesz az [i]Identity > Build[/i] mező értéke."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Additional data added to the [code]UIRequiredDeviceCapabilities[/code] array of the [code]Info.plist[/code] file."
+msgstr "A [code]Info.plist[/code] fájl [code]UIRequiredDeviceCapabilities[/code] tömbjéhez hozzáadandó további adatok."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "If [code]true[/code], allows access to Game Center features. See [url=https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_game-center]com.apple.developer.game-center[/url]."
+msgstr "Ha [code]true[/code], engedélyezi a Game Center funkcióinak használatát. Lásd a [url=https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_game-center]com.apple.developer.game-center[/url] leírását."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "If [code]true[/code], hints that the app might perform better with a higher memory limit. See [url=https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_kernel_increased-memory-limit]com.apple.developer.kernel.increased-memory-limit[/url]."
+msgstr "Ha [code]true[/code], jelzi a rendszernek, hogy az alkalmazás nagyobb memóriakerettel jobban működhet. Lásd a [url=https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_kernel_increased-memory-limit]com.apple.developer.kernel.increased-memory-limit[/url] leírását."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Environment for Apple Push Notification service. See [url=https://developer.apple.com/documentation/bundleresources/entitlements/aps-environment]aps-environment[/url]."
+msgstr "Az Apple pushértesítési szolgáltatásának környezete. Lásd az [url=https://developer.apple.com/documentation/bundleresources/entitlements/aps-environment]aps-environment[/url] leírását."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "App Store application icon file, dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az App Store-ban megjelenő alkalmazásikon sötét változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "App Store application icon file, tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az App Store-ban megjelenő alkalmazásikon színezett változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Base application icon used to generate other icons. If left empty, it will fallback to [member ProjectSettings.application/config/icon]. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A többi ikon előállításához használt alapikon. Ha nincs megadva, a [member ProjectSettings.application/config/icon] értékét használja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Base application icon used to generate other icons, dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A többi ikon előállításához használt alapikon sötét változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Base application icon used to generate other icons, tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A többi ikon előállításához használt alapikon színezett változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "iOS application 64x64 icon file (2x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A 64×64 pontos iOS-alkalmazásikon 2×-es felbontású, sötét változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "iOS application 64x64 icon file (2x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A 64×64 pontos iOS-alkalmazásikon 2×-es felbontású, színezett változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "iOS application 68x68 icon file (2x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A 68×68 pontos iOS-alkalmazásikon 2×-es felbontású, sötét változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "iOS application 68x68 icon file (2x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A 68×68 pontos iOS-alkalmazásikon 2×-es felbontású, színezett változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "iOS application 64x64 icon file (3x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A 64×64 pontos iOS-alkalmazásikon 3×-os felbontású, sötét változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "iOS application 64x64 icon file (3x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "A 64×64 pontos iOS-alkalmazásikon 3×-os felbontású, színezett változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Home screen application icon file on iPad (2x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad kezdőképernyőjén megjelenő alkalmazásikon 2×-es felbontású, sötét változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Home screen application icon file on iPad (2x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad kezdőképernyőjén megjelenő alkalmazásikon 2×-es felbontású, színezett változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Home screen application icon file on iPhone (2x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone kezdőképernyőjén megjelenő alkalmazásikon 2×-es felbontású, sötét változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Home screen application icon file on iPhone (2x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone kezdőképernyőjén megjelenő alkalmazásikon 2×-es felbontású, színezett változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Home screen application icon file on iPhone (3x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone kezdőképernyőjén megjelenő alkalmazásikon 3×-os felbontású, sötét változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Home screen application icon file on iPhone (3x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone kezdőképernyőjén megjelenő alkalmazásikon 3×-os felbontású, színezett változatának fájlja. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Notification icon file on iPad and iPhone (2x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad és az iPhone értesítési ikonjának 2×-es felbontású, sötét változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Notification icon file on iPad and iPhone (2x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad és az iPhone értesítési ikonjának 2×-es felbontású, színezett változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Notification icon file on iPhone (3x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone értesítési ikonjának 3×-os felbontású, sötét változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Notification icon file on iPhone (3x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone értesítési ikonjának 3×-os felbontású, színezett változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Application settings icon file on iPad and iPhone (2x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad és az iPhone alkalmazásbeállítási ikonjának 2×-es felbontású, sötét változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Application settings icon file on iPad and iPhone (2x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad és az iPhone alkalmazásbeállítási ikonjának 2×-es felbontású, színezett változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Application settings icon file on iPhone (3x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone alkalmazásbeállítási ikonjának 3×-os felbontású, sötét változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Application settings icon file on iPhone (3x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPhone alkalmazásbeállítási ikonjának 3×-os felbontású, színezett változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Spotlight icon file on iPad and iPhone (2x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad és az iPhone Spotlight-ikonjának 2×-es felbontású, sötét változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Spotlight icon file on iPad and iPhone (2x DPI), tinted version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad és az iPhone Spotlight-ikonjának 2×-es felbontású, színezett változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "Spotlight icon file on iPad and iPhone (3x DPI), dark version. See [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]App icons[/url]."
+msgstr "Az iPad és az iPhone Spotlight-ikonjának 3×-os felbontású, sötét változata. Lásd az [url=https://developer.apple.com/design/human-interface-guidelines/foundations/app-icons]Alkalmazásikonok[/url] című útmutatót."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "If [code]true[/code], [CameraServer] module is added to the exported project."
+msgstr "Ha [code]true[/code], az exportált projekt tartalmazza a [CameraServer] modult."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "A message displayed when requesting access to the device's camera (in English)."
+msgstr "Az eszköz kamerájához való hozzáférés kérésekor megjelenő angol nyelvű üzenet."
+
+#: platform/ios/doc_classes/EditorExportPlatformIOS.xml
+msgid "A message displayed when requesting access to the device's camera (localized)."
+msgstr "Az eszköz kamerájához való hozzáférés kérésekor megjelenő üzenet fordítása."
