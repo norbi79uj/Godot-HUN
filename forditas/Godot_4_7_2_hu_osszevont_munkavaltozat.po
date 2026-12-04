@@ -75566,3 +75566,203 @@ msgstr "A fájlrendszer erőforrásainak adatait, típusait és egyéb jellemző
 #: doc/classes/EditorFileSystem.xml
 msgid "Gets the root directory object."
 msgstr "Visszaadja a fájlrendszer gyökérkönyvtárát képviselő objektumot."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Returns the resource type of the file, given the full path. This returns a string such as [code]\"Resource\"[/code] or [code]\"GDScript\"[/code], [i]not[/i] a file extension such as [code]\".gd\"[/code]."
+msgstr "A teljes útvonal alapján visszaadja a fájl erőforrástípusát. Az eredmény például [code]\"Resource\"[/code] vagy [code]\"GDScript\"[/code]. Ez [i]nem[/i] a fájlkiterjesztés, például [code]\".gd\"[/code]."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Returns a view into the filesystem at [param path]."
+msgstr "A fájlrendszer [param path] útvonalhoz tartozó nézetét adja vissza."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Returns the scan progress for 0 to 1 if the FS is being scanned."
+msgstr "A fájlrendszer vizsgálata közben 0 és 1 közötti értékkel jelzi az előrehaladást."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Returns [code]true[/code] if resources are currently being imported."
+msgstr "[code]true[/code] értéket ad vissza, ha éppen erőforrások importálása zajlik."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Returns [code]true[/code] if the filesystem is being scanned."
+msgstr "[code]true[/code] értéket ad vissza, ha éppen a fájlrendszer vizsgálata zajlik."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Reimports a set of files. Call this if these files or their [code].import[/code] files were directly edited by script or an external program.\nIf the file type changed or the file was newly created, use [method update_file] or [method scan].\n[b]Note:[/b] This function blocks until the import is finished. However, the main loop iteration, including timers and [method Node._process], will occur during the import process due to progress bar updates. Avoid calls to [method reimport_files] or [method scan] while an import is in progress."
+msgstr "Újraimportálja a megadott fájlokat. Akkor hívd meg, ha a fájlokat vagy a hozzájuk tartozó [code].import[/code] fájlokat közvetlenül módosította egy szkript vagy egy külső program.\nHa a fájl típusa megváltozott, vagy új fájl jött létre, használd az [method update_file] vagy a [method scan] metódust.\n[b]Megjegyzés:[/b] A metódus az importálás befejezéséig blokkol. Közben a folyamatjelző frissítése miatt lefutnak a fő ciklus iterációi, így az időzítők és a [method Node._process] is működnek. Folyamatban lévő importálás közben kerüld a [method reimport_files] és a [method scan] hívását."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Scan the filesystem for changes."
+msgstr "Átvizsgálja a fájlrendszert, hogy megtalálja a változásokat."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Check if the source of any imported resource changed."
+msgstr "Ellenőrzi, változott-e valamelyik importált erőforrás forrása."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Add a file in an existing directory, or schedule file information to be updated on editor restart. Can be used to update text files saved by an external program.\nThis will not import the file. To reimport, call [method reimport_files] or [method scan] methods."
+msgstr "Hozzáad egy fájlt egy meglévő könyvtárhoz, vagy ütemezi a fájl adatainak frissítését a szerkesztő újraindításakor. Külső programmal mentett szövegfájlok frissítésére is használható.\nA metódus nem importálja a fájlt. Újraimportáláshoz hívd meg a [method reimport_files] vagy a [method scan] metódust."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Emitted if the filesystem changed."
+msgstr "A fájlrendszer változásakor kibocsátott jelzés."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Emitted if a resource is reimported."
+msgstr "Egy erőforrás újraimportálásakor kibocsátott jelzés."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Emitted before a resource is reimported."
+msgstr "Egy erőforrás újraimportálása előtt kibocsátott jelzés."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Emitted if at least one resource is reloaded when the filesystem is scanned."
+msgstr "Akkor bocsátja ki a jelzést, ha a fájlrendszer vizsgálatakor legalább egy erőforrást újra betölt."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Emitted when the list of global script classes gets updated."
+msgstr "A globális szkriptosztályok listájának frissítésekor kibocsátott jelzés."
+
+#: doc/classes/EditorFileSystem.xml
+msgid "Emitted if the source of any imported file changed."
+msgstr "Akkor bocsátja ki a jelzést, ha valamelyik importált fájl forrása megváltozott."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "A directory for the resource filesystem."
+msgstr "Az erőforrás-fájlrendszer egyik könyvtárát képviseli."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "A more generalized, low-level variation of the directory concept."
+msgstr "A könyvtár általánosabb, alacsony szintű leírása."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the index of the directory with name [param name] or [code]-1[/code] if not found."
+msgstr "Visszaadja a [param name] nevű könyvtár indexét. Ha nincs ilyen könyvtár, [code]-1[/code] értéket ad vissza."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the index of the file with name [param name] or [code]-1[/code] if not found."
+msgstr "Visszaadja a [param name] nevű fájl indexét. Ha nincs ilyen fájl, [code]-1[/code] értéket ad vissza."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the name of the file at index [param idx]."
+msgstr "Visszaadja a [param idx] indexű fájl nevét."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the number of files in this directory."
+msgstr "Visszaadja a könyvtárban lévő fájlok számát."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns [code]true[/code] if the file at index [param idx] imported properly."
+msgstr "[code]true[/code] értéket ad vissza, ha a [param idx] indexű fájl importálása sikerült."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the path to the file at index [param idx]."
+msgstr "Visszaadja a [param idx] indexű fájl elérési útját."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the base class of the script class defined in the file at index [param idx]. If the file doesn't define a script class using the [code]class_name[/code] syntax, this will return an empty string."
+msgstr "Visszaadja a [param idx] indexű fájlban definiált szkriptosztály alaposztályát. Ha a fájl nem deklarál szkriptosztályt a [code]class_name[/code] szintaxissal, üres karakterláncot ad vissza."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the name of the script class defined in the file at index [param idx]. If the file doesn't define a script class using the [code]class_name[/code] syntax, this will return an empty string."
+msgstr "Visszaadja a [param idx] indexű fájlban definiált szkriptosztály nevét. Ha a fájl nem deklarál szkriptosztályt a [code]class_name[/code] szintaxissal, üres karakterláncot ad vissza."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the resource type of the file at index [param idx]. This returns a string such as [code]\"Resource\"[/code] or [code]\"GDScript\"[/code], [i]not[/i] a file extension such as [code]\".gd\"[/code]."
+msgstr "Visszaadja a [param idx] indexű fájl erőforrástípusát. Az eredmény például [code]\"Resource\"[/code] vagy [code]\"GDScript\"[/code], és [i]nem[/i] egy fájlkiterjesztés, például [code]\".gd\"[/code]."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the name of this directory."
+msgstr "Visszaadja ennek a könyvtárnak a nevét."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the path to this directory."
+msgstr "Visszaadja ennek a könyvtárnak az elérési útját."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the subdirectory at index [param idx]."
+msgstr "Visszaadja a [param idx] indexű alkönyvtárat."
+
+#: doc/classes/EditorFileSystemDirectory.xml
+msgid "Returns the number of subdirectories in this directory."
+msgstr "Visszaadja a könyvtár alkönyvtárainak számát."
+
+#: doc/classes/EditorResourcePreview.xml
+msgid "A node used to generate previews of resources or files."
+msgstr "Erőforrások és fájlok előnézetét előállító csomópont."
+
+#: doc/classes/EditorResourcePreview.xml
+msgid "This node is used to generate previews for resources or files.\n[b]Note:[/b] This class shouldn't be instantiated directly. Instead, access the singleton using [method EditorInterface.get_resource_previewer]."
+msgstr "Ez a csomópont erőforrások és fájlok előnézetét állítja elő.\n[b]Megjegyzés:[/b] Ebből az osztályból ne hozz létre közvetlenül példányt. Az egypéldányos objektumot az [method EditorInterface.get_resource_previewer] metódussal éred el."
+
+#: doc/classes/EditorResourcePreview.xml
+msgid "Check if the resource changed, if so, it will be invalidated and the corresponding signal emitted."
+msgstr "Ellenőrzi, megváltozott-e az erőforrás. Ha igen, érvényteleníti az előnézetét, és kibocsátja a megfelelő jelzést."
+
+#: doc/classes/EditorResourcePreview.xml
+msgid "Queue the [param resource] being edited for preview. Once the preview is ready, the [param receiver]'s [param receiver_func] will be called. The [param receiver_func] must take the following four arguments: [String] path, [Texture2D] preview, [Texture2D] thumbnail_preview, [Variant] userdata. [param userdata] can be anything, and will be returned when [param receiver_func] is called.\n[b]Note:[/b] If it was not possible to create the preview the [param receiver_func] will still be called, but the preview will be [code]null[/code]."
+msgstr "Sorba állítja a szerkesztett [param resource] erőforrást az előnézet elkészítéséhez. Amikor az előnézet elkészült, meghívja a [param receiver] objektum [param receiver_func] metódusát. A [param receiver_func] négy argumentumot fogad: [String] path, [Texture2D] preview, [Texture2D] thumbnail_preview és [Variant] userdata. A [param userdata] tetszőleges érték lehet, amelyet a [param receiver_func] megkap a meghívásakor.\n[b]Megjegyzés:[/b] Ha az előnézet nem készíthető el, a [param receiver_func] akkor is lefut, az előnézet értéke azonban [code]null[/code] lesz."
+
+#: doc/classes/EditorResourcePreview.xml
+msgid "Queue a resource file located at [param path] for preview. Once the preview is ready, the [param receiver]'s [param receiver_func] will be called. The [param receiver_func] must take the following four arguments: [String] path, [Texture2D] preview, [Texture2D] thumbnail_preview, [Variant] userdata. [param userdata] can be anything, and will be returned when [param receiver_func] is called.\n[b]Note:[/b] If it was not possible to create the preview the [param receiver_func] will still be called, but the preview will be [code]null[/code]."
+msgstr "Sorba állítja a [param path] útvonalon lévő erőforrásfájlt az előnézet elkészítéséhez. Amikor az előnézet elkészült, meghívja a [param receiver] objektum [param receiver_func] metódusát. A [param receiver_func] négy argumentumot fogad: [String] path, [Texture2D] preview, [Texture2D] thumbnail_preview és [Variant] userdata. A [param userdata] tetszőleges érték lehet, amelyet a [param receiver_func] megkap a meghívásakor.\n[b]Megjegyzés:[/b] Ha az előnézet nem készíthető el, a [param receiver_func] akkor is lefut, az előnézet értéke azonban [code]null[/code] lesz."
+
+#: doc/classes/EditorResourcePreview.xml
+msgid "Removes a custom preview generator."
+msgstr "Eltávolít egy egyéni előnézet-generátort."
+
+#: doc/classes/EditorResourcePreview.xml
+msgid "Emitted if a preview was invalidated (changed). [param path] corresponds to the path of the preview."
+msgstr "Előnézet érvénytelenítésekor, például változás esetén kibocsátott jelzés. A [param path] az érintett előnézethez tartozó útvonal."
+
+#: doc/classes/EditorResourcePreviewGenerator.xml
+msgid "Custom generator of previews."
+msgstr "Egyéni előnézet-generátor."
+
+#: doc/classes/EditorResourcePreviewGenerator.xml
+msgid "Custom code to generate previews. Check [member EditorSettings.filesystem/file_dialog/thumbnail_size] to find a proper size to generate previews at."
+msgstr "Egyéni kód előnézetek előállításához. Az előnézetek megfelelő méretéhez lásd az [member EditorSettings.filesystem/file_dialog/thumbnail_size] beállítást."
+
+#: doc/classes/EditorResourcePreviewGenerator.xml
+msgid "If this function returns [code]true[/code], the generator will call [method _generate] or [method _generate_from_path] for small previews as well.\nBy default, it returns [code]false[/code]."
+msgstr "Ha a metódus [code]true[/code] értéket ad vissza, a generátor a kis méretű előnézetekhez is meghívja az [method _generate] vagy az [method _generate_from_path] metódust.\nAlapértelmezés szerint [code]false[/code] értéket ad vissza."
+
+#: doc/classes/EditorResourcePreviewGenerator.xml
+msgid "If this function returns [code]true[/code], the generator will automatically generate the small previews from the normal preview texture generated by the methods [method _generate] or [method _generate_from_path].\nBy default, it returns [code]false[/code]."
+msgstr "Ha a metódus [code]true[/code] értéket ad vissza, a generátor az [method _generate] vagy az [method _generate_from_path] által előállított normál előnézeti textúrából automatikusan készít kis méretű előnézeteket.\nAlapértelmezés szerint [code]false[/code] értéket ad vissza."
+
+#: doc/classes/EditorResourcePreviewGenerator.xml
+msgid "Returns [code]true[/code] if your generator supports the resource of type [param type]."
+msgstr "[code]true[/code] értéket ad vissza, ha a generátor támogatja a [param type] típusú erőforrást."
+
+#: doc/classes/EditorResourcePreviewGenerator.xml
+msgid "Call from within [method _generate] to request the rendering server draw to the [param viewport]."
+msgstr "Az [method _generate] metódusból hívd meg, ha azt szeretnéd, hogy a renderelési kiszolgáló a [param viewport] nézetablakba rajzoljon."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "Godot editor's control for selecting [Resource] type properties."
+msgstr "A Godot szerkesztő vezérlőeleme [Resource] típusú tulajdonságok értékének kiválasztásához."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "This [Control] node is used in the editor's Inspector dock to allow editing of [Resource] type properties. It provides options for creating, loading, saving and converting resources. Can be used with [EditorInspectorPlugin] to recreate the same behavior.\n[b]Note:[/b] This [Control] does not include any editor for the resource, as editing is controlled by the Inspector dock itself or sub-Inspectors."
+msgstr "A szerkesztő tulajdonságpaneljén ez a [Control] csomópont teszi lehetővé a [Resource] típusú tulajdonságok szerkesztését. Erőforrásokat hozhatsz létre, tölthetsz be, menthetsz és alakíthatsz át vele. Ugyanezt a működést az [EditorInspectorPlugin] segítségével a saját bővítményedben is használhatod.\n[b]Megjegyzés:[/b] Ez a [Control] nem tartalmaz külön szerkesztőt az erőforrás belső értékeihez. Ezeket a tulajdonságpanel vagy annak beágyazott paneljei szerkesztik."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "This virtual method can be implemented to handle context menu items not handled by default. See [method _set_create_options]."
+msgstr "Ezt a virtuális metódust akkor valósítsd meg, ha az alapértelmezés szerint nem kezelt helyi menüpontokat szeretnéd kezelni. Lásd az [method _set_create_options] metódust."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "This virtual method is called when updating the context menu of an [member editable] [EditorResourcePicker]. Implement this method to override the \"New\" items section with your own options. [param menu_node] is a reference to the [PopupMenu] node.\n[b]Note:[/b] Implement [method _handle_menu_selected] to handle these custom items.\n[b]Note:[/b] Relevant built-in options (\"Load\", \"Copy\", \"Paste\", etc.) are automatically added to the [param menu_node] afterwards, using their hard-coded IDs starting from [code]0[/code]. Custom options need to use non-colliding IDs to be handled properly. Using [code]id = 100 + custom_option_index[/code] is safe (this is what the default items in the \"New\" section use)."
+msgstr "A motor akkor hívja meg ezt a virtuális metódust, amikor egy [member editable] [EditorResourcePicker] helyi menüje frissül. A metódus felülírásával lecserélheted az „Új” menüpontok csoportját saját menüpontokra. A [param menu_node] a [PopupMenu] csomópontra hivatkozik.\n[b]Megjegyzés:[/b] Az egyéni menüpontok kezeléséhez valósítsd meg az [method _handle_menu_selected] metódust.\n[b]Megjegyzés:[/b] A megfelelő beépített menüpontok, például a „Betöltés”, a „Másolás” és a „Beillesztés”, ezután automatikusan bekerülnek a [param menu_node] menübe, [code]0[/code]-tól induló, rögzített azonosítókkal. Az egyéni menüpontokhoz ütközésmentes azonosítókat használj. Az [code]id = 100 + custom_option_index[/code] képlet megfelelő, az „Új” csoport alapértelmezett elemei is ezt használják."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "Returns a list of all allowed types and subtypes corresponding to the [member base_type]. If the [member base_type] is empty, an empty list is returned."
+msgstr "Visszaadja a [member base_type] szerinti összes megengedett típust és altípust. Ha a [member base_type] üres, üres listát ad vissza."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "Sets the toggle mode state for the main button. Works only if [member toggle_mode] is set to [code]true[/code]."
+msgstr "Beállítja a főgomb kapcsolóállapotát. Csak akkor működik, ha a [member toggle_mode] értéke [code]true[/code]."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "The base type of allowed resource types. Can be a comma-separated list of several options."
+msgstr "A megengedett erőforrástípusok alaptípusa. Több alaptípus vesszővel elválasztva is megadható."
