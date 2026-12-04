@@ -75766,3 +75766,203 @@ msgstr "Beállítja a főgomb kapcsolóállapotát. Csak akkor működik, ha a [
 #: doc/classes/EditorResourcePicker.xml
 msgid "The base type of allowed resource types. Can be a comma-separated list of several options."
 msgstr "A megengedett erőforrástípusok alaptípusa. Több alaptípus vesszővel elválasztva is megadható."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "If [code]true[/code], the value can be selected and edited."
+msgstr "Ha [code]true[/code], az érték kiválasztható és szerkeszthető."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "The edited resource value."
+msgstr "A szerkesztett erőforrás értéke."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "If [code]true[/code], the main button with the resource preview works in the toggle mode. Use [method set_toggle_pressed] to manually set the state."
+msgstr "Ha [code]true[/code], az erőforrás előnézetét megjelenítő főgomb kapcsológombként működik. Az állapotát a [method set_toggle_pressed] metódussal állíthatod be kézzel."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "Emitted when the value of the edited resource was changed."
+msgstr "A szerkesztett erőforrás értékének megváltozásakor kibocsátott jelzés."
+
+#: doc/classes/EditorResourcePicker.xml
+msgid "Emitted when the resource value was set and user clicked to edit it. When [param inspect] is [code]true[/code], the signal was caused by the context menu \"Edit\" or \"Inspect\" option."
+msgstr "Akkor bocsátja ki a jelzést, ha az erőforrás értéke be van állítva, és a felhasználó rákattint a szerkesztéshez. Ha a [param inspect] értéke [code]true[/code], a jelzést a helyi menü „Szerkesztés” vagy „Vizsgálat” menüpontja váltotta ki."
+
+#: doc/classes/EditorScript.xml
+msgid "Base script that can be used to add extension functions to the editor."
+msgstr "Alapszkript, amellyel új funkciókat adhatsz a szerkesztőhöz."
+
+#: doc/classes/EditorScript.xml
+msgid "This method is executed by the Editor when [b]File > Run[/b] is used."
+msgstr "A szerkesztő a szkriptszerkesztő [b]Fájl > Futtatás[/b] menüpontjának kiválasztásakor hajtja végre ezt a metódust."
+
+#: doc/classes/EditorScript.xml
+msgid "Returns the edited (current) scene's root [Node]. Equivalent of [method EditorInterface.get_edited_scene_root]."
+msgstr "Visszaadja a jelenleg szerkesztett jelenet gyökércsomópontját ([Node]). Megegyezik az [method EditorInterface.get_edited_scene_root] metódus eredményével."
+
+#: doc/classes/EditorSelection.xml
+msgid "Manages the SceneTree selection in the editor."
+msgstr "A jelenetfa kijelölését kezeli a szerkesztőben."
+
+#: doc/classes/EditorSelection.xml
+msgid "This object manages the SceneTree selection in the editor.\n[b]Note:[/b] This class shouldn't be instantiated directly. Instead, access the singleton using [method EditorInterface.get_selection]."
+msgstr "Ez az objektum kezeli a jelenetfa kijelölését a szerkesztőben.\n[b]Megjegyzés:[/b] Ebből az osztályból ne hozz létre közvetlenül példányt. Az egypéldányos objektumot az [method EditorInterface.get_selection] metódussal éred el."
+
+#: doc/classes/EditorSelection.xml
+msgid "Adds a node to the selection.\n[b]Note:[/b] The newly selected node will not be automatically edited in the inspector. If you want to edit a node, use [method EditorInterface.edit_node]."
+msgstr "Hozzáad egy csomópontot a kijelöléshez.\n[b]Megjegyzés:[/b] A tulajdonságpanel nem nyitja meg automatikusan szerkesztésre az újonnan kijelölt csomópontot. Ehhez hívd meg az [method EditorInterface.edit_node] metódust."
+
+#: doc/classes/EditorSelection.xml
+msgid "Clear the selection."
+msgstr "Megszünteti a teljes kijelölést."
+
+#: doc/classes/EditorSelection.xml
+msgid "Returns the list of selected nodes."
+msgstr "Visszaadja a kijelölt csomópontok listáját."
+
+#: doc/classes/EditorSelection.xml
+msgid "Returns the list of top selected nodes only, excluding any children. This is useful for performing transform operations (moving them, rotating, etc.).\nFor example, if there is a node A with a child B and a sibling C, then selecting all three will cause this method to return only A and C. Changing the global transform of A will affect the global transform of B, so there is no need to change B separately."
+msgstr "Csak azokat a kijelölt csomópontokat adja vissza, amelyeknek nincs kijelölt felmenőjük. Ez átalakításokhoz, például mozgatáshoz vagy forgatáshoz hasznos.\nHa például A csomópont gyermeke B, testvére pedig C, mindhárom kijelölésekor a metódus csak A-t és C-t adja vissza. A csomópont globális transzformációjának módosítása B globális transzformációjára is hat, így B-t nem kell külön módosítani."
+
+#: doc/classes/EditorSelection.xml
+msgid "Returns the list of top selected nodes only, excluding any children. This is useful for performing transform operations (moving them, rotating, etc.). See [method get_top_selected_nodes]."
+msgstr "Csak azokat a kijelölt csomópontokat adja vissza, amelyeknek nincs kijelölt felmenőjük. Ez átalakításokhoz, például mozgatáshoz vagy forgatáshoz hasznos. Lásd a [method get_top_selected_nodes] metódust."
+
+#: doc/classes/EditorSelection.xml
+msgid "Removes a node from the selection."
+msgstr "Eltávolít egy csomópontot a kijelölésből."
+
+#: doc/classes/EditorSelection.xml
+msgid "Emitted when the selection changes."
+msgstr "A kijelölés megváltozásakor kibocsátott jelzés."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Manages undo history of scenes opened in the editor."
+msgstr "A szerkesztőben megnyitott jelenetek visszavonási előzményeit kezeli."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Register a method that will be called when the action is committed (i.e. the \"do\" action).\nIf this is the first operation, the [param object] will be used to deduce target undo history."
+msgstr "Regisztrál egy metódust, amely a művelet véglegesítésekor fut le. Ez a végrehajtási lépés.\nHa ez az első lépés, a célként használt visszavonási előzményt a [param object] alapján határozza meg."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Register a property value change for \"do\".\nIf this is the first operation, the [param object] will be used to deduce target undo history."
+msgstr "Egy tulajdonság értékének módosítását regisztrálja a végrehajtáshoz.\nHa ez az első lépés, a célként használt visszavonási előzményt a [param object] alapján határozza meg."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Register a reference for \"do\" that will be erased if the \"do\" history is lost. This is useful mostly for new nodes created for the \"do\" call. Do not use for resources."
+msgstr "A végrehajtáshoz regisztrál egy hivatkozást, amely a végrehajtási előzmény elvesztésekor törlődik. Ez főleg a végrehajtáshoz létrehozott új csomópontoknál hasznos. Erőforrásokhoz ne használd."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Register a method that will be called when the action is undone (i.e. the \"undo\" action).\nIf this is the first operation, the [param object] will be used to deduce target undo history."
+msgstr "Regisztrál egy metódust, amely a művelet visszavonásakor fut le. Ez a visszavonási lépés.\nHa ez az első lépés, a célként használt visszavonási előzményt a [param object] alapján határozza meg."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Register a property value change for \"undo\".\nIf this is the first operation, the [param object] will be used to deduce target undo history."
+msgstr "Egy tulajdonság értékének módosítását regisztrálja a visszavonáshoz.\nHa ez az első lépés, a célként használt visszavonási előzményt a [param object] alapján határozza meg."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Register a reference for \"undo\" that will be erased if the \"undo\" history is lost. This is useful mostly for nodes removed with the \"do\" call (not the \"undo\" call!)."
+msgstr "A visszavonáshoz regisztrál egy hivatkozást, amely a visszavonási előzmény elvesztésekor törlődik. Ez főleg a művelet végrehajtásakor eltávolított csomópontoknál hasznos. A visszavonáskor eltávolított csomópontokhoz a végrehajtási hivatkozás tartozik."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Commits the action. If [param execute] is [code]true[/code] (default), all \"do\" methods/properties are called/set when this function is called."
+msgstr "Véglegesíti a műveletet. Ha a [param execute] értéke [code]true[/code], ami az alapértelmezés, a metódus azonnal meghívja az összes végrehajtási metódust és beállítja a hozzájuk tartozó tulajdonságértékeket."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Create a new action. After this is called, do all your calls to [method add_do_method], [method add_undo_method], [method add_do_property], and [method add_undo_property], then commit the action with [method commit_action].\nThe way actions are merged is dictated by the [param merge_mode] argument.\nIf [param custom_context] object is provided, it will be used for deducing target history (instead of using the first operation).\nThe way undo operation are ordered in actions is dictated by [param backward_undo_ops]. When [param backward_undo_ops] is [code]false[/code] undo option are ordered in the same order they were added. Which means the first operation to be added will be the first to be undone.\nIf [param mark_unsaved] is [code]false[/code], the action will not mark the history as unsaved. This is useful for example for actions that change a selection, or a setting that will be saved automatically. Otherwise, this should be left to [code]true[/code] if the action requires saving by the user or if it can cause data loss when left unsaved."
+msgstr "Új műveletet hoz létre. Ezután hívd meg az [method add_do_method], az [method add_undo_method], az [method add_do_property] és az [method add_undo_property] metódusokat a szükséges lépésekhez, majd véglegesítsd a műveletet a [method commit_action] metódussal.\nA műveletek összevonásának módját a [param merge_mode] argumentum adja meg.\nHa megadtad a [param custom_context] objektumot, az előzmény kiválasztása az első lépés helyett ezen az objektumon alapul.\nA visszavonási lépések sorrendjét a [param backward_undo_ops] szabályozza. Ha a [param backward_undo_ops] értéke [code]false[/code], a visszavonási lépések a hozzáadás sorrendjében futnak le, vagyis az elsőként hozzáadott lépés kerül először sorra.\nHa a [param mark_unsaved] értéke [code]false[/code], a művelet nem jelöli mentetlenként az előzményt. Ez például kijelölés módosításakor vagy automatikusan mentett beállításnál hasznos. Hagyd [code]true[/code] értéken, ha a felhasználónak mentenie kell a művelet eredményét, vagy ha mentés nélkül adatvesztés történhet."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Forces the next operation (e.g. [method add_do_method]) to use the action's history rather than guessing it from the object. This is sometimes needed when a history can't be correctly determined, like for a nested resource that doesn't have a path yet.\nThis method should only be used when absolutely necessary, otherwise it might cause invalid history state. For most of complex cases, the [code]custom_context[/code] parameter of [method create_action] is sufficient."
+msgstr "A következő lépés, például az [method add_do_method] számára a művelet már kijelölt előzményét használja. Máskülönben a motor a lépés objektumából következtetne az előzményre. Akkor lehet szükség rá, ha az előzmény nem állapítható meg helyesen, például egy útvonal nélküli, beágyazott erőforrásnál.\nCsak akkor használd, ha feltétlenül szükséges, mert érvénytelen előzményállapotot okozhat. Az összetettebb esetek többségében elég a [method create_action] [code]custom_context[/code] paramétere."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Returns the [UndoRedo] object associated with the given history [param id].\n[param id] above [code]0[/code] are mapped to the opened scene tabs (but it doesn't match their order). [param id] of [code]0[/code] or lower have special meaning (see [enum SpecialHistory]).\nBest used with [method get_object_history_id]. This method is only provided in case you need some more advanced methods of [UndoRedo] (but keep in mind that directly operating on the [UndoRedo] object might affect editor's stability)."
+msgstr "Visszaadja a megadott [param id] azonosítójú előzményhez tartozó [UndoRedo] objektumot.\nA [code]0[/code]-nál nagyobb [param id] értékek a megnyitott jelenetfülekhez tartoznak, de az azonosítók sorrendje eltérhet a fülekétől. A [code]0[/code] vagy kisebb [param id] értékek külön jelentéssel bírnak. Lásd a [enum SpecialHistory] felsorolást.\nA [method get_object_history_id] metódussal együtt érdemes használni. Ez a metódus akkor hasznos, ha a [UndoRedo] összetettebb metódusaira van szükséged. Az [UndoRedo] objektum közvetlen módosítása befolyásolhatja a szerkesztő stabilitását."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Returns the history ID deduced from the given [param object]. It can be used with [method get_history_undo_redo]."
+msgstr "Visszaadja a megadott [param object] alapján megállapított előzményazonosítót. Az azonosító átadható a [method get_history_undo_redo] metódusnak."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Returns [code]true[/code] if the [EditorUndoRedoManager] is currently committing the action, i.e. running its \"do\" method or property change (see [method commit_action])."
+msgstr "[code]true[/code] értéket ad vissza, ha az [EditorUndoRedoManager] éppen véglegesíti a műveletet, vagyis meghívja a végrehajtási metódust vagy beállítja a tulajdonságértéket. Lásd a [method commit_action] metódust."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Emitted when the list of actions in any history has changed, either when an action is committed or a history is cleared."
+msgstr "Akkor bocsátja ki a jelzést, ha bármelyik előzmény műveletlistája megváltozik, akár művelet véglegesítésekor, akár egy előzmény törlésekor."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Emitted when the version of any history has changed as a result of undo or redo call."
+msgstr "Akkor bocsátja ki a jelzést, ha visszavonás vagy újra végrehajtás miatt megváltozik valamelyik előzmény verziója."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Global history not associated with any scene, but with external resources etc."
+msgstr "A jelenethez nem kötött globális előzmény, például külső erőforrásokhoz."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "History associated with remote inspector. Used when live editing a running project."
+msgstr "A távoli tulajdonságpanelhez tartozó előzmény. Futó projekt élő szerkesztésekor használatos."
+
+#: doc/classes/EditorUndoRedoManager.xml
+msgid "Invalid \"null\" history. It's a special value, not associated with any object."
+msgstr "Érvénytelen, üres előzményt jelöl. Ez a különleges érték egyetlen objektumhoz sem kapcsolódik."
+
+#: doc/classes/EditorCommandPalette.xml
+msgid "Godot editor's command palette."
+msgstr "A Godot szerkesztő parancspalettája."
+
+#: doc/classes/EditorCommandPalette.xml
+msgid "Adds a custom command to EditorCommandPalette.\n- [param command_name]: [String] (Name of the [b]Command[/b]. This is displayed to the user.)\n- [param key_name]: [String] (Name of the key for a particular [b]Command[/b]. This is used to uniquely identify the [b]Command[/b].)\n- [param binded_callable]: [Callable] (Callable of the [b]Command[/b]. This will be executed when the [b]Command[/b] is selected.)\n- [param shortcut_text]: [String] (Shortcut text of the [b]Command[/b] if available.)"
+msgstr "Egyéni parancsot ad a parancspalettához.\n- [param command_name]: [String]. A [b]parancs[/b] felhasználónak megjelenő neve.\n- [param key_name]: [String]. Az adott [b]parancs[/b] kulcsneve, amely egyedileg azonosítja a [b]parancsot[/b].\n- [param binded_callable]: [Callable]. A [b]parancshoz[/b] rendelt hívható objektum. Akkor fut le, amikor kiválasztják a [b]parancsot[/b].\n- [param shortcut_text]: [String]. A [b]parancs[/b] gyorsbillentyűjének felirata, ha van ilyen."
+
+#: doc/classes/EditorCommandPalette.xml
+msgid "Removes the custom command from EditorCommandPalette.\n- [param key_name]: [String] (Name of the key for a particular [b]Command[/b].)"
+msgstr "Eltávolítja az egyéni parancsot a parancspalettáról.\n- [param key_name]: [String]. Az adott [b]parancs[/b] kulcsneve."
+
+#: doc/classes/EditorContextMenuPlugin.xml
+msgid "Plugin for adding custom context menus in the editor."
+msgstr "Bővítmény egyéni helyi menük hozzáadásához a szerkesztőben."
+
+#: doc/classes/EditorContextMenuPlugin.xml
+msgid "Called when creating a context menu, custom options can be added by using the [method add_context_menu_item] or [method add_context_menu_item_from_shortcut] functions. [param paths] contains currently selected paths (depending on menu), which can be used to conditionally add options."
+msgstr "A helyi menü létrehozásakor hívódik meg. Egyéni menüpontokat az [method add_context_menu_item] vagy az [method add_context_menu_item_from_shortcut] metódussal adhatsz hozzá. A [param paths] a menütől függően az aktuálisan kijelölt útvonalakat tartalmazza. Ezek alapján feltételesen is hozzáadhatsz menüpontokat."
+
+#: doc/classes/EditorContextMenuPlugin.xml
+msgid "Context menu of Scene dock. [method _popup_menu] will be called with a list of paths to currently selected nodes, while option callback will receive the list of currently selected nodes."
+msgstr "A Jelenet dokk helyi menüje. Az [method _popup_menu] a kijelölt csomópontok útvonalainak listáját kapja meg. A menüpont visszahívása magukat a kijelölt csomópontokat kapja."
+
+#: doc/classes/EditorContextMenuPlugin.xml
+msgid "Context menu of FileSystem dock. [method _popup_menu] and option callback will be called with list of paths of the currently selected files."
+msgstr "A Fájlrendszer dokk helyi menüje. Az [method _popup_menu] és a menüpont visszahívása az aktuálisan kijelölt fájlok útvonalainak listáját kapja meg."
+
+#: doc/classes/EditorContextMenuPlugin.xml
+msgid "Context menu of Script editor's script tabs. [method _popup_menu] will be called with the path to the currently edited script, while option callback will receive reference to that script."
+msgstr "A szkriptszerkesztő szkriptfüleinek helyi menüje. Az [method _popup_menu] a jelenleg szerkesztett szkript útvonalát, a menüpont visszahívása pedig magát a szkriptet kapja meg."
+
+#: doc/classes/EditorContextMenuPlugin.xml
+msgid "Context menu of scene tabs. [method _popup_menu] will be called with the path of the clicked scene, or empty [PackedStringArray] if the menu was opened on empty space. The option callback will receive the path of the clicked scene, or empty [String] if none was clicked."
+msgstr "A jelenetfülek helyi menüje. Az [method _popup_menu] a kiválasztott jelenet útvonalát kapja meg, üres területen megnyitott menünél pedig üres [PackedStringArray] értéket kap. A menüpont visszahívása a kiválasztott jelenet útvonalát kapja, vagy üres [String] értéket, ha nem kattintottak jelenetre."
+
+#: doc/classes/EditorContextMenuPlugin.xml
+msgid "Context menu of the inspectors right-click menu. [method _popup_menu] will be called with an array of two items: The first will be the object's ID, the second will be the property name. An object can be retrieved from it's ID via [method @GlobalScope.instance_from_id] after converting it to an int. The option callback will receive the EditorProperty directly."
+msgstr "A tulajdonságpanel jobb egérgombbal megnyitható helyi menüje. Az [method _popup_menu] kételemű tömböt kap. Az első elem az objektum azonosítója, a második a tulajdonság neve. Az azonosítót egész számmá alakítva a [method @GlobalScope.instance_from_id] metódussal kérheted le az objektumot. A menüpont visszahívása közvetlenül az EditorProperty példányt kapja."
+
+#: doc/classes/EditorDebuggerPlugin.xml
+msgid "A base class to implement debugger plugins."
+msgstr "Hibakereső-bővítmények megvalósítására szolgáló alaposztály."
+
+#: doc/classes/EditorDebuggerPlugin.xml
+msgid "Override this method to be notified when a breakpoint is set in the editor."
+msgstr "Írd felül ezt a metódust, ha értesítést szeretnél kapni, amikor a szerkesztőben töréspontot állítanak be."
+
+#: doc/classes/EditorDebuggerPlugin.xml
+msgid "Override this method to be notified when all breakpoints are cleared in the editor."
+msgstr "Írd felül ezt a metódust, ha értesítést szeretnél kapni, amikor a szerkesztőben az összes töréspontot törlik."
+
+#: doc/classes/EditorDebuggerPlugin.xml
+msgid "Override this method to process incoming messages. The [param session_id] is the ID of the [EditorDebuggerSession] that received the [param message]. Use [method get_session] to retrieve the session. This method should return [code]true[/code] if the message is recognized."
+msgstr "A beérkező üzenetek feldolgozásához írd felül ezt a metódust. A [param session_id] annak az [EditorDebuggerSession] munkamenetnek az azonosítója, amely megkapta a [param message] üzenetet. A munkamenetet a [method get_session] metódussal kérheted le. Felismert üzenet esetén a metódus adjon vissza [code]true[/code] értéket."
+
+#: doc/classes/EditorDebuggerPlugin.xml
+msgid "Override this method to be notified whenever a new [EditorDebuggerSession] is created. Note that the session may be inactive during this stage."
+msgstr "Írd felül ezt a metódust, ha értesítést szeretnél kapni új [EditorDebuggerSession] létrehozásakor. Ebben a szakaszban a munkamenet még lehet inaktív."
