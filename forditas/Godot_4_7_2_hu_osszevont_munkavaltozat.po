@@ -75966,3 +75966,203 @@ msgstr "A beérkező üzenetek feldolgozásához írd felül ezt a metódust. A 
 #: doc/classes/EditorDebuggerPlugin.xml
 msgid "Override this method to be notified whenever a new [EditorDebuggerSession] is created. Note that the session may be inactive during this stage."
 msgstr "Írd felül ezt a metódust, ha értesítést szeretnél kapni új [EditorDebuggerSession] létrehozásakor. Ebben a szakaszban a munkamenet még lehet inaktív."
+
+#: doc/classes/EditorSettings.xml
+msgid "Object that holds the project-independent editor settings."
+msgstr "A projekttől független szerkesztőbeállításokat tároló objektum."
+
+#: doc/classes/EditorSettings.xml
+msgid "Checks if any settings with the prefix [param setting_prefix] exist in the set of changed settings. See also [method get_changed_settings]."
+msgstr "Ellenőrzi, hogy van-e a módosított beállítások között olyan, amelynek neve a [param setting_prefix] előtaggal kezdődik. Lásd még: [method get_changed_settings]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Erases the setting whose name is specified by [param property]."
+msgstr "Törli a [param property] paraméterrel megadott nevű beállítást."
+
+#: doc/classes/EditorSettings.xml
+msgid "Gets an array of the settings which have been changed since the last save. Note that internally [code]changed_settings[/code] is cleared after a successful save, so generally the most appropriate place to use this method is when processing [constant NOTIFICATION_EDITOR_SETTINGS_CHANGED]."
+msgstr "Tömbben adja vissza a legutóbbi mentés óta módosított beállításokat. Sikeres mentés után a szerkesztő kiüríti a belső [code]changed_settings[/code] gyűjteményt, így ezt a metódust általában a [constant NOTIFICATION_EDITOR_SETTINGS_CHANGED] értesítés feldolgozásakor érdemes meghívni."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the list of favorite files and directories for this project."
+msgstr "Visszaadja a projekt kedvencként megjelölt fájljainak és mappáinak listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns project-specific metadata for the [param section] and [param key] specified. If the metadata doesn't exist, [param default] will be returned instead. See also [method set_project_metadata]."
+msgstr "Visszaadja a projekt [param section] szakaszához és [param key] kulcsához tartozó metaadatot. Ha nincs ilyen metaadat, a [param default] értékét adja vissza. Lásd még: [method set_project_metadata]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the list of recently visited folders in the file dialog for this project."
+msgstr "Visszaadja a projekt fájlválasztó párbeszédablakában legutóbb megnyitott mappák listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the value of the setting specified by [param name]. This is equivalent to using [method Object.get] on the EditorSettings instance."
+msgstr "Visszaadja a [param name] nevű beállítás értékét. Egyenértékű azzal, mintha az [method Object.get] metódust hívnád meg az EditorSettings példányán."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the shortcut specified by [param path]. Tries to find a built-in action if no shortcut with the provided path is found in the shortcut list. If found, adds it to the list and returns it, otherwise returns [code]null[/code]."
+msgstr "Visszaadja a [param path] útvonalhoz tartozó gyorsbillentyűt. Ha a listában nincs ilyen útvonalú gyorsbillentyű, megpróbálja megkeresni a hozzá tartozó beépített műveletet. Ha megtalálja, felveszi a listára és visszaadja. Ha nincs találat, [code]null[/code] értéket ad vissza."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the list of stored shortcut paths."
+msgstr "Visszaadja a tárolt gyorsbillentyűk útvonalainak listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns [code]true[/code] if the setting specified by [param name] exists, [code]false[/code] otherwise."
+msgstr "[code]true[/code] értéket ad vissza, ha létezik a [param name] nevű beállítás, egyébként [code]false[/code] értéket."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns [code]true[/code] if the shortcut specified by [param path] exists, [code]false[/code] otherwise."
+msgstr "[code]true[/code] értéket ad vissza, ha létezik a [param path] útvonalhoz tartozó gyorsbillentyű, egyébként [code]false[/code] értéket."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns [code]true[/code] if the shortcut specified by [param path] matches the event specified by [param event], [code]false[/code] otherwise."
+msgstr "[code]true[/code] értéket ad vissza, ha a [param event] esemény megfelel a [param path] útvonalhoz rendelt gyorsbillentyűnek, egyébként [code]false[/code] értéket."
+
+#: doc/classes/EditorSettings.xml
+msgid "Marks the passed editor setting as being changed, see [method get_changed_settings]. Only settings which exist (see [method has_setting]) will be accepted."
+msgstr "Módosítottként jelöli meg a megadott szerkesztőbeállítást. Lásd: [method get_changed_settings]. Csak létező beállítás adható meg (lásd: [method has_setting])."
+
+#: doc/classes/EditorSettings.xml
+msgid "Removes the shortcut specified by [param path]."
+msgstr "Eltávolítja a [param path] útvonalhoz rendelt gyorsbillentyűt."
+
+#: doc/classes/EditorSettings.xml
+msgid "Overrides the built-in editor action [param name] with the input actions defined in [param actions_list]."
+msgstr "Felülírja a [param name] nevű beépített szerkesztőművelet bemeneti hozzárendeléseit a [param actions_list] listában megadottakkal."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the list of favorite files and directories for this project."
+msgstr "Beállítja a projekt kedvencként megjelölt fájljainak és mappáinak listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the initial value of the setting specified by [param name] to [param value]. This is used to provide a value for the Revert button in the Editor Settings. If [param update_current] is [code]true[/code], the setting is reset to [param value] as well."
+msgstr "A [param value] értékre állítja a [param name] nevű beállítás kezdeti értékét. Ezt az értéket használja a szerkesztő beállításainál a Visszaállítás gomb. Ha [param update_current] értéke [code]true[/code], a beállítás aktuális értéke is [param value] lesz."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets project-specific metadata with the [param section], [param key] and [param data] specified. This metadata is stored outside the project folder and therefore won't be checked into version control. See also [method get_project_metadata]."
+msgstr "Beállítja a projekt [param section] szakaszában a [param key] kulcshoz tartozó metaadatot a [param data] értékre. A szerkesztő a metaadatot a projekt mappáján kívül tárolja, így az nem kerül a verziókezelőbe. Lásd még: [method get_project_metadata]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the list of recently visited folders in the file dialog for this project."
+msgstr "Beállítja a projekt fájlválasztó párbeszédablakában legutóbb megnyitott mappák listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the [param value] of the setting specified by [param name]. This is equivalent to using [method Object.set] on the EditorSettings instance."
+msgstr "A [param value] értékre állítja a [param name] nevű beállítást. Egyenértékű azzal, mintha az [method Object.set] metódust hívnád meg az EditorSettings példányán."
+
+#: doc/classes/EditorSettings.xml
+msgid "A list of the available URLs that can be chosen in the Asset Store to fetch asset data. With the key being the name, and the value being the URL."
+msgstr "Az Eszköztárban kiválasztható URL-ek listája. Az Eszköztár ezekről a címekről kéri le az eszközök adatait. A kulcs a megjelenített név, az érték pedig az URL."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], automatically switches to the [b]Stack Trace[/b] panel when the debugger hits a breakpoint or steps."
+msgstr "Ha az értéke [code]true[/code], a hibakereső automatikusan a [b]Hívási verem[/b] panelre vált, amikor törésponthoz ér vagy lépteted a programot."
+
+#: doc/classes/EditorSettings.xml
+msgid "The limit of how many remote nodes can be selected at once.\n[b]Warning:[/b] Increasing this value is not recommended, as selecting too many can make the editing and inspection of remote properties unreliable."
+msgstr "Az egyszerre kijelölhető távoli csomópontok legnagyobb száma.\n[b]Figyelmeztetés:[/b] Az érték növelése nem ajánlott. Túl sok kijelölt csomópont esetén a távoli tulajdonságok vizsgálata és szerkesztése megbízhatatlanná válhat."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], enables collection of profiling data from non-GDScript Godot functions, such as engine class methods. Enabling this slows execution while profiling further."
+msgstr "Ha az értéke [code]true[/code], a teljesítményelemző a Godot nem GDScriptben írt függvényeiről, például a motor osztályainak metódusairól is gyűjt adatokat. Ez tovább lassítja a futást a mérés alatt."
+
+#: doc/classes/EditorSettings.xml
+msgid "The size of the profiler's frame history. The default value (3600) allows seeing up to 60 seconds of profiling if the project renders at a constant 60 FPS. Higher values allow viewing longer periods of profiling in the graphs, especially when the project is running at high framerates."
+msgstr "A teljesítményelemző által megőrzött képkockák száma. Az alapértelmezett 3600 képkocka állandó 60 FPS mellett legfeljebb 60 másodpercnyi mérési adatot jelenít meg. Nagyobb értéknél hosszabb időszak látható a grafikonokon. Ez különösen magas képkockasebességnél hasznos."
+
+#: doc/classes/EditorSettings.xml
+msgid "The maximum number of script functions that can be displayed per frame in the profiler. If there are more script functions called in a given profiler frame, these functions will be discarded from the profiling results entirely.\n[b]Note:[/b] This setting is only read when the profiler is first started, so changing it during profiling will have no effect."
+msgstr "A teljesítményelemzőben képkockánként megjeleníthető szkriptfüggvények legnagyobb száma. Ha egy adott képkockán ennél több szkriptfüggvényt hív meg a program, a többletfüggvények teljesen kimaradnak a mérés eredményéből.\n[b]Megjegyzés:[/b] A teljesítményelemző ezt a beállítást csak indításkor olvassa be, ezért a mérés közbeni módosítás hatástalan."
+
+#: doc/classes/EditorSettings.xml
+msgid "The target frame rate shown in the visual profiler graph, in frames per second."
+msgstr "A grafikus teljesítményelemző grafikonján jelölt cél-képkockasebesség, másodpercenkénti képkockában megadva."
+
+#: doc/classes/EditorSettings.xml
+msgid "The refresh interval for the remote inspector's properties (in seconds). Lower values are more reactive, but may cause stuttering while the project is running from the editor and the [b]Remote[/b] scene tree is selected in the Scene tree dock."
+msgstr "A távoli objektumok tulajdonságainak frissítési időköze a tulajdonságpanelen, másodpercben. Kisebb értéknél a változások hamarabb látszanak, de a projekt futása akadozhat, ha a szerkesztőből futtatod, és a Jelenetfa dokkban a [b]Távoli[/b] nézet van kiválasztva."
+
+#: doc/classes/EditorSettings.xml
+msgid "The refresh interval for the remote scene tree (in seconds). Lower values are more reactive, but may cause stuttering while the project is running from the editor and the [b]Remote[/b] scene tree is selected in the Scene tree dock."
+msgstr "A távoli jelenetfa frissítési időköze másodpercben. Kisebb értéknél a változások hamarabb látszanak, de a projekt futása akadozhat, ha a szerkesztőből futtatod, és a Jelenetfa dokkban a [b]Távoli[/b] nézet van kiválasztva."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays folders in the FileSystem dock's bottom pane when split mode is enabled. If [code]false[/code], only files will be displayed in the bottom pane. Split mode can be toggled by pressing the icon next to the [code]res://[/code] folder path.\n[b]Note:[/b] This setting has no effect when split mode is disabled (which is the default)."
+msgstr "Ha az értéke [code]true[/code], osztott nézetben a Fájlrendszer dokk alsó ablaktáblájában a mappák is megjelennek. Ha az értéke [code]false[/code], az alsó ablaktábla csak fájlokat jelenít meg. Az osztott nézet a [code]res://[/code] mappa útvonala melletti ikonnal kapcsolható be vagy ki.\n[b]Megjegyzés:[/b] A beállítás csak bekapcsolt osztott nézetben hatásos. Az osztott nézet alapértelmezés szerint ki van kapcsolva."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a confirmation dialog when moving or duplicating items in the FileSystem dock. This dialog can also be bypassed by holding [kbd]Shift[/kbd]."
+msgstr "Ha az értéke [code]true[/code], a Fájlrendszer dokk megerősítést kér az elemek áthelyezése vagy másolása előtt. A párbeszédablak a [kbd]Shift[/kbd] nyomva tartásával átugorható."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], scripts created in FileSystem dock will be automatically edited."
+msgstr "Ha az értéke [code]true[/code], a Fájlrendszer dokkban létrehozott szkriptek automatikusan megnyílnak szerkesztésre."
+
+#: doc/classes/EditorSettings.xml
+msgid "A comma separated list of unsupported file extensions to show in the FileSystem dock, e.g. [code]\"ico,icns\"[/code]."
+msgstr "A Godot által nem támogatott, de a Fájlrendszer dokkban megjelenítendő fájlkiterjesztések vesszővel elválasztott listája. Példa: [code]\"ico,icns\"[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "A comma separated list of file extensions to consider as editable text files in the FileSystem dock (by double-clicking on the files), e.g. [code]\"txt,md,cfg,ini,log,json,yml,yaml,toml,xml\"[/code]."
+msgstr "Azon fájlkiterjesztések vesszővel elválasztott listája, amelyekhez tartozó fájlok a Fájlrendszer dokkban dupla kattintással szerkeszthető szövegfájlként nyithatók meg. Példa: [code]\"txt,md,cfg,ini,log,json,yml,yaml,toml,xml\"[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The thumbnail size to use in the FileSystem dock (in pixels). See also [member filesystem/file_dialog/thumbnail_size]."
+msgstr "A Fájlrendszer dokk bélyegképeinek mérete képpontban. Lásd még: [member filesystem/file_dialog/thumbnail_size]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The refresh interval to use for the Inspector dock's properties. The effect of this setting is mainly noticeable when adjusting gizmos in the 2D/3D editor and looking at the inspector at the same time. Lower values make the inspector refresh more often, but take up more CPU time."
+msgstr "A tulajdonságpanelen megjelenő értékek frissítési időköze. A hatása főleg akkor látható, ha a 2D vagy 3D szerkesztő fogantyúit mozgatva figyeled a tulajdonságpanelt. Kisebb értéknél a panel gyakrabban frissül, de több processzoridőt igényel."
+
+#: doc/classes/EditorSettings.xml
+msgid "The tint intensity to use for the subresources background in the Inspector dock. The tint is used to distinguish between different subresources in the inspector. Higher values result in a more noticeable background color difference."
+msgstr "A tulajdonságpanelen megjelenő beágyazott erőforrások háttérszínének árnyalási erőssége. Az árnyalat segít megkülönböztetni ezeket az erőforrásokat. Nagyobb értéknél jobban látszik a háttérszínek közti különbség."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], accessibility related warnings are displayed alongside other configuration warnings."
+msgstr "Ha az értéke [code]true[/code], az akadálymentességi figyelmeztetések is megjelennek a többi beállítási figyelmeztetés mellett."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], when a node is deleted with animation tracks referencing it, a confirmation dialog appears before the tracks are deleted. The dialog will appear even when using the \"Delete (No Confirm)\" shortcut."
+msgstr "Ha az értéke [code]true[/code], és olyan csomópontot törölsz, amelyre animációs sávok hivatkoznak, a szerkesztő megerősítést kér a sávok törléséhez. A párbeszédablak a „Törlés (megerősítés nélkül)” gyorsbillentyű használatakor is megjelenik."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a confirmation dialog after left-clicking the \"percent\" icon next to a node name in the Scene tree dock. When clicked, this icon revokes the node's scene-unique name, which can impact the behavior of scripts that rely on this scene-unique name due to identifiers not being found anymore."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő megerősítést kér, amikor a Jelenetfa dokkban bal egérgombbal a csomópont neve melletti százalékjelre kattintasz. Ezzel az ikonnal vonhatod vissza a csomópont jeleneten belül egyedi nevét. Ez érintheti az erre a névre hivatkozó szkripteket, mert az azonosító többé nem oldható fel."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the scene tree dock will automatically unfold nodes when a node that has folded parents is selected."
+msgstr "Ha az értéke [code]true[/code], a Jelenetfa dokk automatikusan kinyitja a kijelölt csomópont összecsukott felmenőit."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the scene tree dock will only show nodes that match the filter, without showing parents that don't. This settings can also be changed in the Scene dock's top menu."
+msgstr "Ha az értéke [code]true[/code], a Jelenetfa dokk csak a szűrőnek megfelelő csomópontokat mutatja, a szűrőnek meg nem felelő szülőcsomópontokat elrejti. Ez a beállítás a Jelenet dokk felső menüjében is módosítható."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the Create dialog (Create New Node/Create New Resource) will start with all its sections expanded. Otherwise, sections will be collapsed until the user starts searching (which will automatically expand sections as needed)."
+msgstr "Ha az értéke [code]true[/code], a létrehozási párbeszédablak (Új csomópont létrehozása vagy Új erőforrás létrehozása) minden szakasza nyitva van megnyitáskor. Egyébként a szakaszok összecsukva maradnak a keresés megkezdéséig, ekkor a szükséges szakaszok automatikusan kinyílnak."
+
+#: doc/classes/EditorSettings.xml
+msgid "Delay time for automatic resampling in the 2D editor (in seconds)."
+msgstr "Az automatikus újramintavételezés késleltetése a 2D szerkesztőben, másodpercben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The \"start\" stop of the color gradient to use for bones in the 2D skeleton editor."
+msgstr "A csontok színátmenetének kezdőszíne a 2D csontvázszerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The \"end\" stop of the color gradient to use for bones in the 2D skeleton editor."
+msgstr "A csontok színátmenetének végszíne a 2D csontvázszerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for inverse kinematics-enabled bones in the 2D skeleton editor."
+msgstr "Az inverz kinematikát használó csontok színe a 2D csontvázszerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The outline color to use for non-selected bones in the 2D skeleton editor. See also [member editors/2d/bone_selected_color]."
+msgstr "A ki nem jelölt csontok körvonalának színe a 2D csontvázszerkesztőben. Lásd még: [member editors/2d/bone_selected_color]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The outline size in the 2D skeleton editor (in pixels). See also [member editors/2d/bone_width].\n[b]Note:[/b] Changes to this value only apply after modifying a [Bone2D] node in any way, or closing and reopening the scene."
+msgstr "A csontok körvonalának vastagsága a 2D csontvázszerkesztőben, képpontban. Lásd még: [member editors/2d/bone_width].\n[b]Megjegyzés:[/b] A változtatás csak egy [Bone2D] csomópont tetszőleges módosítása, illetve a jelenet bezárása és újbóli megnyitása után lép életbe."
