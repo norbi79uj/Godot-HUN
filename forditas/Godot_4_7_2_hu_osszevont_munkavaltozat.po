@@ -75966,3 +75966,403 @@ msgstr "A beérkező üzenetek feldolgozásához írd felül ezt a metódust. A 
 #: doc/classes/EditorDebuggerPlugin.xml
 msgid "Override this method to be notified whenever a new [EditorDebuggerSession] is created. Note that the session may be inactive during this stage."
 msgstr "Írd felül ezt a metódust, ha értesítést szeretnél kapni új [EditorDebuggerSession] létrehozásakor. Ebben a szakaszban a munkamenet még lehet inaktív."
+
+#: doc/classes/EditorSettings.xml
+msgid "Object that holds the project-independent editor settings."
+msgstr "A projekttől független szerkesztőbeállításokat tároló objektum."
+
+#: doc/classes/EditorSettings.xml
+msgid "Checks if any settings with the prefix [param setting_prefix] exist in the set of changed settings. See also [method get_changed_settings]."
+msgstr "Ellenőrzi, hogy van-e a módosított beállítások között olyan, amelynek neve a [param setting_prefix] előtaggal kezdődik. Lásd még: [method get_changed_settings]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Erases the setting whose name is specified by [param property]."
+msgstr "Törli a [param property] paraméterrel megadott nevű beállítást."
+
+#: doc/classes/EditorSettings.xml
+msgid "Gets an array of the settings which have been changed since the last save. Note that internally [code]changed_settings[/code] is cleared after a successful save, so generally the most appropriate place to use this method is when processing [constant NOTIFICATION_EDITOR_SETTINGS_CHANGED]."
+msgstr "Tömbben adja vissza a legutóbbi mentés óta módosított beállításokat. Sikeres mentés után a szerkesztő kiüríti a belső [code]changed_settings[/code] gyűjteményt, így ezt a metódust általában a [constant NOTIFICATION_EDITOR_SETTINGS_CHANGED] értesítés feldolgozásakor érdemes meghívni."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the list of favorite files and directories for this project."
+msgstr "Visszaadja a projekt kedvencként megjelölt fájljainak és mappáinak listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns project-specific metadata for the [param section] and [param key] specified. If the metadata doesn't exist, [param default] will be returned instead. See also [method set_project_metadata]."
+msgstr "Visszaadja a projekt [param section] szakaszához és [param key] kulcsához tartozó metaadatot. Ha nincs ilyen metaadat, a [param default] értékét adja vissza. Lásd még: [method set_project_metadata]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the list of recently visited folders in the file dialog for this project."
+msgstr "Visszaadja a projekt fájlválasztó párbeszédablakában legutóbb megnyitott mappák listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the value of the setting specified by [param name]. This is equivalent to using [method Object.get] on the EditorSettings instance."
+msgstr "Visszaadja a [param name] nevű beállítás értékét. Egyenértékű azzal, mintha az [method Object.get] metódust hívnád meg az EditorSettings példányán."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the shortcut specified by [param path]. Tries to find a built-in action if no shortcut with the provided path is found in the shortcut list. If found, adds it to the list and returns it, otherwise returns [code]null[/code]."
+msgstr "Visszaadja a [param path] útvonalhoz tartozó gyorsbillentyűt. Ha a listában nincs ilyen útvonalú gyorsbillentyű, megpróbálja megkeresni a hozzá tartozó beépített műveletet. Ha megtalálja, felveszi a listára és visszaadja. Ha nincs találat, [code]null[/code] értéket ad vissza."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns the list of stored shortcut paths."
+msgstr "Visszaadja a tárolt gyorsbillentyűk útvonalainak listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns [code]true[/code] if the setting specified by [param name] exists, [code]false[/code] otherwise."
+msgstr "[code]true[/code] értéket ad vissza, ha létezik a [param name] nevű beállítás, egyébként [code]false[/code] értéket."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns [code]true[/code] if the shortcut specified by [param path] exists, [code]false[/code] otherwise."
+msgstr "[code]true[/code] értéket ad vissza, ha létezik a [param path] útvonalhoz tartozó gyorsbillentyű, egyébként [code]false[/code] értéket."
+
+#: doc/classes/EditorSettings.xml
+msgid "Returns [code]true[/code] if the shortcut specified by [param path] matches the event specified by [param event], [code]false[/code] otherwise."
+msgstr "[code]true[/code] értéket ad vissza, ha a [param event] esemény megfelel a [param path] útvonalhoz rendelt gyorsbillentyűnek, egyébként [code]false[/code] értéket."
+
+#: doc/classes/EditorSettings.xml
+msgid "Marks the passed editor setting as being changed, see [method get_changed_settings]. Only settings which exist (see [method has_setting]) will be accepted."
+msgstr "Módosítottként jelöli meg a megadott szerkesztőbeállítást. Lásd: [method get_changed_settings]. Csak létező beállítás adható meg (lásd: [method has_setting])."
+
+#: doc/classes/EditorSettings.xml
+msgid "Removes the shortcut specified by [param path]."
+msgstr "Eltávolítja a [param path] útvonalhoz rendelt gyorsbillentyűt."
+
+#: doc/classes/EditorSettings.xml
+msgid "Overrides the built-in editor action [param name] with the input actions defined in [param actions_list]."
+msgstr "Felülírja a [param name] nevű beépített szerkesztőművelet bemeneti hozzárendeléseit a [param actions_list] listában megadottakkal."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the list of favorite files and directories for this project."
+msgstr "Beállítja a projekt kedvencként megjelölt fájljainak és mappáinak listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the initial value of the setting specified by [param name] to [param value]. This is used to provide a value for the Revert button in the Editor Settings. If [param update_current] is [code]true[/code], the setting is reset to [param value] as well."
+msgstr "A [param value] értékre állítja a [param name] nevű beállítás kezdeti értékét. Ezt az értéket használja a szerkesztő beállításainál a Visszaállítás gomb. Ha [param update_current] értéke [code]true[/code], a beállítás aktuális értéke is [param value] lesz."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets project-specific metadata with the [param section], [param key] and [param data] specified. This metadata is stored outside the project folder and therefore won't be checked into version control. See also [method get_project_metadata]."
+msgstr "Beállítja a projekt [param section] szakaszában a [param key] kulcshoz tartozó metaadatot a [param data] értékre. A szerkesztő a metaadatot a projekt mappáján kívül tárolja, így az nem kerül a verziókezelőbe. Lásd még: [method get_project_metadata]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the list of recently visited folders in the file dialog for this project."
+msgstr "Beállítja a projekt fájlválasztó párbeszédablakában legutóbb megnyitott mappák listáját."
+
+#: doc/classes/EditorSettings.xml
+msgid "Sets the [param value] of the setting specified by [param name]. This is equivalent to using [method Object.set] on the EditorSettings instance."
+msgstr "A [param value] értékre állítja a [param name] nevű beállítást. Egyenértékű azzal, mintha az [method Object.set] metódust hívnád meg az EditorSettings példányán."
+
+#: doc/classes/EditorSettings.xml
+msgid "A list of the available URLs that can be chosen in the Asset Store to fetch asset data. With the key being the name, and the value being the URL."
+msgstr "Az Eszköztárban kiválasztható URL-ek listája. Az Eszköztár ezekről a címekről kéri le az eszközök adatait. A kulcs a megjelenített név, az érték pedig az URL."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], automatically switches to the [b]Stack Trace[/b] panel when the debugger hits a breakpoint or steps."
+msgstr "Ha az értéke [code]true[/code], a hibakereső automatikusan a [b]Hívási verem[/b] panelre vált, amikor törésponthoz ér vagy lépteted a programot."
+
+#: doc/classes/EditorSettings.xml
+msgid "The limit of how many remote nodes can be selected at once.\n[b]Warning:[/b] Increasing this value is not recommended, as selecting too many can make the editing and inspection of remote properties unreliable."
+msgstr "Az egyszerre kijelölhető távoli csomópontok legnagyobb száma.\n[b]Figyelmeztetés:[/b] Az érték növelése nem ajánlott. Túl sok kijelölt csomópont esetén a távoli tulajdonságok vizsgálata és szerkesztése megbízhatatlanná válhat."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], enables collection of profiling data from non-GDScript Godot functions, such as engine class methods. Enabling this slows execution while profiling further."
+msgstr "Ha az értéke [code]true[/code], a teljesítményelemző a Godot nem GDScriptben írt függvényeiről, például a motor osztályainak metódusairól is gyűjt adatokat. Ez tovább lassítja a futást a mérés alatt."
+
+#: doc/classes/EditorSettings.xml
+msgid "The size of the profiler's frame history. The default value (3600) allows seeing up to 60 seconds of profiling if the project renders at a constant 60 FPS. Higher values allow viewing longer periods of profiling in the graphs, especially when the project is running at high framerates."
+msgstr "A teljesítményelemző által megőrzött képkockák száma. Az alapértelmezett 3600 képkocka állandó 60 FPS mellett legfeljebb 60 másodpercnyi mérési adatot jelenít meg. Nagyobb értéknél hosszabb időszak látható a grafikonokon. Ez különösen magas képkockasebességnél hasznos."
+
+#: doc/classes/EditorSettings.xml
+msgid "The maximum number of script functions that can be displayed per frame in the profiler. If there are more script functions called in a given profiler frame, these functions will be discarded from the profiling results entirely.\n[b]Note:[/b] This setting is only read when the profiler is first started, so changing it during profiling will have no effect."
+msgstr "A teljesítményelemzőben képkockánként megjeleníthető szkriptfüggvények legnagyobb száma. Ha egy adott képkockán ennél több szkriptfüggvényt hív meg a program, a többletfüggvények teljesen kimaradnak a mérés eredményéből.\n[b]Megjegyzés:[/b] A teljesítményelemző ezt a beállítást csak indításkor olvassa be, ezért a mérés közbeni módosítás hatástalan."
+
+#: doc/classes/EditorSettings.xml
+msgid "The target frame rate shown in the visual profiler graph, in frames per second."
+msgstr "A grafikus teljesítményelemző grafikonján jelölt cél-képkockasebesség, másodpercenkénti képkockában megadva."
+
+#: doc/classes/EditorSettings.xml
+msgid "The refresh interval for the remote inspector's properties (in seconds). Lower values are more reactive, but may cause stuttering while the project is running from the editor and the [b]Remote[/b] scene tree is selected in the Scene tree dock."
+msgstr "A távoli objektumok tulajdonságainak frissítési időköze a tulajdonságpanelen, másodpercben. Kisebb értéknél a változások hamarabb látszanak, de a projekt futása akadozhat, ha a szerkesztőből futtatod, és a Jelenetfa dokkban a [b]Távoli[/b] nézet van kiválasztva."
+
+#: doc/classes/EditorSettings.xml
+msgid "The refresh interval for the remote scene tree (in seconds). Lower values are more reactive, but may cause stuttering while the project is running from the editor and the [b]Remote[/b] scene tree is selected in the Scene tree dock."
+msgstr "A távoli jelenetfa frissítési időköze másodpercben. Kisebb értéknél a változások hamarabb látszanak, de a projekt futása akadozhat, ha a szerkesztőből futtatod, és a Jelenetfa dokkban a [b]Távoli[/b] nézet van kiválasztva."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays folders in the FileSystem dock's bottom pane when split mode is enabled. If [code]false[/code], only files will be displayed in the bottom pane. Split mode can be toggled by pressing the icon next to the [code]res://[/code] folder path.\n[b]Note:[/b] This setting has no effect when split mode is disabled (which is the default)."
+msgstr "Ha az értéke [code]true[/code], osztott nézetben a Fájlrendszer dokk alsó ablaktáblájában a mappák is megjelennek. Ha az értéke [code]false[/code], az alsó ablaktábla csak fájlokat jelenít meg. Az osztott nézet a [code]res://[/code] mappa útvonala melletti ikonnal kapcsolható be vagy ki.\n[b]Megjegyzés:[/b] A beállítás csak bekapcsolt osztott nézetben hatásos. Az osztott nézet alapértelmezés szerint ki van kapcsolva."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a confirmation dialog when moving or duplicating items in the FileSystem dock. This dialog can also be bypassed by holding [kbd]Shift[/kbd]."
+msgstr "Ha az értéke [code]true[/code], a Fájlrendszer dokk megerősítést kér az elemek áthelyezése vagy másolása előtt. A párbeszédablak a [kbd]Shift[/kbd] nyomva tartásával átugorható."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], scripts created in FileSystem dock will be automatically edited."
+msgstr "Ha az értéke [code]true[/code], a Fájlrendszer dokkban létrehozott szkriptek automatikusan megnyílnak szerkesztésre."
+
+#: doc/classes/EditorSettings.xml
+msgid "A comma separated list of unsupported file extensions to show in the FileSystem dock, e.g. [code]\"ico,icns\"[/code]."
+msgstr "A Godot által nem támogatott, de a Fájlrendszer dokkban megjelenítendő fájlkiterjesztések vesszővel elválasztott listája. Példa: [code]\"ico,icns\"[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "A comma separated list of file extensions to consider as editable text files in the FileSystem dock (by double-clicking on the files), e.g. [code]\"txt,md,cfg,ini,log,json,yml,yaml,toml,xml\"[/code]."
+msgstr "Azon fájlkiterjesztések vesszővel elválasztott listája, amelyekhez tartozó fájlok a Fájlrendszer dokkban dupla kattintással szerkeszthető szövegfájlként nyithatók meg. Példa: [code]\"txt,md,cfg,ini,log,json,yml,yaml,toml,xml\"[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The thumbnail size to use in the FileSystem dock (in pixels). See also [member filesystem/file_dialog/thumbnail_size]."
+msgstr "A Fájlrendszer dokk bélyegképeinek mérete képpontban. Lásd még: [member filesystem/file_dialog/thumbnail_size]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The refresh interval to use for the Inspector dock's properties. The effect of this setting is mainly noticeable when adjusting gizmos in the 2D/3D editor and looking at the inspector at the same time. Lower values make the inspector refresh more often, but take up more CPU time."
+msgstr "A tulajdonságpanelen megjelenő értékek frissítési időköze. A hatása főleg akkor látható, ha a 2D vagy 3D szerkesztő fogantyúit mozgatva figyeled a tulajdonságpanelt. Kisebb értéknél a panel gyakrabban frissül, de több processzoridőt igényel."
+
+#: doc/classes/EditorSettings.xml
+msgid "The tint intensity to use for the subresources background in the Inspector dock. The tint is used to distinguish between different subresources in the inspector. Higher values result in a more noticeable background color difference."
+msgstr "A tulajdonságpanelen megjelenő beágyazott erőforrások háttérszínének árnyalási erőssége. Az árnyalat segít megkülönböztetni ezeket az erőforrásokat. Nagyobb értéknél jobban látszik a háttérszínek közti különbség."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], accessibility related warnings are displayed alongside other configuration warnings."
+msgstr "Ha az értéke [code]true[/code], az akadálymentességi figyelmeztetések is megjelennek a többi beállítási figyelmeztetés mellett."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], when a node is deleted with animation tracks referencing it, a confirmation dialog appears before the tracks are deleted. The dialog will appear even when using the \"Delete (No Confirm)\" shortcut."
+msgstr "Ha az értéke [code]true[/code], és olyan csomópontot törölsz, amelyre animációs sávok hivatkoznak, a szerkesztő megerősítést kér a sávok törléséhez. A párbeszédablak a „Törlés (megerősítés nélkül)” gyorsbillentyű használatakor is megjelenik."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a confirmation dialog after left-clicking the \"percent\" icon next to a node name in the Scene tree dock. When clicked, this icon revokes the node's scene-unique name, which can impact the behavior of scripts that rely on this scene-unique name due to identifiers not being found anymore."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő megerősítést kér, amikor a Jelenetfa dokkban bal egérgombbal a csomópont neve melletti százalékjelre kattintasz. Ezzel az ikonnal vonhatod vissza a csomópont jeleneten belül egyedi nevét. Ez érintheti az erre a névre hivatkozó szkripteket, mert az azonosító többé nem oldható fel."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the scene tree dock will automatically unfold nodes when a node that has folded parents is selected."
+msgstr "Ha az értéke [code]true[/code], a Jelenetfa dokk automatikusan kinyitja a kijelölt csomópont összecsukott felmenőit."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the scene tree dock will only show nodes that match the filter, without showing parents that don't. This settings can also be changed in the Scene dock's top menu."
+msgstr "Ha az értéke [code]true[/code], a Jelenetfa dokk csak a szűrőnek megfelelő csomópontokat mutatja, a szűrőnek meg nem felelő szülőcsomópontokat elrejti. Ez a beállítás a Jelenet dokk felső menüjében is módosítható."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the Create dialog (Create New Node/Create New Resource) will start with all its sections expanded. Otherwise, sections will be collapsed until the user starts searching (which will automatically expand sections as needed)."
+msgstr "Ha az értéke [code]true[/code], a létrehozási párbeszédablak (Új csomópont létrehozása vagy Új erőforrás létrehozása) minden szakasza nyitva van megnyitáskor. Egyébként a szakaszok összecsukva maradnak a keresés megkezdéséig, ekkor a szükséges szakaszok automatikusan kinyílnak."
+
+#: doc/classes/EditorSettings.xml
+msgid "Delay time for automatic resampling in the 2D editor (in seconds)."
+msgstr "Az automatikus újramintavételezés késleltetése a 2D szerkesztőben, másodpercben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The \"start\" stop of the color gradient to use for bones in the 2D skeleton editor."
+msgstr "A csontok színátmenetének kezdőszíne a 2D csontvázszerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The \"end\" stop of the color gradient to use for bones in the 2D skeleton editor."
+msgstr "A csontok színátmenetének végszíne a 2D csontvázszerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for inverse kinematics-enabled bones in the 2D skeleton editor."
+msgstr "Az inverz kinematikát használó csontok színe a 2D csontvázszerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The outline color to use for non-selected bones in the 2D skeleton editor. See also [member editors/2d/bone_selected_color]."
+msgstr "A ki nem jelölt csontok körvonalának színe a 2D csontvázszerkesztőben. Lásd még: [member editors/2d/bone_selected_color]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The outline size in the 2D skeleton editor (in pixels). See also [member editors/2d/bone_width].\n[b]Note:[/b] Changes to this value only apply after modifying a [Bone2D] node in any way, or closing and reopening the scene."
+msgstr "A csontok körvonalának vastagsága a 2D csontvázszerkesztőben, képpontban. Lásd még: [member editors/2d/bone_width].\n[b]Megjegyzés:[/b] A változtatás csak egy [Bone2D] csomópont tetszőleges módosítása, illetve a jelenet bezárása és újbóli megnyitása után lép életbe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for selected bones in the 2D skeleton editor. See also [member editors/2d/bone_outline_color]."
+msgstr "A kijelölt csontok színe a 2D csontvázszerkesztőben. Lásd még: [member editors/2d/bone_outline_color]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The bone width in the 2D skeleton editor (in pixels). See also [member editors/2d/bone_outline_size].\n[b]Note:[/b] Changes to this value only apply after modifying a [Bone2D] node in any way, or closing and reopening the scene."
+msgstr "A csontok szélessége a 2D csontvázszerkesztőben, képpontban. Lásd még: [member editors/2d/bone_outline_size].\n[b]Megjegyzés:[/b] A változtatás csak egy [Bone2D] csomópont tetszőleges módosítása, illetve a jelenet bezárása és újbóli megnyitása után lép életbe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The grid color to use in the 2D editor."
+msgstr "A rács színe a 2D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The guides color to use in the 2D editor. Guides can be created by dragging the mouse cursor from the rulers."
+msgstr "A segédvonalak színe a 2D szerkesztőben. Új segédvonalat az egérmutató vonalzóról való elhúzásával hozhatsz létre."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the selection rectangle that surrounds selected locked nodes in the 2D editor viewport."
+msgstr "A 2D szerkesztő nézetében a kijelölt, zárolt csomópontokat körülvevő kijelölési keret színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The thickness of the coordinate ruler in the 2D editor. Increasing this will also increase the size of the ruler font, improving readability when using a lower editor scale. The editor may force a minimum size to keep the ruler numbers legible."
+msgstr "A koordinátavonalzó vastagsága a 2D szerkesztőben. Növelésével a vonalzó betűmérete is nő, így kisebb szerkesztőméretezés mellett is könnyebb leolvasni az értékeket. A szerkesztő minimális méretet írhat elő, hogy a számok olvashatók maradjanak."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the selection rectangle outlines that surrounds selected nodes in the 2D editor viewport."
+msgstr "A kijelölt csomópontokat körülvevő kijelölési keret körvonalának színe a 2D szerkesztő nézetében."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use when drawing smart snapping lines in the 2D editor. The smart snapping lines will automatically display when moving 2D nodes if smart snapping is enabled in the Snapping Options menu at the top of the 2D editor viewport."
+msgstr "Az intelligens illesztés segédvonalainak színe a 2D szerkesztőben. A vonalak 2D csomópontok mozgatásakor automatikusan megjelennek, ha a nézet tetején található illesztési beállítások menüjében be van kapcsolva az intelligens illesztés."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the 2D editor will snap to integer zoom values when not holding the [kbd]Alt[/kbd] key. If [code]false[/code], this behavior is swapped."
+msgstr "Ha az értéke [code]true[/code], a 2D szerkesztő egész nagyítási értékekhez igazodik mindaddig, amíg nem tartod nyomva az [kbd]Alt[/kbd] billentyűt. Ha az értéke [code]false[/code], csak nyomva tartott billentyűnél igazodik az egész értékekhez."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of the viewport border in the 2D editor. This border represents the viewport's size at the base resolution defined in the Project Settings. Objects placed outside this border will not be visible unless a [Camera2D] node is used, or unless the window is resized and the stretch mode is set to [code]disabled[/code]."
+msgstr "A nézetablak határvonalának színe a 2D szerkesztőben. Ez a keret a nézetablak méretét mutatja a projektbeállításokban megadott alapfelbontás mellett. A kereten kívüli objektumok csak akkor látszanak, ha [Camera2D] csomópontot használsz, vagy ha átméretezed az ablakot, és a nyújtási mód értéke [code]disabled[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The factor to use when zooming in or out in the 2D editor. For example, [code]1.1[/code] will zoom in by 10% with every step. If set to [code]2.0[/code], zooming will only cycle through powers of two."
+msgstr "A 2D szerkesztő nagyításának és kicsinyítésének lépésenkénti szorzója. Az [code]1.1[/code] például lépésenként 10%-kal növeli a nagyítást. [code]2.0[/code] értéknél csak a kettő hatványainak megfelelő nagyítási szintek között lehet váltani."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the active selection box that surrounds selected nodes in the 3D editor viewport.\n[b]Note:[/b] The term \"active\" indicates that this object is the primary selection used as the basis for certain operations. This is the last selected [Node3D], which can be reordered with [kbd]Shift + Left mouse button[/kbd]."
+msgstr "A kijelölt csomópontokat körülvevő aktív kijelölési keret színe a 3D szerkesztő nézetében.\n[b]Megjegyzés:[/b] Az „aktív” jelölés azt mutatja, melyik a bizonyos műveletekhez viszonyítási alapként használt elsődleges kijelölés. Ez a legutóbb kijelölt [Node3D]. A kijelölési sorrend a [kbd]Shift + Left mouse button[/kbd] kombinációval változtatható meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "The default camera vertical field of view to use in the 3D editor (in degrees). The camera field of view can be adjusted on a per-scene basis using the [b]View[/b] menu at the top of the 3D editor. If a scene had its camera field of view adjusted using the [b]View[/b] menu, this setting is ignored in the scene in question. This setting is also ignored while a [Camera3D] node is being previewed in the editor.\n[b]Note:[/b] The editor camera always uses the [b]Keep Height[/b] aspect mode."
+msgstr "A kamera alapértelmezett függőleges látószöge a 3D szerkesztőben, fokban. A látószög jelenetenként módosítható a 3D szerkesztő tetején található [b]Nézet[/b] menüben. Ha egy jelenethez a [b]Nézet[/b] menüben külön látószöget állítasz be, abban a jelenetben ez az alapérték nem érvényesül. A beállítás akkor sem érvényesül, amikor a szerkesztő egy [Camera3D] csomópont képét mutatja előnézetben.\n[b]Megjegyzés:[/b] A szerkesztő kamerája mindig a [b]Magasság megtartása[/b] képaránymódot használja."
+
+#: doc/classes/EditorSettings.xml
+msgid "The modifier key to use to enable freelook in the 3D editor (on top of pressing the right mouse button).\n[b]Note:[/b] Regardless of this setting, the freelook toggle keyboard shortcut ([kbd]Shift + F[/kbd] by default) is always available.\n[b]Note:[/b] On certain window managers on Linux, the [kbd]Alt[/kbd] key will be intercepted by the window manager when clicking a mouse button at the same time. This means Godot will not see the modifier key as being pressed."
+msgstr "A jobb egérgombbal együtt lenyomandó módosítóbillentyű a szabad kameramozgás aktiválásához a 3D szerkesztőben.\n[b]Megjegyzés:[/b] A szabad kameramozgást váltó gyorsbillentyű (alapértelmezés szerint [kbd]Shift + F[/kbd]) ettől a beállítástól függetlenül mindig használható.\n[b]Megjegyzés:[/b] Egyes linuxos ablakkezelők egérkattintás közben elfogják az [kbd]Alt[/kbd] billentyű eseményét. Ilyenkor a Godot nem érzékeli a módosítóbillentyű lenyomását."
+
+#: doc/classes/EditorSettings.xml
+msgid "The base 3D freelook speed in units per second. This can be adjusted by using the mouse wheel while in freelook mode, or by holding down the \"fast\" or \"slow\" modifier keys ([kbd]Shift[/kbd] and [kbd]Alt[/kbd] by default, respectively)."
+msgstr "A szabad kameramozgás alapsebessége a 3D szerkesztőben, másodpercenkénti egységben. Szabad kameramozgás közben az egérgörgővel vagy a gyorsító és lassító módosítóbillentyűk (alapból rendre a [kbd]Shift[/kbd] és az [kbd]Alt[/kbd]) nyomva tartásával állítható."
+
+#: doc/classes/EditorSettings.xml
+msgid "The inertia of the 3D freelook camera. Higher values make the camera start and stop slower, which looks smoother but adds latency."
+msgstr "A kamera tehetetlensége szabad kameramozgáskor a 3D szerkesztőben. Nagyobb értéknél a kamera lassabban indul el és áll meg. Ettől egyenletesebbnek látszik a mozgás, de a kamera később reagál."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], invert the vertical mouse axis when using freelook mode in the 3D editor."
+msgstr "Ha az értéke [code]true[/code], megfordítja az egér függőleges tengelyét a 3D szerkesztő szabad kameramozgás módjában."
+
+#: doc/classes/EditorSettings.xml
+msgid "The navigation scheme to use when freelook is enabled in the 3D editor. Some of the navigation schemes below may be more convenient when designing specific levels in the 3D editor.\n- [b]Default:[/b] The \"Freelook Forward\", \"Freelook Backward\", \"Freelook Up\" and \"Freelook Down\" keys will move relative to the camera, taking its pitch angle into account for the movement.\n- [b]Partially Axis-Locked:[/b] The \"Freelook Forward\" and \"Freelook Backward\" keys will move relative to the camera, taking its pitch angle into account for the movement. The \"Freelook Up\" and \"Freelook Down\" keys will move in an \"absolute\" manner, [i]not[/i] taking the camera's pitch angle into account for the movement.\n- [b]Fully Axis-Locked:[/b] The \"Freelook Forward\", \"Freelook Backward\", \"Freelook Up\" and \"Freelook Down\" keys will move in an \"absolute\" manner, [i]not[/i] taking the camera's pitch angle into account for the movement.\nSee also [member editors/3d/navigation/navigation_scheme]."
+msgstr "A szabad kameramozgáshoz használt navigációs mód a 3D szerkesztőben. Bizonyos pályák kialakításához az alábbi módok valamelyike kényelmesebb lehet.\n- [b]Alapértelmezett:[/b] A szabad kameramozgás előre, hátra, felfelé és lefelé billentyűi a kamerához viszonyítva mozgatnak, figyelembe véve a kamera függőleges dőlését.\n- [b]Részlegesen tengelyhez kötött:[/b] Az előre és hátra billentyűk a kamerához viszonyítva mozgatnak, figyelembe véve a kamera függőleges dőlését. A felfelé és lefelé billentyűk a világ függőleges tengelye mentén mozgatnak, így [i]nem[/i] veszik figyelembe a kamera dőlését.\n- [b]Teljesen tengelyhez kötött:[/b] Az előre, hátra, felfelé és lefelé billentyűkkel végzett mozgás [i]nem[/i] veszi figyelembe a kamera függőleges dőlését.\nLásd még: [member editors/3d/navigation/navigation_scheme]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse sensitivity to use while freelook mode is active in the 3D editor. See also [member editors/3d/navigation_feel/orbit_sensitivity]."
+msgstr "Az egér érzékenysége a 3D szerkesztő szabad kameramozgás módjában. Lásd még: [member editors/3d/navigation_feel/orbit_sensitivity]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], freelook speed is linked to the zoom value used in the camera orbit mode in the 3D editor."
+msgstr "Ha az értéke [code]true[/code], a szabad kameramozgás sebessége a nagyítási értéktől függ, amelyet a 3D szerkesztő a kamera körbeforgatásakor használ."
+
+#: doc/classes/EditorSettings.xml
+msgid "The grid division bias to use in the 3D editor. Negative values will cause small grid divisions to appear earlier, whereas positive values will cause small grid divisions to appear later."
+msgstr "A rács osztási szintjének eltolása a 3D szerkesztőben. Negatív értékeknél hamarabb, pozitív értékeknél később jelennek meg a kisebb rácsosztások."
+
+#: doc/classes/EditorSettings.xml
+msgid "The largest grid division to use in the 3D editor. Together with [member editors/3d/primary_grid_steps], this determines how large the grid divisions can be. The grid divisions will not be able to get larger than [code]primary_grid_steps ^ grid_division_level_max[/code] units. By default, when [member editors/3d/primary_grid_steps] is [code]8[/code], this means grid divisions cannot get larger than [code]64[/code] units each (so primary grid lines are [code]512[/code] units apart), no matter how far away the camera is from the grid."
+msgstr "A legnagyobb rácsosztás a 3D szerkesztőben. A [member editors/3d/primary_grid_steps] beállítással együtt határozza meg a rácsosztások legnagyobb méretét. Egy rácsosztás legfeljebb [code]primary_grid_steps ^ grid_division_level_max[/code] egység lehet. Ha a [member editors/3d/primary_grid_steps] az alapértelmezett [code]8[/code], a rácsosztás legfeljebb [code]64[/code] egység lehet (a fő rácsvonalak távolsága így [code]512[/code] egység), bármilyen messze is legyen a kamera a rácstól."
+
+#: doc/classes/EditorSettings.xml
+msgid "The smallest grid division to use in the 3D editor. Together with [member editors/3d/primary_grid_steps], this determines how small the grid divisions can be. The grid divisions will not be able to get smaller than [code]primary_grid_steps ^ grid_division_level_min[/code] units. By default, this means grid divisions cannot get smaller than 1 unit each, no matter how close the camera is from the grid."
+msgstr "A legkisebb rácsosztás a 3D szerkesztőben. A [member editors/3d/primary_grid_steps] beállítással együtt határozza meg a rácsosztások legkisebb méretét. Egy rácsosztás legalább [code]primary_grid_steps ^ grid_division_level_min[/code] egység. Az alapbeállításokkal a rácsosztás legalább egy egység, bármilyen közel is legyen a kamera a rácshoz."
+
+#: doc/classes/EditorSettings.xml
+msgid "The grid size in units. Higher values prevent the grid from appearing \"cut off\" at certain angles, but make the grid more demanding to render. Depending on the camera's position, the grid may not be fully visible since a shader is used to fade it progressively."
+msgstr "A rács mérete egységben. Nagyobb értéknél a rács bizonyos szögekből kevésbé tűnik levágottnak, de a kirajzolása erőforrás-igényesebb. A kamera helyzetétől függően a rács egy része eltűnhet, mert egy árnyaló fokozatosan elhalványítja."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], renders the grid on the XY plane in perspective view. This can be useful for 3D side-scrolling games."
+msgstr "Ha az értéke [code]true[/code], perspektivikus nézetben kirajzolja a rácsot az XY síkon. Ez oldalra gördülő 3D játékok készítésekor hasznos lehet."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], renders the grid on the XZ plane in perspective view."
+msgstr "Ha az értéke [code]true[/code], perspektivikus nézetben kirajzolja a rácsot az XZ síkon."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], renders the grid on the YZ plane in perspective view. This can be useful for 3D side-scrolling games."
+msgstr "Ha az értéke [code]true[/code], perspektivikus nézetben kirajzolja a rácsot a YZ síkon. Ez oldalra gördülő 3D játékok készítésekor hasznos lehet."
+
+#: doc/classes/EditorSettings.xml
+msgid "Opacity of the default gizmo for moving, rotating, and scaling 3D nodes."
+msgstr "A 3D csomópontok mozgatására, forgatására és méretezésére használt alapértelmezett fogantyú átlátszatlansága."
+
+#: doc/classes/EditorSettings.xml
+msgid "Size of the default gizmo for moving, rotating, and scaling 3D nodes."
+msgstr "A 3D csomópontok mozgatására, forgatására és méretezésére használt alapértelmezett fogantyú mérete."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], enables 3-button mouse emulation mode. This is useful on laptops when using a trackpad.\nWhen 3-button mouse emulation mode is enabled, the pan, zoom and orbit modifiers can always be used in the 3D editor viewport, even when not holding down any mouse button."
+msgstr "Ha az értéke [code]true[/code], bekapcsolja a háromgombos egér emulálását. Ez érintőpados laptopokon hasznos.\nA háromgombos egér emulálásakor a pásztázás, nagyítás és körbeforgatás módosítóbillentyűi a 3D szerkesztő nézetében egérgomb lenyomása nélkül is használhatók."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], allows using the top row [kbd]0[/kbd]-[kbd]9[/kbd] keys to function as their equivalent numpad keys for 3D editor navigation. This should be enabled on keyboards that have no numeric keypad available."
+msgstr "Ha az értéke [code]true[/code], a 3D szerkesztőben a billentyűzet felső sorában lévő [kbd]0[/kbd]–[kbd]9[/kbd] billentyűk a numerikus billentyűzet megfelelő billentyűiként használhatók a navigációhoz. Ezt akkor érdemes bekapcsolni, ha a billentyűzeten nincs külön numerikus rész."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], invert the horizontal mouse axis when panning or orbiting in the 3D editor. This setting does [i]not[/i] apply to freelook mode."
+msgstr "Ha az értéke [code]true[/code], megfordítja az egér vízszintes tengelyét pásztázás vagy körbeforgatás közben a 3D szerkesztőben. A szabad kameramozgásra ez [i]nem[/i] vonatkozik."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], invert the vertical mouse axis when panning or orbiting in the 3D editor."
+msgstr "Ha az értéke [code]true[/code], megfordítja az egér függőleges tengelyét pásztázás vagy körbeforgatás közben a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The navigation scheme preset to use in the 3D editor. Changing this setting will affect the mouse button and modifier keys used to navigate the 3D editor viewport.\nAll schemes can use [kbd]Mouse wheel[/kbd] to zoom.\n- [b]Godot:[/b] [kbd]Middle mouse button[/kbd] to orbit. [kbd]Shift + Middle mouse button[/kbd] to pan. [kbd]Ctrl + Middle mouse button[/kbd] to zoom.\n- [b]Maya:[/b] [kbd]Alt + Left mouse button[/kbd] to orbit. [kbd]Middle mouse button[/kbd] to pan, [kbd]Shift + Middle mouse button[/kbd] to pan 10 times faster. [kbd]Alt + Right mouse button[/kbd] to zoom.\n- [b]Modo:[/b] [kbd]Alt + Left mouse button[/kbd] to orbit. [kbd]Alt + Shift + Left mouse button[/kbd] to pan. [kbd]Ctrl + Alt + Left mouse button[/kbd] to zoom.\n- [b]Tablet/Trackpad:[/b] [kbd]Alt[/kbd] to orbit. [kbd]Shift[/kbd] to pan. [kbd]Ctrl[/kbd] to zoom. Enables 3-button mouse emulation mode.\nSee also [member editors/3d/navigation/orbit_mouse_button], [member editors/3d/navigation/pan_mouse_button], [member editors/3d/navigation/zoom_mouse_button], [member editors/3d/freelook/freelook_navigation_scheme], and [member editors/3d/navigation/emulate_3_button_mouse].\n[b]Note:[/b] On certain window managers on Linux, the [kbd]Alt[/kbd] key will be intercepted by the window manager when clicking a mouse button at the same time. This means Godot will not see the modifier key as being pressed."
+msgstr "A 3D szerkesztő navigációs sémája. A beállítás határozza meg, mely egérgombokkal és módosítóbillentyűkkel mozoghatsz a 3D szerkesztő nézetében.\nMindegyik sémában használható a [kbd]Mouse wheel[/kbd] a nagyításhoz.\n- [b]Godot:[/b] [kbd]Middle mouse button[/kbd] a körbeforgatáshoz, [kbd]Shift + Middle mouse button[/kbd] a pásztázáshoz, [kbd]Ctrl + Middle mouse button[/kbd] a nagyításhoz.\n- [b]Maya:[/b] [kbd]Alt + Left mouse button[/kbd] a körbeforgatáshoz, [kbd]Middle mouse button[/kbd] a pásztázáshoz, [kbd]Shift + Middle mouse button[/kbd] a tízszer gyorsabb pásztázáshoz, [kbd]Alt + Right mouse button[/kbd] a nagyításhoz.\n- [b]Modo:[/b] [kbd]Alt + Left mouse button[/kbd] a körbeforgatáshoz, [kbd]Alt + Shift + Left mouse button[/kbd] a pásztázáshoz, [kbd]Ctrl + Alt + Left mouse button[/kbd] a nagyításhoz.\n- [b]Táblagép/érintőpad:[/b] [kbd]Alt[/kbd] a körbeforgatáshoz, [kbd]Shift[/kbd] a pásztázáshoz, [kbd]Ctrl[/kbd] a nagyításhoz. Bekapcsolja a háromgombos egér emulálását.\nLásd még: [member editors/3d/navigation/orbit_mouse_button], [member editors/3d/navigation/pan_mouse_button], [member editors/3d/navigation/zoom_mouse_button], [member editors/3d/freelook/freelook_navigation_scheme] és [member editors/3d/navigation/emulate_3_button_mouse].\n[b]Megjegyzés:[/b] Egyes linuxos ablakkezelők egérkattintás közben elfogják az [kbd]Alt[/kbd] billentyű eseményét. Ilyenkor a Godot nem érzékeli a módosítóbillentyű lenyomását."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse button that needs to be held down to orbit in the 3D editor viewport."
+msgstr "A 3D szerkesztő nézetében a körbeforgatáshoz nyomva tartandó egérgomb."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse button that needs to be held down to pan in the 3D editor viewport."
+msgstr "A 3D szerkesztő nézetében a pásztázáshoz nyomva tartandó egérgomb."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], shows gizmos for moving and rotating the camera in the bottom corners of the 3D editor's viewport. Useful for devices that use touch screen."
+msgstr "Ha az értéke [code]true[/code], a 3D szerkesztő nézetének alsó sarkaiban megjelennek a kamera mozgatására és forgatására szolgáló vezérlők. Érintőképernyős eszközökön hasznos."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], shows a small orientation gizmo in the top-right corner of the 3D editor's viewports."
+msgstr "Ha az értéke [code]true[/code], a 3D szerkesztő nézeteinek jobb felső sarkában megjelenik egy kis irányjelző."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], warps the mouse around the 3D viewport while panning in the 3D editor. This makes it possible to pan over a large area without having to exit panning and adjust the mouse cursor."
+msgstr "Ha az értéke [code]true[/code], pásztázás közben a nézet egyik szélét elérő egérmutató az átellenes szélen jelenik meg. Így nagyobb területet járhatsz be a pásztázás megszakítása és a mutató áthelyezése nélkül."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse button that needs to be held down to zoom in the 3D editor viewport."
+msgstr "A 3D szerkesztő nézetében a nagyításhoz nyomva tartandó egérgomb."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse cursor movement direction to use when zooming by moving the mouse. This does not affect zooming with the mouse wheel."
+msgstr "Az egérmutató mozgásiránya, amelyet a szerkesztő a mutató mozgatásával végzett nagyításhoz használ. Az egérgörgős nagyítást ez nem érinti."
+
+#: doc/classes/EditorSettings.xml
+msgid "The angle threshold for snapping camera rotation to 45-degree angles while orbiting with [kbd]Alt[/kbd] held."
+msgstr "Az a szögküszöb, amelyen belül a kamera forgatása 45 fokos lépésekhez igazodik, ha körbeforgatás közben nyomva tartod az [kbd]Alt[/kbd] billentyűt."
+
+#: doc/classes/EditorSettings.xml
+msgid "The inertia to use when orbiting in the 3D editor. Higher values make the camera start and stop slower, which looks smoother but adds latency."
+msgstr "A kamera tehetetlensége körbeforgatáskor a 3D szerkesztőben. Nagyobb értéknél a kamera lassabban indul el és áll meg. Ettől egyenletesebbnek látszik a mozgás, de a kamera később reagál."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse sensitivity to use when orbiting in the 3D editor. See also [member editors/3d/freelook/freelook_sensitivity]."
+msgstr "Az egér érzékenysége körbeforgatáskor a 3D szerkesztőben. Lásd még: [member editors/3d/freelook/freelook_sensitivity]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The inertia to use when panning in the 3D editor. Higher values make the camera start and stop slower, which looks smoother but adds latency."
+msgstr "A kamera tehetetlensége pásztázáskor a 3D szerkesztőben. Nagyobb értéknél a kamera lassabban indul el és áll meg. Ettől egyenletesebbnek látszik a mozgás, de a kamera később reagál."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse sensitivity to use when panning in the 3D editor."
+msgstr "Az egér érzékenysége pásztázáskor a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The inertia to use when zooming in the 3D editor. Higher values make the camera start and stop slower, which looks smoother but adds latency."
+msgstr "A kamera tehetetlensége nagyításkor a 3D szerkesztőben. Nagyobb értéknél a kamera lassabban indul el és áll meg. Ettől egyenletesebbnek látszik a mozgás, de a kamera később reagál."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the primary 3D grid. The color's alpha channel affects the grid's opacity."
+msgstr "A 3D szerkesztő fő rácsvonalainak színe. A szín alfa-csatornája befolyásolja a vonalak átlátszatlanságát."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the secondary 3D grid. This is generally a less visible color than [member editors/3d/primary_grid_color]. The color's alpha channel affects the grid's opacity."
+msgstr "A 3D szerkesztő másodlagos rácsvonalainak színe. Ez általában kevésbé feltűnő, mint a [member editors/3d/primary_grid_color] színe. A szín alfa-csatornája befolyásolja a vonalak átlátszatlanságát."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the selection box that surrounds selected nodes in the 3D editor viewport."
+msgstr "A kijelölt csomópontokat körülvevő kijelölési keret színe a 3D szerkesztő nézetében."
