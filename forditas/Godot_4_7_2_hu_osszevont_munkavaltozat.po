@@ -76366,3 +76366,403 @@ msgstr "A 3D szerkesztő másodlagos rácsvonalainak színe. Ez általában kev�
 #: doc/classes/EditorSettings.xml
 msgid "The color to use for the selection box that surrounds selected nodes in the 3D editor viewport."
 msgstr "A kijelölt csomópontokat körülvevő kijelölési keret színe a 3D szerkesztő nézetében."
+
+#: doc/classes/EditorSettings.xml
+msgid "The scale of the outer circle of the rotation gizmo as view plane rotation in the 3D editor. If set to [code]2.0[/code], the outer circle has twice the radius of the XYZ rotation gizmo sphere."
+msgstr "A nézetsíkban történő forgatáshoz használt külső kör méretaránya a 3D szerkesztőben. [code]2.0[/code] értéknél a külső kör sugara az XYZ forgatófogantyú gömbje sugarának kétszerese."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the AABB gizmo that displays the [GeometryInstance3D]'s custom [AABB]."
+msgstr "A [GeometryInstance3D] egyéni [AABB] határolódobozát megjelenítő segédjelölés színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color for [Camera3D]s."
+msgstr "A [Camera3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color for CSG nodes (such as [CSGShape3D] or [CSGBox3D])."
+msgstr "A CSG-csomópontok, például a [CSGShape3D] és a [CSGBox3D] segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color for [Decal] nodes."
+msgstr "A [Decal] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color for [FogVolume] nodes."
+msgstr "A [FogVolume] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color for the [GridMap] grid."
+msgstr "A [GridMap] rácsának színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color for the [IKModifier3D] guides."
+msgstr "Az [IKModifier3D] segédvonalainak színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color override to use for 3D editor gizmos if the [Node3D] in question is part of an instantiated scene file (from the perspective of the current scene)."
+msgstr "A [Node3D] csomópont segédjelölésének felülírt színe a 3D szerkesztőben, ha a csomópont az aktuális jelenetbe példányosított másik jelenetfájl része."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color for [Joint3D]s and [PhysicalBone3D]s."
+msgstr "A [Joint3D] és a [PhysicalBone3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "Color for representing [member Joint3D.node_a] for some [Joint3D] types."
+msgstr "Egyes [Joint3D] típusoknál a [member Joint3D.node_a] test jelölésének színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "Color for representing [member Joint3D.node_b] for some [Joint3D] types."
+msgstr "Egyes [Joint3D] típusoknál a [member Joint3D.node_b] test jelölésének színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "Color of lines displayed in baked [LightmapGI] node's grid."
+msgstr "A sütött [LightmapGI] csomópont rácsvonalainak színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [LightmapProbe] nodes."
+msgstr "A [LightmapProbe] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [OccluderInstance3D] nodes."
+msgstr "Az [OccluderInstance3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [GPUParticlesAttractor3D] nodes."
+msgstr "A [GPUParticlesAttractor3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [GPUParticlesCollision3D] nodes."
+msgstr "A [GPUParticlesCollision3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [CPUParticles3D] and [GPUParticles3D] nodes."
+msgstr "A [CPUParticles3D] és a [GPUParticles3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [Path3D] tilt circles, which indicate the direction the [Curve3D] is tilted towards."
+msgstr "A [Path3D] dőlési köreinek színe a 3D szerkesztőben. A körök azt mutatják, hogy merre dől a [Curve3D]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [ReflectionProbe] nodes."
+msgstr "A [ReflectionProbe] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for the currently selected [Skeleton3D] bone."
+msgstr "A [Skeleton3D] éppen kijelölt csontjához tartozó segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [Skeleton3D] nodes."
+msgstr "A [Skeleton3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [SpringBoneCollision3D] nodes."
+msgstr "A [SpringBoneCollision3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [SpringBoneCollision3D] nodes with inside mode."
+msgstr "A belső módot használó [SpringBoneCollision3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [SpringBoneSimulator3D] nodes."
+msgstr "A [SpringBoneSimulator3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [AudioStreamPlayer3D]'s emission angle."
+msgstr "Az [AudioStreamPlayer3D] kibocsátási szögét jelző segédjelölés színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [VisibleOnScreenNotifier3D] and [VisibleOnScreenEnabler3D] nodes."
+msgstr "A [VisibleOnScreenNotifier3D] és a [VisibleOnScreenEnabler3D] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The 3D editor gizmo color used for [VoxelGI] nodes."
+msgstr "A [VoxelGI] csomópontok segédjelölésének színe a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The length of [Skeleton3D] bone gizmos in the 3D editor."
+msgstr "A [Skeleton3D] csontjaihoz tartozó tengelyjelölések hossza a 3D szerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The shape of [Skeleton3D] bone gizmos in the 3D editor. [b]Wire[/b] is a thin line, while [b]Octahedron[/b] is a set of lines that represent a thicker hollow line pointing in a specific direction (similar to most 3D animation software)."
+msgstr "A [Skeleton3D] csontjaihoz tartozó segédjelölések alakja a 3D szerkesztőben. A [b]Drótváz[/b] egy vékony vonal, az [b]Oktaéder[/b] pedig több vonalból kirajzolt, üreges és a csont irányába mutató vastagabb jelölés, amilyet a legtöbb 3D animációs program is használ."
+
+#: doc/classes/EditorSettings.xml
+msgid "Size of probe gizmos displayed when editing [LightmapGI] and [LightmapProbe] nodes. Setting this to [code]0.0[/code] will hide the probe spheres of [LightmapGI] and wireframes of [LightmapProbe] nodes, but will keep the wireframes linking probes from [LightmapGI] and billboard icons from [LightmapProbe] intact."
+msgstr "A [LightmapGI] és a [LightmapProbe] szerkesztésekor megjelenő mintavételi jelölések mérete. [code]0.0[/code] értéknél a [LightmapGI] mintavételi gömbjei és a [LightmapProbe] csomópontok drótvázai eltűnnek, a [LightmapGI] mintavételi pontjait összekötő drótváz és a [LightmapProbe] kamera felé forduló ikonjai viszont megmaradnak."
+
+#: doc/classes/EditorSettings.xml
+msgid "Size of the disk gizmo displayed when editing [Path3D]'s tilt handles."
+msgstr "A [Path3D] dőlésfogantyúinak szerkesztésekor látható korong mérete."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], collision shapes in the 3D editor are visible only when selected. If [code]false[/code], collision shapes are always visible."
+msgstr "Ha az értéke [code]true[/code], az ütközési alakzatok csak kijelölve látszanak a 3D szerkesztőben. Ha az értéke [code]false[/code], mindig látszanak."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], automatically updates animation tracks' target paths when renaming or reparenting nodes in the Scene tree dock."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő automatikusan frissíti az animációs sávok célútvonalait, amikor a Jelenetfa dokkban átnevezel egy csomópontot vagy másik szülő alá helyezed."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], display a confirmation dialog when adding a new track to an animation by pressing the \"key\" icon next to a property. Holding Shift will bypass the dialog.\nIf [code]false[/code], the behavior is reversed, i.e. the dialog only appears when Shift is held."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő megerősítést kér, amikor egy tulajdonság melletti kulcsikonra kattintva új sávot adsz az animációhoz. A Shift nyomva tartásával átugorhatod a párbeszédablakot.\nHa az értéke [code]false[/code], a párbeszédablak csak akkor jelenik meg, ha nyomva tartod a Shift billentyűt."
+
+#: doc/classes/EditorSettings.xml
+msgid "Default step used when creating a new [Animation] in the Animation bottom panel. Only affects the first animation created in the [AnimationPlayer]. By default, other newly created animations will use the step from the previous ones.\nThis value is always expressed in seconds. If you want e.g. [code]10[/code] FPS to be the default, you need to set the default step to [code]0.1[/code]."
+msgstr "Az Animáció alsó panelen létrehozott [Animation] alapértelmezett lépésköze. Csak az [AnimationPlayer] első új animációjára vonatkozik. A további animációk alapból a korábbi animációk lépésközét használják.\nAz érték mindig másodpercben értendő. Ha például [code]10[/code] FPS-t szeretnél alapértéknek, állítsd a lépésközt [code]0.1[/code] értékre."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], create a Bezier track instead of a standard track when pressing the \"key\" icon next to a property. Bezier tracks provide more control over animation curves, but are more difficult to adjust quickly."
+msgstr "Ha az értéke [code]true[/code], a tulajdonság melletti kulcsikonra kattintva a szerkesztő Bézier-sávot hoz létre a szokásos sáv helyett. A Bézier-sávokkal finomabban szabályozhatók az animációs görbék, viszont nehezebb gyorsan módosítani őket."
+
+#: doc/classes/EditorSettings.xml
+msgid "Controls whether [AnimationPlayer] will apply snapping to nearest integer FPS when snapping is in Seconds mode. The option is remembered locally for a scene and this option only determines the default value when scene doesn't have local state yet."
+msgstr "Meghatározza, hogy másodpercalapú illesztési módban az [AnimationPlayer] a legközelebbi egész FPS-értékhez igazítsa-e az illesztést. A szerkesztő jelenetenként jegyzi meg a választást. Ez a beállítás akkor adja meg az alapértéket, ha a jelenethez még nincs mentett választás."
+
+#: doc/classes/EditorSettings.xml
+msgid "Default step mode for [AnimationPlayer] (seconds or FPS). The option is remembered locally for a scene and this option only determines the default value when scene doesn't have local state yet."
+msgstr "Az [AnimationPlayer] lépésközének alapértelmezett módja (másodperc vagy FPS). A szerkesztő jelenetenként jegyzi meg a választást. Ez a beállítás akkor adja meg az alapértéket, ha a jelenethez még nincs mentett választás."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], animation keys and markers are inserted at the current time in the animation.\nIf [code]false[/code], they are inserted at the mouse cursor's position."
+msgstr "Ha az értéke [code]true[/code], a kulcskockák és az animációjelölők az animáció aktuális időpontjára kerülnek.\nHa az értéke [code]false[/code], a mutató által jelzett időpontra kerülnek."
+
+#: doc/classes/EditorSettings.xml
+msgid "The modulate color to use for \"future\" frames displayed in the animation editor's onion skinning feature."
+msgstr "Az animációszerkesztő hagymahéj nézetében megjelenő későbbi képkockák színezésére használt szín."
+
+#: doc/classes/EditorSettings.xml
+msgid "The modulate color to use for \"past\" frames displayed in the animation editor's onion skinning feature."
+msgstr "Az animációszerkesztő hagymahéj nézetében megjelenő korábbi képkockák színezésére használt szín."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color at the top of the VU meter gradient when it is active."
+msgstr "A szintmérő színátmenetének felső végpontjának színe aktív állapotban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color at the bottom of the VU meter gradient when it is active."
+msgstr "A szintmérő színátmenetének alsó végpontjának színe aktív állapotban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color at 0 dB of the VU meter gradient when it is active."
+msgstr "A szintmérő színátmenetének színe 0 dB-nél aktív állapotban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color at the top of the VU meter gradient when it is inactive."
+msgstr "A szintmérő színátmenetének felső végpontjának színe inaktív állapotban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color at the bottom of the VU meter gradient when it is inactive."
+msgstr "A szintmérő színátmenetének alsó végpontjának színe inaktív állapotban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color at 0 dB of the VU meter gradient when it is inactive."
+msgstr "A szintmérő színátmenetének színe 0 dB-nél inaktív állapotban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The multiplier color for the VU meter gradient when it is inactive."
+msgstr "Az inaktív szintmérő színátmenetét módosító szorzószín."
+
+#: doc/classes/EditorSettings.xml
+msgid "The maximum distance at which tiles can be placed on a GridMap, relative to the camera position (in 3D units)."
+msgstr "A kamerától mért legnagyobb távolság, ameddig elemeket helyezhetsz el a GridMap rácsán, 3D egységben megadva."
+
+#: doc/classes/EditorSettings.xml
+msgid "Texture size of mesh previews generated for GridMap's MeshLibrary."
+msgstr "A GridMap MeshLibrary erőforrásának hálóiról készített előnézeti textúrák mérete."
+
+#: doc/classes/EditorSettings.xml
+msgid "The panning speed when using the mouse wheel or touchscreen events in the 2D editor. This setting does not apply to panning by holding down the middle or right mouse buttons."
+msgstr "A pásztázás sebessége a 2D szerkesztőben az egérgörgő vagy az érintőképernyő használatakor. A középső vagy jobb egérgomb nyomva tartásával végzett pásztázást ez a beállítás nem érinti."
+
+#: doc/classes/EditorSettings.xml
+msgid "Controls whether the mouse wheel scroll zooms or pans in the 2D editor. See also [member editors/panning/sub_editors_panning_scheme] and [member editors/panning/animation_editors_panning_scheme]."
+msgstr "Meghatározza, hogy a 2D szerkesztőben az egérgörgő nagyítson vagy pásztázzon. Lásd még: [member editors/panning/sub_editors_panning_scheme] és [member editors/panning/animation_editors_panning_scheme]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Controls whether the mouse wheel scroll zooms or pans in the animation track and Bezier editors. See also [member editors/panning/2d_editor_panning_scheme] and [member editors/panning/sub_editors_panning_scheme] (which controls the animation blend tree editor's pan behavior)."
+msgstr "Meghatározza, hogy az animációsávok és a Bézier-görbék szerkesztőjében az egérgörgő nagyítson vagy pásztázzon. Lásd még: [member editors/panning/2d_editor_panning_scheme] és [member editors/panning/sub_editors_panning_scheme]. Az utóbbi az animációs keverési fa szerkesztőjének pásztázását is szabályozza."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], allows panning by holding down [kbd]Space[/kbd] in the 2D editor viewport (in addition to panning with the middle or right mouse buttons). If [code]false[/code], the left mouse button must be held down while holding down [kbd]Space[/kbd] to pan in the 2D editor viewport."
+msgstr "Ha az értéke [code]true[/code], a 2D szerkesztő nézetében a középső vagy a jobb egérgomb mellett a [kbd]Space[/kbd] nyomva tartásával is pásztázhatsz. Ha az értéke [code]false[/code], a [kbd]Space[/kbd] használatakor a bal egérgombot is nyomva kell tartanod a pásztázáshoz."
+
+#: doc/classes/EditorSettings.xml
+msgid "Controls whether the mouse wheel scroll zooms or pans in subeditors. The list of affected subeditors is: animation blend tree editor, [Polygon2D] editor, tileset editor, texture region editor and visual shader editor. See also [member editors/panning/2d_editor_panning_scheme] and [member editors/panning/animation_editors_panning_scheme]."
+msgstr "Meghatározza, hogy az egérgörgő nagyítson vagy pásztázzon az animációs keverési fa, a [Polygon2D], a csempekészlet, a textúratartomány és a vizuális shader szerkesztőjében. Lásd még: [member editors/panning/2d_editor_panning_scheme] és [member editors/panning/animation_editors_panning_scheme]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], warps the mouse around the 2D viewport while panning in the 2D editor. This makes it possible to pan over a large area without having to exit panning and adjust the mouse cursor."
+msgstr "Ha az értéke [code]true[/code], pásztázás közben a 2D nézet egyik szélét elérő egérmutató az átellenes szélen jelenik meg. Így nagyobb területet járhatsz be a pásztázás megszakítása és a mutató áthelyezése nélkül."
+
+#: doc/classes/EditorSettings.xml
+msgid "The mouse cursor movement direction to use when drag-zooming in any editor (except 3D scene editor) by moving the mouse. This does not affect zooming with the mouse wheel."
+msgstr "Az egérmutató mozgásiránya az egérhúzással végzett nagyításhoz. A beállítás a 3D jelenetszerkesztő kivételével minden szerkesztőre érvényes. Az egérgörgős nagyítást nem érinti."
+
+#: doc/classes/EditorSettings.xml
+msgid "The delay in seconds until more complex and performance costly polygon editors commit their outlines, e.g. the 2D navigation polygon editor rebakes the navigation mesh polygons. A negative value stops the auto bake."
+msgstr "Megadja másodpercben, hogy az erőforrás-igényesebb sokszögszerkesztők mennyit várjanak a megváltozott körvonal feldolgozásával. A 2D navigációs sokszög szerkesztője például ennyi idő után számítja újra a navigációs háló sokszögeit. Negatív érték kikapcsolja az automatikus újraszámítást."
+
+#: doc/classes/EditorSettings.xml
+msgid "The radius in which points can be selected in the [Polygon2D] and [CollisionPolygon2D] editors (in pixels). Higher values make it easier to select points quickly, but can make it more difficult to select the expected point when several points are located close to each other."
+msgstr "A [Polygon2D] és a [CollisionPolygon2D] szerkesztőjében a pont kijelöléséhez használható sugár, képpontban. Nagyobb értéknél gyorsabb a kijelölés, de egymáshoz közeli pontoknál nehezebb lehet a kívánt pontot eltalálni."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays the polygon's previous shape in the 2D polygon editors with an opaque gray outline. This outline is displayed while dragging a point until the left mouse button is released."
+msgstr "Ha az értéke [code]true[/code], a 2D sokszögszerkesztők átlátszatlan szürke vonallal jelzik a sokszög korábbi körvonalát. A vonal a pont húzása közben látszik, amíg fel nem engeded a bal egérgombot."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], reopens shader files that were open in the shader editor when the project was last closed."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő újra megnyitja azokat az shaderfájlokat, amelyek a projekt legutóbbi bezárásakor nyitva voltak az shaderszerkesztőben."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a grid while the TileMap editor is active. See also [member editors/tiles_editor/grid_color]."
+msgstr "Ha az értéke [code]true[/code], rács jelenik meg, amíg a csempetérkép-szerkesztő aktív. Lásd még: [member editors/tiles_editor/grid_color]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for the TileMap editor's grid.\n[b]Note:[/b] Only effective if [member editors/tiles_editor/display_grid] is [code]true[/code]."
+msgstr "A csempetérkép-szerkesztőben látható rács színe.\n[b]Megjegyzés:[/b] Csak akkor van hatása, ha a [member editors/tiles_editor/display_grid] értéke [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Highlight the currently selected TileMapLayer by dimming the other ones in the scene."
+msgstr "Kiemeli a kijelölt TileMapLayer réteget a jelenet többi ilyen rétegének elhalványításával."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Color\" category."
+msgstr "A „Szín” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Conditional\" category."
+msgstr "A „Feltételes” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Input\" category."
+msgstr "A „Bemenet” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Output\" category."
+msgstr "A „Kimenet” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Particle\" category."
+msgstr "A „Részecske” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Scalar\" category."
+msgstr "A „Skalár” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Special\" category."
+msgstr "A „Speciális” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Textures\" category."
+msgstr "A „Textúrák” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Transform\" category."
+msgstr "A „Transzformáció” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Utility\" category."
+msgstr "A „Segédeszközök” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a graph node's header when it belongs to the \"Vector\" category."
+msgstr "A „Vektor” kategória gráfcsomópontjainak fejlécszíne."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color theme to use in the visual shader editor."
+msgstr "A vizuális shaderszerkesztő színtémája."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a port/connection of boolean type."
+msgstr "A logikai típusú portok és kapcsolatok színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a port/connection of sampler type."
+msgstr "A mintavételező típusú portok és kapcsolatok színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a port/connection of scalar type (float, int, unsigned int)."
+msgstr "A skalár típusú portok és kapcsolatok színe (lebegőpontos szám, előjeles vagy előjel nélküli egész szám)."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a port/connection of transform type."
+msgstr "A transzformáció típusú portok és kapcsolatok színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a port/connection of Vector2 type."
+msgstr "A Vector2 típusú portok és kapcsolatok színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a port/connection of Vector3 type."
+msgstr "A Vector3 típusú portok és kapcsolatok színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color of a port/connection of Vector4 type."
+msgstr "A Vector4 típusú portok és kapcsolatok színe."
+
+#: doc/classes/EditorSettings.xml
+msgid "The pattern used for the background grid."
+msgstr "A háttérrács mintája."
+
+#: doc/classes/EditorSettings.xml
+msgid "The opacity of the minimap displayed in the bottom-right corner of the visual shader editor."
+msgstr "A vizuális shaderszerkesztő jobb alsó sarkában látható kistérkép átlátszatlansága."
+
+#: doc/classes/EditorSettings.xml
+msgid "Path to the SCP (secure copy) executable (used for remote deploy to desktop platforms). If left empty, the editor will attempt to run [code]scp[/code] from [code]PATH[/code].\n[b]Note:[/b] SCP is not the same as SFTP. Specifying the SFTP executable here will not work."
+msgstr "A távoli telepítéshez használt SCP (Secure Copy) futtatható fájl útvonala asztali platformokon. Ha üresen hagyod, a szerkesztő a [code]PATH[/code] alapján próbálja futtatni az [code]scp[/code] programot.\n[b]Megjegyzés:[/b] Az SCP és az SFTP eltér egymástól. Az SFTP futtatható fájlja itt nem használható."
+
+#: doc/classes/EditorSettings.xml
+msgid "Path to the SSH executable (used for remote deploy to desktop platforms). If left empty, the editor will attempt to run [code]ssh[/code] from [code]PATH[/code]."
+msgstr "A távoli telepítéshez használt SSH futtatható fájl útvonala asztali platformokon. Ha üresen hagyod, a szerkesztő a [code]PATH[/code] alapján próbálja futtatni az [code]ssh[/code] programot."
+
+#: doc/classes/EditorSettings.xml
+msgid "The folder where projects should be scanned for (recursively), in a way similar to the project manager's [b]Scan[/b] button. This can be set to the same value as [member filesystem/directories/default_project_path] for convenience.\n[b]Note:[/b] Setting this path to a folder with very large amounts of files/folders can slow down the project manager startup significantly. To keep the project manager quick to start up, it is recommended to set this value to a folder as \"specific\" as possible."
+msgstr "A mappa, amelyben a projektkezelő az almappákkal együtt projekteket keres, hasonlóan a projektkezelő [b]Keresés[/b] gombjához. Kényelmi okból megadhatod ugyanazt az útvonalat, mint a [member filesystem/directories/default_project_path] beállításnál.\n[b]Megjegyzés:[/b] A sok fájlt vagy almappát tartalmazó mappa jelentősen lassíthatja a projektkezelő indítását. A gyors indulás érdekében érdemes olyan mappát megadni, amely a lehető legszűkebben fedi le a projektjeid helyét."
+
+#: doc/classes/EditorSettings.xml
+msgid "The folder where new projects should be created by default when clicking the project manager's [b]New Project[/b] button. This can be set to the same value as [member filesystem/directories/autoscan_project_path] for convenience."
+msgstr "Az alapértelmezett mappa, amelyben a projektkezelő [b]Új projekt[/b] gombjával új projekt jön létre. Kényelmi okból megadhatod ugyanazt az útvonalat, mint a [member filesystem/directories/autoscan_project_path] beállításnál."
+
+#: doc/classes/EditorSettings.xml
+msgid "The program that opens 3D model scene files when clicking \"Open in External Program\" option in Filesystem Dock. If not specified, the file will be opened in the system's default program."
+msgstr "A 3D modelljelenetek fájljait megnyitó program a Fájlrendszer dokk „Megnyitás külső programban” parancsához. Ha nincs megadva, a fájl a rendszer alapértelmezett programjában nyílik meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "The program that opens audio files when clicking \"Open in External Program\" option in Filesystem Dock. If not specified, the file will be opened in the system's default program."
+msgstr "A hangfájlokat megnyitó program a Fájlrendszer dokk „Megnyitás külső programban” parancsához. Ha nincs megadva, a fájl a rendszer alapértelmezett programjában nyílik meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "The program that opens raster image files when clicking \"Open in External Program\" option in Filesystem Dock. If not specified, the file will be opened in the system's default program."
+msgstr "A raszteres képfájlokat megnyitó program a Fájlrendszer dokk „Megnyitás külső programban” parancsához. Ha nincs megadva, a fájl a rendszer alapértelmezett programjában nyílik meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "The program that opens vector image files when clicking \"Open in External Program\" option in Filesystem Dock. If not specified, the file will be opened in the system's default program."
+msgstr "A vektoros képfájlokat megnyitó program a Fájlrendszer dokk „Megnyitás külső programban” parancsához. Ha nincs megadva, a fájl a rendszer alapértelmezett programjában nyílik meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "The display mode to use in the editor's file dialogs.\n- [b]Thumbnails[/b] takes more space, but displays dynamic resource thumbnails, making resources easier to preview without having to open them.\n- [b]List[/b] is more compact but doesn't display dynamic resource thumbnails. Instead, it displays static icons based on the file extension."
+msgstr "A szerkesztő fájlválasztó párbeszédablakainak nézete.\n- A [b]Bélyegképek[/b] nézet több helyet foglal, viszont az erőforrásokból készített előnézeti képeket mutat, így megnyitás nélkül is könnyebb áttekinteni őket.\n- A [b]Lista[/b] nézet helytakarékosabb és nem mutat előnézeti képeket. A fájlkiterjesztéshez tartozó állandó ikonokat jeleníti meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], display hidden files in the editor's file dialogs. Files that have names starting with [code].[/code] are considered hidden (e.g. [code].hidden_file[/code])."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő fájlválasztó ablakai a rejtett fájlokat is megjelenítik. A [code].[/code] karakterrel kezdődő fájlnevek rejtett fájlnak számítanak, például a [code].hidden_file[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The thumbnail size to use in the editor's file dialogs (in pixels). See also [member docks/filesystem/thumbnail_size]."
+msgstr "A szerkesztő fájlválasztó ablakaiban megjelenő bélyegképek mérete képpontban. Lásd még: [member docks/filesystem/thumbnail_size]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Password used for file server when exporting project with remote file system."
+msgstr "A fájlkiszolgáló jelszava a projekt távoli fájlrendszerrel történő exportálásához."
+
+#: doc/classes/EditorSettings.xml
+msgid "Port used for file server when exporting project with remote file system."
+msgstr "A fájlkiszolgáló portja a projekt távoli fájlrendszerrel történő exportálásához."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], uses lossless compression for binary resources."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő veszteségmentesen tömöríti a bináris erőforrásokat."
