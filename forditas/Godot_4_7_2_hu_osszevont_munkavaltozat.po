@@ -76966,3 +76966,203 @@ msgstr "A szerkesztő felületének nyelve. [b]Automatikus[/b] beállításnál 
 #: doc/classes/EditorSettings.xml
 msgid "If [code]true[/code], setting names in the editor are localized when possible.\n[b]Note:[/b] This setting affects most [EditorInspector]s in the editor UI, primarily Project Settings and Editor Settings. To control names displayed in the Inspector dock, use [member interface/inspector/default_property_name_style] instead."
 msgstr "Ha az értéke [code]true[/code], a szerkesztő lefordítva jeleníti meg a beállítások nevét, ha van hozzájuk fordítás.\n[b]Megjegyzés:[/b] A beállítás a szerkesztő [EditorInspector] paneljeinek többségére érvényes, elsősorban a Projektbeállítások és a Szerkesztőbeállítások ablakára. A Tulajdonságok dokkban megjelenő neveket az [member interface/inspector/default_property_name_style] szabályozza."
+
+#: doc/classes/EditorSettings.xml
+msgid "Editor UI default layout direction."
+msgstr "A szerkesztő felületének alapértelmezett elrendezési iránya."
+
+#: doc/classes/EditorSettings.xml
+msgid "During a drag-and-drop, this is how long to wait over a UI element before it triggers a reaction (e.g. a section unfolds to show nested items)."
+msgstr "Ennyi ideig kell húzás közben egy felületi elem fölött tartani a mutatót, hogy az elem reagáljon. Például egy szakasz kinyílik, és megjeleníti a benne lévő elemeket."
+
+#: doc/classes/EditorSettings.xml
+msgid "The amount of sleeping between frames in the editor (in microseconds). Higher values will result in lower CPU/GPU usage, which can improve battery life on laptops. However, higher values will result in a less responsive editor. The default value is set to allow for maximum smoothness on monitors up to 144 Hz. See also [member interface/editor/timers/unfocused_low_processor_mode_sleep_usec].\n[b]Note:[/b] This setting is ignored if [member interface/editor/display/update_continuously] is [code]true[/code], as enabling that setting disables low-processor mode."
+msgstr "A szerkesztő képkockái közötti várakozási idő mikroszekundumban. Nagyobb értéknél kisebb a processzor és a grafikus processzor terhelése, ami javíthatja a laptop üzemidejét, de a szerkesztő lassabban reagál. Az alapérték legfeljebb 144 Hz-es monitorokon biztosítja a lehető legegyenletesebb megjelenítést. Lásd még: [member interface/editor/timers/unfocused_low_processor_mode_sleep_usec].\n[b]Megjegyzés:[/b] Ez a beállítás hatástalan, ha az [member interface/editor/display/update_continuously] értéke [code]true[/code], mert a folyamatos frissítés kikapcsolja a takarékos módot."
+
+#: doc/classes/EditorSettings.xml
+msgid "When the editor window is unfocused, the amount of sleeping between frames when the low-processor usage mode is enabled (in microseconds). Higher values will result in lower CPU/GPU usage, which can improve battery life on laptops (in addition to improving the running project's performance if the editor has to redraw continuously). However, higher values will result in a less responsive editor. The default value is set to limit the editor to 10 FPS when the editor window is unfocused. See also [member interface/editor/timers/low_processor_mode_sleep_usec].\n[b]Note:[/b] This setting is ignored if [member interface/editor/display/update_continuously] is [code]true[/code], as enabling that setting disables low-processor mode."
+msgstr "A képkockák közötti várakozási idő mikroszekundumban, ha a szerkesztő ablaka inaktív, és be van kapcsolva a takarékos mód. Nagyobb értéknél kisebb a processzor és a grafikus processzor terhelése, ami javíthatja a laptop üzemidejét, de a szerkesztő lassabban reagál. Az alapérték inaktív ablaknál 10 FPS-re korlátozza a szerkesztőt. Lásd még: [member interface/editor/timers/low_processor_mode_sleep_usec].\n[b]Megjegyzés:[/b] Ez a beállítás hatástalan, ha az [member interface/editor/display/update_continuously] értéke [code]true[/code], mert a folyamatos frissítés kikapcsolja a takarékos módot."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], when extending a script, the global class name of the script is inserted in the script creation dialog, if it exists. If [code]false[/code], the script's file path is always inserted."
+msgstr "Ha az értéke [code]true[/code], az új szkript létrehozására szolgáló ablak a globális osztály nevét illeszti be, amikor egy globális szkriptosztályból származtatsz. Ha az értéke [code]false[/code], az ablak a szkriptfájl útvonalát illeszti be."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], show the intensity slider in the [ColorPicker]s opened in the editor."
+msgstr "Ha az értéke [code]true[/code], a szerkesztőben megnyitott [ColorPicker] elemek megjelenítik az intenzitáscsúszkát."
+
+#: doc/classes/EditorSettings.xml
+msgid "The default color picker mode to use when opening [ColorPicker]s in the editor. This mode can be temporarily adjusted on the color picker itself."
+msgstr "A szerkesztőben megnyitott [ColorPicker] elemek alapértelmezett színválasztási módja. A mód a színválasztóban ideiglenesen módosítható."
+
+#: doc/classes/EditorSettings.xml
+msgid "The default color picker shape to use when opening [ColorPicker]s in the editor. This shape can be temporarily adjusted on the color picker itself."
+msgstr "A szerkesztőben megnyitott [ColorPicker] elemek alapértelmezett alakja. Az alak a színválasztóban ideiglenesen módosítható."
+
+#: doc/classes/EditorSettings.xml
+msgid "The floating-point precision to use for properties that don't define an explicit precision step. Lower values allow entering more precise values."
+msgstr "A lebegőpontos tulajdonságok lépésköze, ha a tulajdonsághoz nincs külön lépésköz megadva. Kisebb értékkel pontosabb számértékek adhatók meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "The default property name style to display in the Inspector dock. This style can be temporarily adjusted in the Inspector dock's menu.\n- [b]Raw:[/b] Displays properties in [code]snake_case[/code].\n- [b]Capitalized:[/b] Displays properties capitalized.\n- [b]Localized:[/b] Displays the localized string for the current editor language if a translation is available for the given property. If no translation is available, falls back to [b]Capitalized[/b].\n[b]Note:[/b] To display translated setting names in Project Settings and Editor Settings, use [member interface/editor/localization/localize_settings] instead."
+msgstr "A Tulajdonságok dokkban megjelenő tulajdonságnevek alapértelmezett stílusa. A stílus a dokk menüjében ideiglenesen módosítható.\n- [b]Nyers:[/b] A nevek [code]snake_case[/code] formában jelennek meg.\n- [b]Nagy kezdőbetűs:[/b] A nevek nagy kezdőbetűvel jelennek meg.\n- [b]Lefordított:[/b] A nevek a szerkesztő nyelvén jelennek meg, ha az adott tulajdonsághoz van fordítás. Fordítás hiányában a [b]Nagy kezdőbetűs[/b] stílus érvényesül.\n[b]Megjegyzés:[/b] A Projektbeállítások és a Szerkesztőbeállítások ablakban az [member interface/editor/localization/localize_settings] kapcsolóval jeleníthetők meg a lefordított beállításnevek."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], add a margin around Array, Dictionary, and Resource Editors that are not already colored.\n[b]Note:[/b] If [member interface/inspector/nested_color_mode] is set to [b]Containers & Resources[/b] this parameter will have no effect since those editors will already be colored."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő margót hagy a színezés nélküli tömb-, szótár- és erőforrás-szerkesztők körül.\n[b]Megjegyzés:[/b] Ez a beállítás hatástalan, ha az [member interface/inspector/nested_color_mode] értéke [b]Tárolók és erőforrások[/b], mert ebben a módban ezek a szerkesztők eleve színezettek."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], forces all property groups to be expanded in the Inspector dock and prevents collapsing them."
+msgstr "Ha az értéke [code]true[/code], a Tulajdonságok dokk minden csoportja nyitva marad, és a csoportok nem csukhatók össze."
+
+#: doc/classes/EditorSettings.xml
+msgid "Base speed for increasing/decreasing float values by dragging them in the inspector."
+msgstr "A lebegőpontos értékek növelésének és csökkentésének alapsebessége, amikor húzással állítod őket a tulajdonságpanelen."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], [Vector2] and [Vector2i] properties are shown on a single line in the inspector instead of two lines. This is overall more compact, but it can be harder to view and edit large values without expanding the inspector horizontally."
+msgstr "Ha az értéke [code]true[/code], a tulajdonságpanel a [Vector2] és [Vector2i] értékeket két sor helyett egy sorban jeleníti meg. Ez kevesebb helyet foglal, viszont a nagy értékeket a panel kiszélesítése nélkül nehezebb lehet áttekinteni és szerkeszteni."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], [Vector3], [Vector3i], [Vector4], [Vector4i], [Rect2], [Rect2i], [Plane], and [Quaternion] properties are shown on a single line in the inspector instead of multiple lines. This is overall more compact, but it can be harder to view and edit large values without expanding the inspector horizontally."
+msgstr "Ha az értéke [code]true[/code], a tulajdonságpanel a [Vector3], [Vector3i], [Vector4], [Vector4i], [Rect2], [Rect2i], [Plane] és [Quaternion] értékeket több sor helyett egy sorban jeleníti meg. Ez kevesebb helyet foglal, viszont a nagy értékeket a panel kiszélesítése nélkül nehezebb lehet áttekinteni és szerkeszteni."
+
+#: doc/classes/EditorSettings.xml
+msgid "Base speed for increasing/decreasing integer values by dragging them in the inspector."
+msgstr "Az egész értékek növelésének és csökkentésének alapsebessége, amikor húzással állítod őket a tulajdonságpanelen."
+
+#: doc/classes/EditorSettings.xml
+msgid "The number of [Array] or [Dictionary] items to display on each \"page\" in the inspector. Higher values allow viewing more values per page, but take more time to load. This increased load time is noticeable when selecting nodes that have array or dictionary properties in the editor."
+msgstr "Az oldalanként megjelenített [Array]- vagy [Dictionary]-elemek száma a tulajdonságpanelen. Nagyobb értéknél több elem látható, de tovább tart a betöltés. A lassulás akkor vehető észre, amikor tömb vagy szótár típusú tulajdonságokkal rendelkező csomópontot jelölsz ki."
+
+#: doc/classes/EditorSettings.xml
+msgid "Control which property editors are colored when they are opened.\n- [b]Containers & Resources:[/b] Color all Array, Dictionary, and Resource Editors.\n- [b]Resources:[/b] Color all Resource Editors.\n- [b]External Resources:[/b] Color Resource Editors that edits an external resource."
+msgstr "Meghatározza, mely tulajdonságszerkesztők kapnak színezést megnyitáskor.\n- [b]Tárolók és erőforrások:[/b] Az összes tömb-, szótár- és erőforrás-szerkesztő színezést kap.\n- [b]Erőforrások:[/b] Az összes erőforrás-szerkesztő színezést kap.\n- [b]Külső erőforrások:[/b] A külső erőforrásokat szerkesztő elemek kapnak színezést."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], subresources can be edited in the current inspector view. If the resource type is defined in [member interface/inspector/resources_to_open_in_new_inspector] or if this setting is [code]false[/code], attempting to edit a subresource always opens a new inspector view."
+msgstr "Ha az értéke [code]true[/code], a beágyazott erőforrások az aktuális tulajdonságnézetben szerkeszthetők. Ha az erőforrás típusa szerepel az [member interface/inspector/resources_to_open_in_new_inspector] listában, vagy ez a beállítás [code]false[/code], a beágyazott erőforrás szerkesztése mindig külön tulajdonságnézetet nyit."
+
+#: doc/classes/EditorSettings.xml
+msgid "List of resources that should always be opened in a new inspector view, even if [member interface/inspector/open_resources_in_current_inspector] is [code]true[/code]."
+msgstr "Azon erőforrástípusok listája, amelyek mindig külön tulajdonságnézetben nyílnak meg, akkor is, ha az [member interface/inspector/open_resources_in_current_inspector] értéke [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], display OpenType features marked as [code]hidden[/code] by the font file in the [Font] editor."
+msgstr "Ha az értéke [code]true[/code], a [Font] szerkesztő megjeleníti azokat az OpenType-funkciókat, amelyeket a betűfájl [code]hidden[/code] jelöléssel rejtettként ad meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], multiple window support in editor is enabled. The following panels can become dedicated windows (i.e. made floating): Docks, Script editor, Shader editor, and Game Workspace.\n[b]Note:[/b] When [member interface/editor/display/single_window_mode] is [code]true[/code], the multi window support is always disabled.\n[b]Note:[/b] To query whether the editor can use multiple windows in an editor plugin, use [method EditorInterface.is_multi_window_enabled] instead of querying the value of this editor setting."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő többablakos módja engedélyezett. Külön lebegő ablakba tehetők a dokkok, a szkriptszerkesztő, a shaderszerkesztő és a játék munkaterülete.\n[b]Megjegyzés:[/b] Ha az [member interface/editor/display/single_window_mode] értéke [code]true[/code], a többablakos mód mindig ki van kapcsolva.\n[b]Megjegyzés:[/b] Szerkesztőbővítményben az [method EditorInterface.is_multi_window_enabled] metódussal ellenőrizd a többablakos mód elérhetőségét. Ez a szerkesztőbeállítás önmagában nem elegendő hozzá."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], when panels are made floating they will be maximized.\nIf [code]false[/code], when panels are made floating their position and size will match the ones when they are attached (excluding window border) to the editor window."
+msgstr "Ha az értéke [code]true[/code], a külön ablakba helyezett panelek teljes méretre nyílnak.\nHa az értéke [code]false[/code], helyük és méretük a csatolt állapotuknak felel meg, az ablakkeret nélkül."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the floating panel position, size, and screen will be saved on editor exit. On next launch the panels that were floating will be made floating in the saved positions, sizes and screens, if possible."
+msgstr "Ha az értéke [code]true[/code], kilépéskor a szerkesztő elmenti a lebegő panelek helyét, méretét és a hozzájuk tartozó monitort. A következő indításkor lehetőség szerint ugyanott, ugyanakkora méretben és ugyanazon a monitoron állítja vissza őket lebegő ablakként."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the FileSystem dock will automatically navigate to the currently selected scene tab."
+msgstr "Ha az értéke [code]true[/code], a Fájlrendszer dokk automatikusan az aktuális jelenetfülhöz tartozó fájlra ugrik."
+
+#: doc/classes/EditorSettings.xml
+msgid "Controls when the Close (X) button is displayed on scene tabs at the top of the editor."
+msgstr "Meghatározza, hogy mikor jelenjen meg a Bezárás (X) gomb a szerkesztő tetején lévő jelenetfüleken."
+
+#: doc/classes/EditorSettings.xml
+msgid "The maximum width of each scene tab at the top editor (in pixels)."
+msgstr "A szerkesztő tetején megjelenő jelenetfülek legnagyobb szélessége képpontban."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], when a project is loaded, restores scenes that were opened on the last editor session.\n[b]Note:[/b] With many opened scenes, the editor may take longer to become usable. If starting the editor quickly is necessary, consider setting this to [code]false[/code]."
+msgstr "Ha az értéke [code]true[/code], a projekt betöltésekor a szerkesztő újranyitja azokat a jeleneteket, amelyek az előző munkamenetben nyitva voltak.\n[b]Megjegyzés:[/b] Sok nyitott jelenet esetén tovább tarthat, amíg a szerkesztő használhatóvá válik. Ha fontos a gyors indítás, érdemes [code]false[/code] értékre állítani."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], show a button next to each scene tab that opens the scene's \"dominant\" script when clicked. The \"dominant\" script is the one that is at the highest level in the scene's hierarchy."
+msgstr "Ha az értéke [code]true[/code], minden jelenetfül mellett megjelenik egy gomb, amely a jelenet elsődleges szkriptjét nyitja meg. Ez a jelenet szerkezetében a legmagasabb szinten található szkript."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], display an automatically-generated thumbnail when hovering scene tabs with the mouse. Scene thumbnails are generated when saving the scene."
+msgstr "Ha az értéke [code]true[/code], a jelenet előnézeti képe megjelenik, amikor az egérmutatót a jelenetfül fölé viszed. Az előnézeti kép a jelenet mentésekor készül el."
+
+#: doc/classes/EditorSettings.xml
+msgid "The color to use for \"highlighted\" user interface elements in the editor (pressed and hovered items)."
+msgstr "A szerkesztő kiemelt felületi elemeinek színe. Ez vonatkozik a lenyomott elemekre és azokra, amelyek fölött az egérmutató áll."
+
+#: doc/classes/EditorSettings.xml
+msgid "The extra spacing to add to various GUI elements in the editor (in pixels). Increasing this value is useful to improve usability on touch screens, at the cost of reducing the amount of usable screen real estate.\nSee also [member interface/theme/spacing_preset]."
+msgstr "A szerkesztő különféle felületi elemeihez adott plusz térköz képpontban. A növelésével kényelmesebben használható a felület érintőképernyőn, de kevesebb hely marad a tartalomra.\nLásd még: [member interface/theme/spacing_preset]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The base color to use for user interface elements in the editor. Secondary colors (such as darker/lighter variants) are derived from this color."
+msgstr "A szerkesztő felületi elemeinek alapszíne. A másodlagos színek, például a világosabb és sötétebb árnyalatok, ebből származnak."
+
+#: doc/classes/EditorSettings.xml
+msgid "The base spacing used by various GUI elements in the editor (in pixels). See also [member interface/theme/spacing_preset]."
+msgstr "A szerkesztő különféle felületi elemeinél használt alapértelmezett térköz képpontban. Lásd még: [member interface/theme/spacing_preset]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The border size to use for interface elements (in pixels)."
+msgstr "A felületi elemek szegélyvastagsága képpontban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The editor color preset to use."
+msgstr "A szerkesztő előre beállított színösszeállítása."
+
+#: doc/classes/EditorSettings.xml
+msgid "The contrast factor to use when deriving the editor theme's base color (see [member interface/theme/base_color]). When using positive values, the derived colors will be [i]darker[/i] than the base color. This contrast factor can be set to a negative value, which will make the derived colors [i]brighter[/i] than the base color. Negative contrast rates often look better for light themes."
+msgstr "A kontraszttényező, amellyel a szerkesztő a téma alapszínéből további színeket számít (lásd: [member interface/theme/base_color]). Pozitív értéknél a származtatott színek [i]sötétebbek[/i] az alapszínnél. Negatív értéknél a származtatott színek [i]világosabbak[/i]. Világos témáknál gyakran a negatív kontraszt mutat jobban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The corner radius to use for interface elements (in pixels). [code]0[/code] is square."
+msgstr "A felületi elemek sarkainak lekerekítési sugara képpontban. [code]0[/code] értéknél a sarkok derékszögűek."
+
+#: doc/classes/EditorSettings.xml
+msgid "The custom theme resource to use for the editor. Must be a Godot theme resource in [code].tres[/code] or [code].res[/code] format."
+msgstr "A szerkesztőhöz használt egyéni téma. Godot-témaerőforrást kell megadni [code].tres[/code] vagy [code].res[/code] formátumban."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], draws additional borders around interactive UI elements in the editor. This is automatically enabled when using the [b]Black (OLED)[/b] theme preset, as this theme preset uses a fully black background."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő külön szegélyt rajzol a kezelhető felületi elemek köré. A szerkesztő ezt automatikusan bekapcsolja a [b]Fekete (OLED)[/b] téma használatakor, mert annak a háttere teljesen fekete."
+
+#: doc/classes/EditorSettings.xml
+msgid "What relationship lines to draw in the editor's [Tree]-based GUIs (such as the Scene tree dock).\n- [b]None[/b] will make it so that no relationship lines are drawn.\n- [b]Selected Only[/b] will only draw them for selected items.\n- [b]All[/b] will always draw them for all items."
+msgstr "A szerkesztő [Tree] alapú felületein, például a Jelenetfa dokkban megjelenő összekötő vonalak beállítása.\n- [b]Nincs[/b] módban egyetlen összekötő vonal sem jelenik meg.\n- A [b]Csak a kijelölteknél[/b] mód csak a kijelölt elemekhez rajzol vonalakat.\n- A [b]Mind[/b] mód minden elemhez megrajzolja az összekötő vonalakat."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the editor theme preset will attempt to automatically match the system theme."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő megpróbálja automatikusan a rendszer témájához igazítani a témabeállítást."
+
+#: doc/classes/EditorSettings.xml
+msgid "The icon and font color scheme to use in the editor.\n- [b]Auto[/b] determines the color scheme to use automatically based on [member interface/theme/base_color].\n- [b]Dark[/b] makes fonts and icons dark (suitable for light themes). Icon colors are automatically converted by the editor following the set of rules defined in [url=https://github.com/godotengine/godot/blob/master/editor/themes/editor_theme_manager.cpp]this file[/url].\n- [b]Light[/b] makes fonts and icons light (suitable for dark themes)."
+msgstr "A szerkesztő ikonjainak és betűinek színmódja.\n- Az [b]Automatikus[/b] mód az [member interface/theme/base_color] alapján választ színmódot.\n- A [b]Sötét[/b] mód sötét betűket és ikonokat használ, ami világos témához illik. A szerkesztő [url=https://github.com/godotengine/godot/blob/master/editor/themes/editor_theme_manager.cpp]a forráskódban megadott szabályok[/url] szerint automatikusan átalakítja az ikonok színeit.\n- A [b]Világos[/b] mód világos betűket és ikonokat használ, ami sötét témához illik."
+
+#: doc/classes/EditorSettings.xml
+msgid "The saturation to use for editor icons. Higher values result in more vibrant colors.\n[b]Note:[/b] The default editor icon saturation was increased by 30% in Godot 4.0 and later. To get Godot 3.x's icon saturation back, set [member interface/theme/icon_saturation] to [code]0.77[/code]."
+msgstr "A szerkesztő ikonjainak színtelítettsége. Nagyobb értéknél az ikonok színei élénkebbek.\n[b]Megjegyzés:[/b] A Godot 4.0-tól az ikonok alapértelmezett színtelítettsége 30%-kal nőtt. A Godot 3.x színtelítettségéhez állítsd az [member interface/theme/icon_saturation] értékét [code]0.77[/code]-re."
+
+#: doc/classes/EditorSettings.xml
+msgid "The opacity to use when drawing relationship lines in the editor's [Tree]-based GUIs (such as the Scene tree dock)."
+msgstr "A szerkesztő [Tree] alapú felületein megjelenő összekötő vonalak átlátszatlansága."
+
+#: doc/classes/EditorSettings.xml
+msgid "The editor theme spacing preset to use. See also [member interface/theme/base_spacing] and [member interface/theme/additional_spacing]."
+msgstr "A szerkesztő témájához használt előre beállított térközök. Lásd még: [member interface/theme/base_spacing] és [member interface/theme/additional_spacing]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The editor theme style to use."
+msgstr "A szerkesztő témájának stílusa."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], use the monospace font for some labels in the editor that display code symbols, such as signals, properties, and methods."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő egyforma szélességű betűket használ egyes címkékhez, amelyek kódbeli elemeket, például jelzéseket, tulajdonságokat és metódusokat jelenítenek meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], set accent color based on system settings.\n[b]Note:[/b] This setting is effective on Windows, macOS, Linux, and Android."
+msgstr "Ha az értéke [code]true[/code], a kiemelőszínt a rendszer beállításai alapján választja ki.\n[b]Megjegyzés:[/b] Windows, macOS, Linux és Android rendszeren hatásos."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], long press on touchscreen is treated as right click.\n[b]Note:[/b] Defaults to [code]true[/code] on touchscreen devices."
+msgstr "Ha az értéke [code]true[/code], az érintőképernyő hosszan tartó érintése jobb kattintásnak számít.\n[b]Megjegyzés:[/b] Érintőképernyős eszközökön az alapérték [code]true[/code]."
