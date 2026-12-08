@@ -77166,3 +77166,403 @@ msgstr "Ha az értéke [code]true[/code], a kiemelőszínt a rendszer beállít�
 #: doc/classes/EditorSettings.xml
 msgid "If [code]true[/code], long press on touchscreen is treated as right click.\n[b]Note:[/b] Defaults to [code]true[/code] on touchscreen devices."
 msgstr "Ha az értéke [code]true[/code], az érintőképernyő hosszan tartó érintése jobb kattintásnak számít.\n[b]Megjegyzés:[/b] Érintőképernyős eszközökön az alapérték [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], enable two finger pan and scale gestures on touchscreen devices.\n[b]Note:[/b] Defaults to [code]true[/code] on touchscreen devices."
+msgstr "Ha az értéke [code]true[/code], érintőképernyőn két ujjal is lehet pásztázni és nagyítani vagy kicsinyíteni.\n[b]Megjegyzés:[/b] Érintőképernyős eszközökön az alapérték [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], increases the scrollbar touch area, enables a larger dragger for split containers, and increases PopupMenu vertical separation to improve usability on touchscreen devices.\n[b]Note:[/b] Defaults to [code]true[/code] on touchscreen devices."
+msgstr "Ha az értéke [code]true[/code], nagyobb lesz a görgetősávok és az osztott panelek fogantyúinak érinthető területe, valamint a felugró menüelemek függőleges térköze. Ez megkönnyíti az érintőképernyős használatot.\n[b]Megjegyzés:[/b] Érintőképernyős eszközökön az alapérték [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the device will vibrate when a long-press gesture triggers a right-click context menu in the editor.\n[b]Note:[/b] Only has an effect on devices with haptic feedback hardware. Defaults to [code]true[/code] on touchscreen devices."
+msgstr "Ha az értéke [code]true[/code], az eszköz rezeg, amikor a hosszan tartó érintés megnyitja a jobb kattintáshoz tartozó helyi menüt a szerkesztőben.\n[b]Megjegyzés:[/b] Csak rezgéses visszajelzést támogató eszközön hatásos. Érintőképernyős eszközökön az alapérték [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Specify the multiplier to apply to the scale for the editor gizmo handles to improve usability on touchscreen devices.\n[b]Note:[/b] Defaults to [code]1[/code] on non-touchscreen devices."
+msgstr "A szerkesztőfogantyúk méretének szorzója. Nagyobb méretnél érintőképernyőn könnyebb megfogni őket.\n[b]Megjegyzés:[/b] Érintőképernyő nélküli eszközökön az alapérték [code]1[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "A touch-friendly panel that provides easy access to common actions such as save, delete, undo, and redo without requiring a keyboard.\n[b]Note:[/b] Only available in the Android and XR editor."
+msgstr "Érintőképernyőre tervezett panel, amely billentyűzet nélkül is gyors hozzáférést ad a gyakori műveletekhez, például a mentéshez, törléshez, visszavonáshoz és ismétléshez.\n[b]Megjegyzés:[/b] Csak az androidos és az XR-szerkesztőben érhető el."
+
+#: doc/classes/EditorSettings.xml
+msgid "Specifies how the engine should check for updates.\n- [b]Disable Update Checks[/b] will block the engine from checking updates (see also [member network/connection/network_mode]).\n- [b]Auto[/b] (default) will check for newest stable or unstable version, depending on which version are you currently using. Switch to another option if you want to lock in.\n- [b]Check Newest Preview[/b] will check for the newest available development snapshot.\n- [b]Check Newest Stable[/b] will check for the newest available stable version.\n- [b]Check Newest Patch[/b] will check for the latest available stable version, but only within the same minor version. E.g. if your version is [code]4.3.stable[/code], you will be notified about [code]4.3.1.stable[/code], but not [code]4.4.stable[/code].\nAll update modes will ignore builds with different major versions (e.g. Godot 4 -> Godot 5)."
+msgstr "Meghatározza, hogyan keresse a motor a frissítéseket.\n- A [b]Frissítések keresésének tiltása[/b] kikapcsolja a keresést (lásd még: [member network/connection/network_mode]).\n- Az alapértelmezett [b]Automatikus[/b] mód a használt verziótól függően a legújabb stabil vagy fejlesztői verziót keresi. Ha valamelyik kiadástípushoz szeretnél ragaszkodni, válassz másik módot.\n- A [b]Legújabb előzetes keresése[/b] a legfrissebb elérhető fejlesztői kiadást keresi.\n- A [b]Legújabb stabil verzió keresése[/b] a legfrissebb elérhető stabil kiadást keresi.\n- A [b]Legújabb javítóverzió keresése[/b] csak az azonos alverzióhoz keres stabil javítókiadást. A [code]4.3.stable[/code] verzió például jelezni fogja a [code]4.3.1.stable[/code] kiadást, a [code]4.4.stable[/code] kiadást viszont már nem.\nEgyik mód sem keres más főverziójú kiadást, például Godot 4-ről Godot 5-re."
+
+#: doc/classes/EditorSettings.xml
+msgid "Determines whether online features, such as the Asset Store or update checks, are enabled in the editor. If this is a privacy concern, disabling these online features prevents the editor from making HTTP requests to the Godot website or third-party platforms hosting assets from the Asset Store.\nEditor plugins and tool scripts are recommended to follow this setting. However, Godot can't prevent them from violating this rule."
+msgstr "Meghatározza, hogy elérhetők-e a szerkesztő online funkciói, például az Eszköztár és a frissítések keresése. Ha adatvédelmi okból kikapcsolod őket, a szerkesztő nem küld HTTP-kéréseket a Godot webhelyére vagy az Eszköztár tartalmait tároló külső platformokra.\nA szerkesztőbővítményeknek és eszközszkripteknek ajánlott követniük ezt a beállítást. A Godot ezt nem tudja kikényszeríteni."
+
+#: doc/classes/EditorSettings.xml
+msgid "The address to listen to when starting the remote debugger. This can be set to this device's local IP address to allow external clients to connect to the remote debugger (instead of restricting the remote debugger to connections from [code]localhost[/code])."
+msgstr "A távoli hibakereső ezen a címen vár kapcsolatot. Ha az eszköz helyi IP-címét adod meg, a hozzáférés más eszközökről is lehetséges, ahelyett hogy csak a [code]localhost[/code] címen lehetne csatlakozni a hibakeresőhöz."
+
+#: doc/classes/EditorSettings.xml
+msgid "The port to listen to when starting the remote debugger. Godot will try to use port numbers above the configured number if the configured number is already taken by another application."
+msgstr "A port, amelyen a távoli hibakereső kapcsolatot vár. Ha a megadott portot már használja egy másik alkalmazás, a Godot magasabb portszámmal próbálkozik."
+
+#: doc/classes/EditorSettings.xml
+msgid "The host to use to contact the HTTP and HTTPS proxy in the editor (for the asset store and export template downloads). See also [member network/http_proxy/port].\n[b]Note:[/b] Godot currently doesn't automatically use system proxy settings, so you have to enter them manually here if needed."
+msgstr "A szerkesztő HTTP- és HTTPS-proxyjának címe az Eszköztár és az exportsablonok letöltéséhez. Lásd még: [member network/http_proxy/port].\n[b]Megjegyzés:[/b] A Godot jelenleg nem veszi át a rendszer proxybeállításait. Ha szükség van rájuk, itt kell megadni őket."
+
+#: doc/classes/EditorSettings.xml
+msgid "The port number to use to contact the HTTP and HTTPS proxy in the editor (for the asset store and export template downloads). See also [member network/http_proxy/host].\n[b]Note:[/b] Godot currently doesn't automatically use system proxy settings, so you have to enter them manually here if needed."
+msgstr "A szerkesztő HTTP- és HTTPS-proxyjának portja az Eszköztár és az exportsablonok letöltéséhez. Lásd még: [member network/http_proxy/host].\n[b]Megjegyzés:[/b] A Godot jelenleg nem veszi át a rendszer proxybeállításait. Ha szükség van rájuk, itt kell megadni őket."
+
+#: doc/classes/EditorSettings.xml
+msgid "The upper limit of time, that the language server spends for IO each poll."
+msgstr "A leghosszabb idő, amelyet a nyelvi kiszolgáló egy lekérdezési ciklusban bemeneti és kimeneti műveletekre fordíthat."
+
+#: doc/classes/EditorSettings.xml
+msgid "The host used to listen for language server clients."
+msgstr "A cím, amelyen a nyelvi kiszolgáló ügyfélkapcsolatokat vár."
+
+#: doc/classes/EditorSettings.xml
+msgid "The port used to listen for language server clients.\n[b]Note:[/b] A port configured with command-line options will take priority over this setting: [code]--lsp-port <port>[/code]."
+msgstr "A port, amelyen a nyelvi kiszolgáló ügyfélkapcsolatokat vár.\n[b]Megjegyzés:[/b] A [code]--lsp-port <port>[/code] parancssori kapcsolóval megadott port elsőbbséget élvez ezzel a beállítással szemben."
+
+#: doc/classes/EditorSettings.xml
+msgid "The declaration of native symbols can't be resolved to a position in the file system. If [code]true[/code] the language server will instead open the documentation for native symbols in the editor.\n[b]Note:[/b] The VSCode plugin adds additional functionality which allows viewing Godot documentation directly in VSCode, so this option is usually not needed in VSCode."
+msgstr "A natív szimbólumok deklarációjához nem rendelhető hely a fájlrendszerben. Ha az értéke [code]true[/code], a nyelvi kiszolgáló a natív szimbólum dokumentációját nyitja meg a Godot szerkesztőjében.\n[b]Megjegyzés:[/b] A VSCode-bővítmény közvetlenül a VSCode-ban is meg tudja jeleníteni a Godot dokumentációját, így ott erre a beállításra általában nincs szükség."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code] the language server will run in a separate thread, if [code]false[/code] it will run on the main thread."
+msgstr "Ha az értéke [code]true[/code], a nyelvi kiszolgáló külön szálon fut. Ha az értéke [code]false[/code], a főszálon fut."
+
+#: doc/classes/EditorSettings.xml
+msgid "The TLS certificate bundle to use for HTTP requests made within the editor (e.g. from the Asset Store tab). If left empty, the [url=https://github.com/godotengine/godot/blob/master/thirdparty/certs/ca-bundle.crt]included Mozilla certificate bundle[/url] will be used."
+msgstr "A szerkesztő HTTP-kéréseihez használt TLS-tanúsítványcsomag, például az Eszköztár lapon. Üres értéknél [url=https://github.com/godotengine/godot/blob/master/thirdparty/certs/ca-bundle.crt]a mellékelt Mozilla-tanúsítványcsomag[/url] érvényesül."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], enable TLSv1.3 negotiation.\n[b]Note:[/b] Only supported when using Mbed TLS 3.0 or later (Linux distribution packages may be compiled against older system Mbed TLS packages), otherwise the maximum supported TLS version is always TLSv1.2."
+msgstr "Ha az értéke [code]true[/code], a kapcsolat egyeztetésekor választható a TLS 1.3.\n[b]Megjegyzés:[/b] Ehhez legalább Mbed TLS 3.0 szükséges. Egyes Linux-csomagok régebbi rendszerkönyvtárhoz készülhettek. Ilyenkor a legmagasabb támogatott verzió a TLS 1.2."
+
+#: doc/classes/EditorSettings.xml
+msgid "The renderer type that will be checked off by default when creating a new project. Accepted strings are \"forward_plus\", \"mobile\" or \"gl_compatibility\"."
+msgstr "Új projekt létrehozásakor alapértelmezés szerint ezt a renderelőt jelöli ki a projektkezelő. A megengedett értékek: „forward_plus”, „mobile” és „gl_compatibility”."
+
+#: doc/classes/EditorSettings.xml
+msgid "Directory naming convention for the project manager. Options are \"No Convention\" (project name is directory name), \"kebab-case\" (default), \"snake_case\", \"camelCase\", \"PascalCase\", or \"Title Case\"."
+msgstr "A projektkezelő mappaelnevezési módja. A választható értékek: „No Convention” (a mappa neve a projekt neve), „kebab-case” (alapértelmezett), „snake_case”, „camelCase”, „PascalCase” és „Title Case”."
+
+#: doc/classes/EditorSettings.xml
+msgid "The sorting order to use in the project manager. When changing the sorting order in the project manager, this setting is set permanently in the editor settings."
+msgstr "A projektek rendezési sorrendje a projektkezelőben. Ha ott módosítod a sorrendet, a változás tartósan bekerül a szerkesztő beállításaiba."
+
+#: doc/classes/EditorSettings.xml
+msgid "The action to execute on the bottom panel when running the project.\n[b]Note:[/b] This option won't do anything if the bottom panel switching is locked using the pin button in the corner of the bottom panel."
+msgstr "Az alsó panelen végrehajtandó művelet a projekt indításakor.\n[b]Megjegyzés:[/b] A beállítás hatástalan, ha az alsó panel sarkában lévő kitűzőgombbal zároltad a panelváltást."
+
+#: doc/classes/EditorSettings.xml
+msgid "The action to execute on the bottom panel when stopping the project.\n[b]Note:[/b] This option won't do anything if the bottom panel switching is locked using the pin button in the corner of the bottom panel."
+msgstr "Az alsó panelen végrehajtandó művelet a projekt leállításakor.\n[b]Megjegyzés:[/b] A beállítás hatástalan, ha az alsó panel sarkában lévő kitűzőgombbal zároltad a panelváltást."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the editor will clear the Output panel when running the project."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő a projekt indításakor kiüríti a Kimenet panelt."
+
+#: doc/classes/EditorSettings.xml
+msgid "The size of the font in the [b]Output[/b] panel at the bottom of the editor. This setting does not impact the font size of the script editor (see [member interface/editor/fonts/code_font_size])."
+msgstr "A szerkesztő alján lévő [b]Kimenet[/b] panel betűmérete. A szkriptszerkesztő betűméretére nincs hatással (lásd: [member interface/editor/fonts/code_font_size])."
+
+#: doc/classes/EditorSettings.xml
+msgid "Maximum number of lines to show at any one time in the Output panel."
+msgstr "A Kimenet panelen egyidejűleg megjeleníthető sorok legnagyobb száma."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], on Linux/BSD, the editor will check for Wayland first instead of X11 (if available)."
+msgstr "Ha az értéke [code]true[/code], Linux és BSD alatt a szerkesztő először a Wayland elérhetőségét ellenőrzi, és utána próbálkozik az X11-gyel."
+
+#: doc/classes/EditorSettings.xml
+msgid "Specifies how the Play window is launched relative to the Android editor.\n- [b]Auto (based on screen size)[/b] (default) will automatically choose how to launch the Play window based on the device and screen metrics. Defaults to [b]Same as Editor[/b] on phones and [b]Side-by-side with Editor[/b] on tablets.\n- [b]Same as Editor[/b] will launch the Play window in the same window as the Editor.\n- [b]Side-by-side with Editor[/b] will launch the Play window side-by-side with the Editor window.\n[b]Note:[/b] Only available in the Android editor."
+msgstr "A futtatási ablak elhelyezése az androidos szerkesztőhöz képest.\n- Az alapértelmezett [b]Automatikus (képernyőméret alapján)[/b] mód az eszköz adatai és a kijelző méretei alapján választ elhelyezést. Telefonon a [b]Szerkesztő ablakában[/b], táblagépen a [b]Szerkesztő mellett[/b] mód az alapérték.\n- A [b]Szerkesztő ablakában[/b] mód ugyanabban az ablakban indítja el a projektet, amelyben a szerkesztő fut.\n- A [b]Szerkesztő mellett[/b] mód a szerkesztő ablaka mellé helyezi a futtatási ablakot.\n[b]Megjegyzés:[/b] Csak az androidos szerkesztőben érhető el."
+
+#: doc/classes/EditorSettings.xml
+msgid "Overrides game embedding setting for all newly opened projects. If enabled, game embedding settings are not saved."
+msgstr "Felülírja a játék beágyazási beállítását minden ezután megnyitott projektnél. Ha a felülírás aktív, a szerkesztő nem menti a játék beágyazási beállításait."
+
+#: doc/classes/EditorSettings.xml
+msgid "The window mode to use to display the project when starting the project from the editor.\n[b]Note:[/b] Game embedding is not available for [b]\"Force Maximized\"[/b] or [b]\"Force Fullscreen\"[/b]."
+msgstr "Az ablakmód, amelyben a projekt a szerkesztőből indítva megjelenik.\n[b]Megjegyzés:[/b] A játék nem ágyazható be [b]„Mindig teljes méretű”[/b] vagy [b]„Mindig teljes képernyős”[/b] módban."
+
+#: doc/classes/EditorSettings.xml
+msgid "The custom position to use when starting the project from the editor (in pixels from the top-left corner). Only effective if [member run/window_placement/rect] is set to [b]Custom Position[/b]."
+msgstr "A szerkesztőből indított projekt ablakának egyéni helye, képpontban a bal felső saroktól mérve. Csak akkor van hatása, ha a [member run/window_placement/rect] értéke [b]Egyéni hely[/b]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The monitor to display the project on when starting the project from the editor."
+msgstr "A szerkesztőből indított projekt megjelenítésére használt monitor."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], makes the caret blink according to [member text_editor/appearance/caret/caret_blink_interval]. Disabling this setting can improve battery life on laptops if you spend long amounts of time in the script editor, since it will reduce the frequency at which the editor needs to be redrawn."
+msgstr "Ha az értéke [code]true[/code], a szövegkurzor a [member text_editor/appearance/caret/caret_blink_interval] szerint villog. Ha sokáig dolgozol a szkriptszerkesztőben, a villogás kikapcsolásával növelhető a laptop üzemideje, mert ritkábban kell újrarajzolni a szerkesztő felületét."
+
+#: doc/classes/EditorSettings.xml
+msgid "The interval at which the caret will blink (in seconds). See also [member text_editor/appearance/caret/caret_blink]."
+msgstr "A szövegkurzor villogásának időköze másodpercben. Lásd még: [member text_editor/appearance/caret/caret_blink]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], highlights all occurrences of the currently selected text in the script editor. See also [member text_editor/theme/highlighting/word_highlighted_color]."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő kiemeli a kijelölt szöveg összes előfordulását a szkriptben. Lásd még: [member text_editor/theme/highlighting/word_highlighted_color]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], colors the background of the line the caret is currently on with [member text_editor/theme/highlighting/current_line_color]."
+msgstr "Ha az értéke [code]true[/code], a szövegkurzor sorának háttere a [member text_editor/theme/highlighting/current_line_color] színt kapja."
+
+#: doc/classes/EditorSettings.xml
+msgid "The shape of the caret to use in the script editor. [b]Line[/b] displays a vertical line to the left of the current character, whereas [b]Block[/b] displays an outline over the current character."
+msgstr "A szövegkurzor alakja a szkriptszerkesztőben. A [b]Vonal[/b] függőleges vonalként jelenik meg az aktuális karakter bal oldalán, a [b]Blokk[/b] pedig körbekeretezi az aktuális karaktert."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], shows an info label listing available drop options when dragging an object into the script text editor."
+msgstr "Ha az értéke [code]true[/code], amikor egy objektumot a szkriptszerkesztő fölé húzol, egy tájékoztató felirat felsorolja az elérhető elengedési lehetőségeket."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a colored button before any [Color] constructor in the script editor. Clicking on them allows the color to be modified through a color picker."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő színes gombot jelenít meg a [Color] konstruktorhívások előtt. A gombra kattintva a színválasztóval módosíthatod a színt."
+
+#: doc/classes/EditorSettings.xml
+msgid "The column at which to display a subtle line as a line length guideline for scripts. This should generally be greater than [member text_editor/appearance/guidelines/line_length_guideline_soft_column]."
+msgstr "Az oszlop, ahol a szerkesztő finom segédvonallal jelzi a szkriptsorok hosszkorlátját. Ennek általában nagyobbnak kell lennie, mint a [member text_editor/appearance/guidelines/line_length_guideline_soft_column] értéke."
+
+#: doc/classes/EditorSettings.xml
+msgid "The column at which to display a [i]very[/i] subtle line as a line length guideline for scripts. This should generally be lower than [member text_editor/appearance/guidelines/line_length_guideline_hard_column]."
+msgstr "Az oszlop, ahol a szerkesztő [i]nagyon[/i] halvány segédvonallal jelzi a szkriptsorok ajánlott hosszát. Ennek általában kisebbnek kell lennie, mint a [member text_editor/appearance/guidelines/line_length_guideline_hard_column] értéke."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays line length guidelines to help you keep line lengths in check. See also [member text_editor/appearance/guidelines/line_length_guideline_soft_column] and [member text_editor/appearance/guidelines/line_length_guideline_hard_column]."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő segédvonalakkal jelzi, meddig érdemes írni a sorokat. Lásd még: [member text_editor/appearance/guidelines/line_length_guideline_soft_column] és [member text_editor/appearance/guidelines/line_length_guideline_hard_column]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], highlights type-safe lines by displaying their line number color with [member text_editor/theme/highlighting/safe_line_number_color] instead of [member text_editor/theme/highlighting/line_number_color]. Type-safe lines are lines of code where the type of all variables is known at compile-time. These type-safe lines may run faster thanks to typed instructions."
+msgstr "Ha az értéke [code]true[/code], a típusbiztos sorok sorszáma a [member text_editor/theme/highlighting/safe_line_number_color] színt használja a [member text_editor/theme/highlighting/line_number_color] helyett. A típusbiztos sorokban minden változó típusa ismert fordításkor. Ezek a sorok a típusos utasításoknak köszönhetően gyorsabban futhatnak."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays line numbers with zero padding (e.g. [code]007[/code] instead of [code]7[/code])."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő nullákkal egészíti ki a sorszámokat (például [code]7[/code] helyett [code]007[/code] jelenik meg)."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a gutter at the left containing icons for methods with signal connections and for overridden methods."
+msgstr "Ha az értéke [code]true[/code], a bal oldali sávban ikon jelöli a jelzéshez csatlakoztatott és a felülírt metódusokat."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays line numbers in a gutter at the left."
+msgstr "Ha az értéke [code]true[/code], a sorszámok megjelennek a bal oldali sávban."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [member text_editor/appearance/lines/word_wrap] is set to [code]1[/code], sets text wrapping mode. To see how each mode behaves, see [enum TextServer.AutowrapMode]."
+msgstr "Ha a [member text_editor/appearance/lines/word_wrap] értéke [code]1[/code], ez a beállítás adja meg a tördelési módot. Az egyes módok működését a [enum TextServer.AutowrapMode] írja le."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays the folding arrows next to indented code sections and allows code folding. If [code]false[/code], hides the folding arrows next to indented code sections and disallows code folding."
+msgstr "Ha az értéke [code]true[/code], a behúzott kódrészletek mellett összecsukó nyilak jelennek meg, és a kód összecsukható. Ha az értéke [code]false[/code], a nyilak eltűnnek, és az összecsukás nem használható."
+
+#: doc/classes/EditorSettings.xml
+msgid "The width of the minimap in the script editor (in pixels)."
+msgstr "A szkriptszerkesztő kistérképének szélessége képpontban."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], draws an overview of the script near the scroll bar. The minimap can be left-clicked to scroll directly to a location in an \"absolute\" manner."
+msgstr "Ha az értéke [code]true[/code], a görgetősáv mellett megjelenik a szkript áttekintő képe. A kistérképre bal egérgombbal kattintva közvetlenül a szkript adott részéhez ugorhatsz."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], draws space characters as centered points."
+msgstr "Ha az értéke [code]true[/code], a szóközök középre helyezett pontként jelennek meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], draws tab characters as chevrons."
+msgstr "Ha az értéke [code]true[/code], a tabulátorok nyílhegyként jelennek meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "The space to add between lines (in pixels). Greater line spacing can help improve readability at the cost of displaying fewer lines on screen. Negative values allow for even more compact text, but may look broken with certain fonts."
+msgstr "A sorok közé beszúrt térköz képpontban. A nagyobb térköz javíthatja az olvashatóságot, de kevesebb sor fér el a képernyőn. Negatív értékkel tömörebb lesz a szöveg, viszont egyes betűkészleteknél hibás lehet a megjelenítés."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], documentation tooltips will appear when hovering over a symbol."
+msgstr "Ha az értéke [code]true[/code], a mutatót egy szimbólum fölé helyezve megjelenik az ahhoz tartozó súgóbuborék."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], tool scripts will be automatically soft-reloaded after they are saved."
+msgstr "Ha az értéke [code]true[/code], mentés után a szerkesztő automatikusan, a futás közbeni állapotot megőrizve tölti újra az eszközszkripteket."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], automatically reloads scripts and text-based shaders in the editor when they have been modified and saved by external editors or tools and the editor regains focus. External changes can be discarded by using the Undo function after they've been loaded in the editor.\nIf [code]false[/code], a file conflict dialog will always be displayed when the editor regains focus. This dialog allows you to choose whether to keep local changes or discard them.\n[b]Note:[/b] Even when this setting is [code]true[/code], a file conflict dialog is still displayed in certain situations. For instance, it will display when the script editor has unsaved changes that the external editor did not account for."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő ismét aktívvá válásakor automatikusan újratölti a külső szerkesztőkkel vagy eszközökkel módosított és elmentett szkripteket és szöveges shadereket. A betöltött külső módosítások a Visszavonás művelettel elvethetők.\nHa az értéke [code]false[/code], a szerkesztő ismét aktívvá válásakor mindig párbeszédablak jelzi az ütközést. Itt dönthetsz a helyi változtatások megtartásáról vagy elvetéséről.\n[b]Megjegyzés:[/b] Bizonyos helyzetekben [code]true[/code] értéknél is megjelenik a párbeszédablak. Ilyen például, ha a szkriptszerkesztőben olyan mentetlen módosítások vannak, amelyek a külső szerkesztőben elmentett változatból hiányoznak."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], converts indentation to match the script editor's indentation settings when saving a script. See also [member text_editor/behavior/indent/type]."
+msgstr "Ha az értéke [code]true[/code], a szkript mentésekor a szerkesztő a szkriptszerkesztő beállításaihoz igazítja a behúzásokat. Lásd még: [member text_editor/behavior/indent/type]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], when dropping a [Resource] file to script editor while [kbd]Ctrl[/kbd] is held, the resource will be preloaded with a UID. If [code]false[/code], the resource will be preloaded with a path.\nWhen you hold [kbd]Ctrl+Shift[/kbd], the behavior is reversed."
+msgstr "Ha az értéke [code]true[/code], a [kbd]Ctrl[/kbd] nyomva tartásával a szkriptszerkesztőbe húzott [Resource] fájlt a szerkesztő UID alapján tölti előre. Ha az értéke [code]false[/code], útvonal alapján tölti előre.\nA [kbd]Ctrl+Shift[/kbd] nyomva tartásakor a viselkedés megfordul."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], reopens scripts that were opened in the last session when the editor is reopened on a given project."
+msgstr "Ha az értéke [code]true[/code], a projekt újbóli megnyitásakor a szerkesztő visszaállítja a projekt előző munkamenetében megnyitott szkripteket."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], trims all empty newlines after the final newline when saving a script. Final newlines refer to the empty newlines found at the end of files. Since these serve no practical purpose, they can and should be removed to make version control diffs less noisy."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő a szkript mentésekor eltávolítja a fájl végéről a felesleges üres sorokat, és megtartja az utolsó sort lezáró sortörést. Az üres sorok eltávolításával áttekinthetőbbek a verziókezelőben megjelenő különbségek."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], trims trailing whitespace when saving a script. Trailing whitespace refers to tab and space characters placed at the end of lines. Since these serve no practical purpose, they can and should be removed to make version control diffs less noisy."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő mentéskor eltávolítja a szkript sorainak végéről a felesleges szóközöket és tabulátorokat. Ezek eltávolításával áttekinthetőbbek a verziókezelőben megjelenő különbségek."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], automatically indents code when pressing the [kbd]Enter[/kbd] key based on blocks above the new line."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő az [kbd]Enter[/kbd] lenyomásakor az új sor fölötti kódblokkok alapján automatikusan beállítja a behúzást."
+
+#: doc/classes/EditorSettings.xml
+msgid "When using tab indentation, determines the length of each tab. When using space indentation, determines how many spaces are inserted when pressing [kbd]Tab[/kbd] and when automatic indentation is performed."
+msgstr "Tabulátoros behúzásnál egy tabulátor szélességét adja meg. Szóközös behúzásnál azt határozza meg, hány szóköz kerüljön a sorba a [kbd]Tab[/kbd] lenyomásakor vagy automatikus behúzáskor."
+
+#: doc/classes/EditorSettings.xml
+msgid "The indentation style to use (tabs or spaces).\n[b]Note:[/b] The [url=$DOCS_URL/tutorials/scripting/gdscript/gdscript_styleguide.html]GDScript style guide[/url] recommends using tabs for indentation. It is advised to change this setting only if you need to work on a project that currently uses spaces for indentation."
+msgstr "A behúzás módja (tabulátor vagy szóköz).\n[b]Megjegyzés:[/b] A [url=$DOCS_URL/tutorials/scripting/gdscript/gdscript_styleguide.html]GDScript stílusútmutatója[/url] a tabulátoros behúzást javasolja. Ezt a beállítást csak akkor érdemes módosítani, ha olyan projekten dolgozol, amely már szóközöket használ."
+
+#: doc/classes/EditorSettings.xml
+msgid "The characters to consider as word delimiters if [member text_editor/behavior/navigation/use_custom_word_separators] is [code]true[/code]. This is in addition to default characters if [member text_editor/behavior/navigation/use_default_word_separators] is [code]true[/code]. The characters should be defined without separation, for example [code]_♥=[/code]."
+msgstr "A szóhatárnak számító karakterek, ha a [member text_editor/behavior/navigation/use_custom_word_separators] értéke [code]true[/code]. Az alapértelmezett karakterek mellett is érvényesek, ha a [member text_editor/behavior/navigation/use_default_word_separators] értéke [code]true[/code]. A karaktereket elválasztás nélkül add meg, például így: [code]_♥=[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], allows drag-and-dropping text in the script editor to move text. Disable this if you find yourself accidentally drag-and-dropping text in the script editor."
+msgstr "Ha az értéke [code]true[/code], a kijelölt szöveg húzással áthelyezhető. Kapcsold ki, ha gyakran előfordul, hogy véletlenül elmozdítod a kijelölést."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the caret will be moved when right-clicking somewhere in the script editor (like when left-clicking or middle-clicking). If [code]false[/code], the caret will only be moved when left-clicking or middle-clicking somewhere."
+msgstr "Ha az értéke [code]true[/code], a jobb egérgombbal kattintva is áthelyezed a szövegkurzort, a bal és a középső gombhoz hasonlóan. Ha az értéke [code]false[/code], csak a bal vagy a középső gomb helyezi át a szövegkurzort."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], opens the script editor when connecting a signal to an existing script method from the Signals dock."
+msgstr "Ha az értéke [code]true[/code], megnyílik a szkriptszerkesztő, amikor a Jelzések dokkban egy jelzést már létező szkriptmetódushoz csatlakoztatsz."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], allows scrolling past the end of the file."
+msgstr "Ha az értéke [code]true[/code], a szerkesztőben a fájl vége utánra is görgethetsz."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], prevents automatically switching between the Script and 2D/3D screens when selecting a node in the Scene tree dock."
+msgstr "Ha az értéke [code]true[/code], a Jelenetfa dokkban egy csomópont kijelölésekor a szerkesztő nem vált át automatikusan a Szkript nézet és a 2D vagy 3D nézet között."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], uses the characters in [member text_editor/behavior/navigation/custom_word_separators] as word separators for word navigation and operations. This is in addition to the default characters if [member text_editor/behavior/navigation/use_default_word_separators] is also enabled. Word navigation and operations include double-clicking on a word or holding [kbd]Ctrl[/kbd] ([kbd]Cmd[/kbd] on macOS) while pressing [kbd]left[/kbd], [kbd]right[/kbd], [kbd]backspace[/kbd], or [kbd]delete[/kbd]."
+msgstr "Ha az értéke [code]true[/code], a [member text_editor/behavior/navigation/custom_word_separators] karakterei jelölik a szóhatárokat a szavankénti navigációhoz és szerkesztéshez. Ha a [member text_editor/behavior/navigation/use_default_word_separators] is aktív, az egyéni karakterek az alapértelmezettekhez adódnak hozzá. Ilyen művelet a dupla kattintás egy szóra, valamint a [kbd]Ctrl[/kbd] (macOS alatt [kbd]Cmd[/kbd]) nyomva tartása a [kbd]left[/kbd], [kbd]right[/kbd], [kbd]backspace[/kbd] vagy [kbd]delete[/kbd] billentyű használatakor."
+
+#: doc/classes/EditorSettings.xml
+msgid "The speed of scrolling in lines per second when [member text_editor/behavior/navigation/smooth_scrolling] is [code]true[/code]. Higher values make the script scroll by faster when using the mouse wheel.\n[b]Note:[/b] You can hold down [kbd]Alt[/kbd] while using the mouse wheel to temporarily scroll 5 times faster."
+msgstr "A görgetés sebessége másodpercenkénti sorban, ha a [member text_editor/behavior/navigation/smooth_scrolling] értéke [code]true[/code]. Nagyobb értéknél az egérgörgő gyorsabban görgeti a szkriptet.\n[b]Megjegyzés:[/b] Az [kbd]Alt[/kbd] nyomva tartásával az egérgörgő átmenetileg ötször gyorsabban görget."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], uses [NodePath] instead of [String] when appropriate for code autocompletion or for drag and dropping object properties into the script editor."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő a kódkiegészítéskor, illetve az objektumtulajdonságok szkriptbe húzásakor adott esetben [NodePath] értéket használ [String] helyett."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], uses [StringName] instead of [String] when appropriate for code autocompletion."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő a kódkiegészítéskor adott esetben [StringName] értéket használ [String] helyett."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], automatically adds [url=$DOCS_URL/tutorials/scripting/gdscript/static_typing.html]GDScript static typing[/url] (such as [code]-> void[/code] and [code]: int[/code]) in many situations where it's possible to, including when:\n- Accepting a suggestion from code autocompletion;\n- Creating a new script from a template;\n- Connecting signals from the Signals dock;\n- Creating variables prefixed with [annotation @GDScript.@onready], by dropping nodes from the Scene dock into the script editor while holding [kbd]Ctrl[/kbd]."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő számos helyzetben automatikusan beszúrja a [url=$DOCS_URL/tutorials/scripting/gdscript/static_typing.html]GDScript statikus típusjelöléseit[/url], például a [code]-> void[/code] vagy [code]: int[/code] jelölést. Ilyen helyzet például:\n- Egy kódkiegészítési javaslat elfogadása.\n- Új szkript létrehozása sablonból.\n- Jelzések csatlakoztatása a Jelzések dokkból.\n- [annotation @GDScript.@onready] előtagú változó létrehozása egy csomópont Jelenet dokkból a szkriptszerkesztőbe húzásával, a [kbd]Ctrl[/kbd] nyomva tartása mellett."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], automatically inserts the matching closing brace when the opening brace is inserted by typing or autocompletion. Also automatically removes the closing brace when pressing [kbd]Backspace[/kbd] on the opening brace. This includes brackets ([code]()[/code], [code][][/code], [code]{}[/code]), string quotation marks ([code]''[/code], [code]\"\"[/code]), and comments ([code]/**/[/code]) if the language supports it."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő automatikusan beszúrja a záró jelet, amikor begépeled a nyitó jelet, vagy a kódkiegészítés beszúrja azt. A nyitó jelnél a [kbd]Backspace[/kbd] megnyomásával a záró jel is törlődik. Ez vonatkozik a zárójelekre ([code]()[/code], [code][][/code], [code]{}[/code]), a szövegek idézőjeleire ([code]''[/code], [code]\"\"[/code]) és a megjegyzések határolóira ([code]/**/[/code]), amennyiben a nyelv támogatja őket."
+
+#: doc/classes/EditorSettings.xml
+msgid "The delay in seconds after which autocompletion suggestions should be displayed when the user stops typing."
+msgstr "A várakozási idő másodpercben a gépelés befejezése és a kódkiegészítési javaslatok megjelenése között."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], code completion will be triggered automatically after [member text_editor/completion/code_complete_delay]. Even if [code]false[/code], code completion can be triggered manually with the [code]ui_text_completion_query[/code] action (by default [kbd]Ctrl + Space[/kbd] or [kbd]Cmd + Space[/kbd] on macOS)."
+msgstr "Ha az értéke [code]true[/code], a kódkiegészítés a [member text_editor/completion/code_complete_delay] elteltével automatikusan elindul. [code]false[/code] értéknél is elindítható kézzel a [code]ui_text_completion_query[/code] művelettel (alapértelmezés szerint [kbd]Ctrl + Space[/kbd], macOS alatt [kbd]Cmd + Space[/kbd])."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code] enables the coloring for some items in the autocompletion suggestions, like vector components."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő színezéssel emeli ki a kódkiegészítési javaslatok egyes elemeit, például a vektorok komponenseit."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], provides autocompletion suggestions for file paths in methods such as [code]load()[/code] and [code]preload()[/code]."
+msgstr "Ha az értéke [code]true[/code], a kódkiegészítés fájlútvonalakat is ajánl az olyan metódusoknál, mint a [code]load()[/code] és a [code]preload()[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The delay in seconds after which the script editor should check for errors when the user stops typing."
+msgstr "A várakozási idő másodpercben a gépelés befejezése és a szkript következő hibaellenőrzése között."
+
+#: doc/classes/EditorSettings.xml
+msgid "The delay used instead of [member text_editor/completion/idle_parse_delay], when the parser has found errors. A lower value should feel more responsive while fixing code, but may cause notable stuttering and increase CPU usage."
+msgstr "A [member text_editor/completion/idle_parse_delay] helyett használt várakozási idő, ha az elemző hibát talált. Kisebb értéknél a hiba javítására gyorsabban reagál a szerkesztő, de ez észrevehető akadozást és nagyobb processzorterhelést okozhat."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the code completion tooltip will appear below the current line unless there is no space on screen below the current line. If [code]false[/code], the code completion tooltip will appear above the current line."
+msgstr "Ha az értéke [code]true[/code], a függvényhíváshoz tartozó súgóbuborék az aktuális sor alatt jelenik meg, amennyiben van ott hely. Ha az értéke [code]false[/code], a súgóbuborék az aktuális sor fölött jelenik meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], performs string autocompletion with single quotes. If [code]false[/code], performs string autocompletion with double quotes (which matches the [url=$DOCS_URL/tutorials/scripting/gdscript/gdscript_styleguide.html]GDScript style guide[/url])."
+msgstr "Ha az értéke [code]true[/code], a kódkiegészítés egyszeres idézőjelek közé teszi a szövegértékeket. Ha az értéke [code]false[/code], dupla idézőjelet használ, ahogy a [url=$DOCS_URL/tutorials/scripting/gdscript/gdscript_styleguide.html]GDScript stílusútmutatója[/url] javasolja."
+
+#: doc/classes/EditorSettings.xml
+msgid "The command-line arguments to pass to the external text editor that is run when [member text_editor/external/use_external_editor] is [code]true[/code]. See also [member text_editor/external/exec_path]."
+msgstr "A külső szövegszerkesztőnek átadott parancssori argumentumok, ha a [member text_editor/external/use_external_editor] értéke [code]true[/code]. Lásd még: [member text_editor/external/exec_path]."
+
+#: doc/classes/EditorSettings.xml
+msgid "The path to the text editor executable used to edit text files if [member text_editor/external/use_external_editor] is [code]true[/code]."
+msgstr "A szövegfájlok megnyitásához használt szerkesztő futtatható fájljának útvonala, ha a [member text_editor/external/use_external_editor] értéke [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], uses an external editor instead of the built-in Script Editor. See also [member text_editor/external/exec_path] and [member text_editor/external/exec_flags]."
+msgstr "Ha az értéke [code]true[/code], a beépített szkriptszerkesztő helyett külső szerkesztőt használ. Lásd még: [member text_editor/external/exec_path] és [member text_editor/external/exec_flags]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Controls which multi-line code blocks should be displayed in the editor help. This setting does not affect single-line code literals in the editor help."
+msgstr "Meghatározza, mely többsoros kódblokkok jelenjenek meg a szerkesztő súgójában. Az egysoros kódrészletekre ez a beállítás nem hat."
+
+#: doc/classes/EditorSettings.xml
+msgid "The font size to use for the editor help (built-in class reference)."
+msgstr "A szerkesztő beépített osztályreferenciájának betűmérete."
+
+#: doc/classes/EditorSettings.xml
+msgid "The font size to use for code samples in the editor help (built-in class reference)."
+msgstr "A szerkesztő beépített osztályreferenciájában szereplő kódpéldák betűmérete."
+
+#: doc/classes/EditorSettings.xml
+msgid "The font size to use for headings in the editor help (built-in class reference)."
+msgstr "A szerkesztő beépített osztályreferenciájában szereplő címsorok betűmérete."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays a table of contents at the left of the editor help (at the location where the members overview would appear when editing a script)."
+msgstr "Ha az értéke [code]true[/code], a súgó bal oldalán tartalomjegyzék jelenik meg azon a helyen, ahol szkriptszerkesztéskor a tagok áttekintése látható."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], class reference pages are grouped together at the bottom of the Script Editor's script list."
+msgstr "Ha az értéke [code]true[/code], az osztályreferencia lapjai a szkriptszerkesztő szkriptlistájának alján, egy csoportban jelennek meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the scripts that are used by the current scene are highlighted in the Script Editor's script list."
+msgstr "Ha az értéke [code]true[/code], a szkriptszerkesztő listájában kiemelve jelennek meg az aktuális jelenet által használt szkriptek."
+
+#: doc/classes/EditorSettings.xml
+msgid "Specifies how script paths should be displayed in Script Editor's script list. If using the \"Name\" option and some scripts share the same file name, more parts of their paths are revealed to avoid conflicts."
+msgstr "A szkriptek útvonalának megjelenítési módja a szkriptszerkesztő listájában. Ha a „Név” módot használod, és több szkript fájlneve megegyezik, a szerkesztő az útvonalukból is megjelenít annyit, hogy megkülönböztethetők legyenek."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], the names of recently opened scripts in the Script Editor are highlighted with the accent color, with its intensity based on how recently they were opened."
+msgstr "Ha az értéke [code]true[/code], a szkriptszerkesztő az utoljára megnyitott szkriptek nevét kiemelőszínnel jeleníti meg. A szín erőssége attól függ, milyen régen nyitottad meg őket."
+
+#: doc/classes/EditorSettings.xml
+msgid "How many script names can be highlighted at most, if [member text_editor/script_list/script_temperature_enabled] is [code]true[/code]. Scripts older than this value use the default font color."
+msgstr "A kiemelhető szkriptnevek legnagyobb száma, ha a [member text_editor/script_list/script_temperature_enabled] értéke [code]true[/code]. Az ezen felüli, régebben megnyitott szkriptek az alapértelmezett betűszínnel jelennek meg."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], displays an overview of the current script's member functions at the left of the script editor. See also [member text_editor/script_list/sort_members_outline_alphabetically]."
+msgstr "Ha az értéke [code]true[/code], a szkriptszerkesztő bal oldalán áttekintés jelenik meg az aktuális szkript tagfüggvényeiről. Lásd még: [member text_editor/script_list/sort_members_outline_alphabetically]."
+
+#: doc/classes/EditorSettings.xml
+msgid "If [code]true[/code], sorts the members outline (located at the left of the script editor) using alphabetical order. If [code]false[/code], sorts the members outline depending on the order in which members are found in the script.\n[b]Note:[/b] Only effective if [member text_editor/script_list/show_members_overview] is [code]true[/code]."
+msgstr "Ha az értéke [code]true[/code], a szkriptszerkesztő bal oldalán a tagok ábécérendben jelennek meg. Ha az értéke [code]false[/code], a sorrend megegyezik a tagok szkriptbeli sorrendjével.\n[b]Megjegyzés:[/b] A beállítás csak akkor hatásos, ha a [member text_editor/script_list/show_members_overview] értéke [code]true[/code]."
+
+#: doc/classes/EditorSettings.xml
+msgid "Specifies sorting used for Script Editor's open script list."
+msgstr "A megnyitott szkriptek rendezési sorrendje a szkriptszerkesztő listájában."
