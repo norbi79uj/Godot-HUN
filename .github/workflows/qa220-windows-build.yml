@@ -9,6 +9,9 @@ jobs:
   build:
     runs-on: windows-2022
     timeout-minutes: 180
+    env:
+      PYTHONUTF8: '1'
+      PYTHONIOENCODING: utf-8
     steps:
       - name: Magyaritas rogzitett commitja
         uses: actions/checkout@v4
