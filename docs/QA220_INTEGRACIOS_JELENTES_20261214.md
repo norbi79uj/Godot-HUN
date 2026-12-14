@@ -53,7 +53,7 @@ SHA-256 értékek:
 - [QA220 Actions #49291210940](https://github.com/norbi79uj/Godot-HUN/actions/runs/49291210940): success. A pontos helyi commit átvétele, az összes felsorolt katalógusteszt és a két ág közzététele sikeres.
 - [#220 saját Actions #49291298054](https://github.com/norbi79uj/Godot-HUN/actions/runs/49291298054): action_required, nincs végrehajtott job. A PR saját futását jóvá kell hagyni; a külön QA-futás ténylegesen sikeres.
 - Kiinduló main...#220: 0 elmaradó, 238 előnyben lévő commit. Javítás után: 0 elmaradó, 239 előnyben lévő commit.
-- A main őse az integrációs ágnak; a git merge-tree --write-tree vizsgálat konfliktusmentes, eredményfája 14bb73fa5d49df7ac8653c2856f7b8bf6c4b9b99, azonos a javítócommit fájafájával. A Git-integráció technikailag alkalmas gyors előrelépésre. A főág tényleges egyesítése nem történt meg.
+- A main őse az integrációs ágnak; a git merge-tree --write-tree vizsgálat konfliktusmentes, eredményfája 14bb73fa5d49df7ac8653c2856f7b8bf6c4b9b99, azonos a javítócommit Git-fájával. A Git-integráció technikailag alkalmas gyors előrelépésre. A főág tényleges egyesítése nem történt meg.
 
 ## Godot futtatási vizsgálat – új, korábban fennálló hiba
 
