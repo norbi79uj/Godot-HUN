@@ -46,7 +46,7 @@ jobs:
           (cd hun/forditas && python ellenorzes.py --require-msgfmt)
           mkdir -p godot/doc/translations
           cp "$po" godot/doc/translations/hu.po
-          cmp "$po" godot/doc/translations/hu.po
+          python -c 'from pathlib import Path; import sys; a,b=map(Path,sys.argv[1:]); assert a.read_bytes()==b.read_bytes(), "PO copy mismatch"; print("PO copy byte-identical")' "$po" godot/doc/translations/hu.po
           sha256sum "$po" godot/doc/translations/hu.po
       - name: Windows x86_64 editor osszeepitese
         shell: msys2 {0}
