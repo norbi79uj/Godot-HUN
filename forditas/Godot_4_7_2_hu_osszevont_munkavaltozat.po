@@ -77185,7 +77185,7 @@ msgstr "A szerkesztőfogantyúk méretének szorzója. Nagyobb méretnél érint
 
 #: doc/classes/EditorSettings.xml
 msgid "A touch-friendly panel that provides easy access to common actions such as save, delete, undo, and redo without requiring a keyboard.\n[b]Note:[/b] Only available in the Android and XR editor."
-msgstr "Érintőképernyőre tervezett panel, amely billentyűzet nélkül is gyors hozzáférést ad a gyakori műveletekhez, például a mentéshez, törléshez, visszavonáshoz és ismétléshez.\n[b]Megjegyzés:[/b] Csak az androidos és az XR-szerkesztőben érhető el."
+msgstr "Érintőképernyőre tervezett panel, amely billentyűzet nélkül is gyors hozzáférést ad a gyakori műveletekhez, például a mentéshez, törléshez, visszavonáshoz és a visszavont művelet újbóli végrehajtásához.\n[b]Megjegyzés:[/b] Csak az androidos és az XR-szerkesztőben érhető el."
 
 #: doc/classes/EditorSettings.xml
 msgid "Specifies how the engine should check for updates.\n- [b]Disable Update Checks[/b] will block the engine from checking updates (see also [member network/connection/network_mode]).\n- [b]Auto[/b] (default) will check for newest stable or unstable version, depending on which version are you currently using. Switch to another option if you want to lock in.\n- [b]Check Newest Preview[/b] will check for the newest available development snapshot.\n- [b]Check Newest Stable[/b] will check for the newest available stable version.\n- [b]Check Newest Patch[/b] will check for the latest available stable version, but only within the same minor version. E.g. if your version is [code]4.3.stable[/code], you will be notified about [code]4.3.1.stable[/code], but not [code]4.4.stable[/code].\nAll update modes will ignore builds with different major versions (e.g. Godot 4 -> Godot 5)."
@@ -77285,7 +77285,7 @@ msgstr "Felülírja a játék beágyazási beállítását minden ezután megnyi
 
 #: doc/classes/EditorSettings.xml
 msgid "The window mode to use to display the project when starting the project from the editor.\n[b]Note:[/b] Game embedding is not available for [b]\"Force Maximized\"[/b] or [b]\"Force Fullscreen\"[/b]."
-msgstr "Az ablakmód, amelyben a projekt a szerkesztőből indítva megjelenik.\n[b]Megjegyzés:[/b] A játék nem ágyazható be [b]„Mindig teljes méretű”[/b] vagy [b]„Mindig teljes képernyős”[/b] módban."
+msgstr "Az ablakmód, amelyben a projekt a szerkesztőből indítva megjelenik.\n[b]Megjegyzés:[/b] A játék nem ágyazható be [b]„Kényszerített maximalizálás”[/b] vagy [b]„Mindig teljes képernyős”[/b] módban."
 
 #: doc/classes/EditorSettings.xml
 msgid "The custom position to use when starting the project from the editor (in pixels from the top-left corner). Only effective if [member run/window_placement/rect] is set to [b]Custom Position[/b]."
@@ -77317,7 +77317,7 @@ msgstr "A szövegkurzor alakja a szkriptszerkesztőben. A [b]Vonal[/b] függőle
 
 #: doc/classes/EditorSettings.xml
 msgid "If [code]true[/code], shows an info label listing available drop options when dragging an object into the script text editor."
-msgstr "Ha az értéke [code]true[/code], amikor egy objektumot a szkriptszerkesztő fölé húzol, egy tájékoztató felirat felsorolja az elérhető elengedési lehetőségeket."
+msgstr "Ha az értéke [code]true[/code], amikor egy objektumot a szkriptszerkesztő fölé húzol, egy tájékoztató felirat felsorolja a behúzáskor elérhető műveleteket."
 
 #: doc/classes/EditorSettings.xml
 msgid "If [code]true[/code], displays a colored button before any [Color] constructor in the script editor. Clicking on them allows the color to be modified through a color picker."
@@ -77453,7 +77453,7 @@ msgstr "Ha az értéke [code]true[/code], a [member text_editor/behavior/navigat
 
 #: doc/classes/EditorSettings.xml
 msgid "The speed of scrolling in lines per second when [member text_editor/behavior/navigation/smooth_scrolling] is [code]true[/code]. Higher values make the script scroll by faster when using the mouse wheel.\n[b]Note:[/b] You can hold down [kbd]Alt[/kbd] while using the mouse wheel to temporarily scroll 5 times faster."
-msgstr "A görgetés sebessége másodpercenkénti sorban, ha a [member text_editor/behavior/navigation/smooth_scrolling] értéke [code]true[/code]. Nagyobb értéknél az egérgörgő gyorsabban görgeti a szkriptet.\n[b]Megjegyzés:[/b] Az [kbd]Alt[/kbd] nyomva tartásával az egérgörgő átmenetileg ötször gyorsabban görget."
+msgstr "A görgetés sebessége másodpercenkénti sorokban mérve, ha a [member text_editor/behavior/navigation/smooth_scrolling] értéke [code]true[/code]. Nagyobb értéknél az egérgörgő gyorsabban görgeti a szkriptet.\n[b]Megjegyzés:[/b] Az [kbd]Alt[/kbd] nyomva tartásával az egérgörgő átmenetileg ötször gyorsabban görget."
 
 #: doc/classes/EditorSettings.xml
 msgid "If [code]true[/code], uses [NodePath] instead of [String] when appropriate for code autocompletion or for drag and dropping object properties into the script editor."
@@ -77469,7 +77469,7 @@ msgstr "Ha az értéke [code]true[/code], a szerkesztő számos helyzetben autom
 
 #: doc/classes/EditorSettings.xml
 msgid "If [code]true[/code], automatically inserts the matching closing brace when the opening brace is inserted by typing or autocompletion. Also automatically removes the closing brace when pressing [kbd]Backspace[/kbd] on the opening brace. This includes brackets ([code]()[/code], [code][][/code], [code]{}[/code]), string quotation marks ([code]''[/code], [code]\"\"[/code]), and comments ([code]/**/[/code]) if the language supports it."
-msgstr "Ha az értéke [code]true[/code], a szerkesztő automatikusan beszúrja a záró jelet, amikor begépeled a nyitó jelet, vagy a kódkiegészítés beszúrja azt. A nyitó jelnél a [kbd]Backspace[/kbd] megnyomásával a záró jel is törlődik. Ez vonatkozik a zárójelekre ([code]()[/code], [code][][/code], [code]{}[/code]), a szövegek idézőjeleire ([code]''[/code], [code]\"\"[/code]) és a megjegyzések határolóira ([code]/**/[/code]), amennyiben a nyelv támogatja őket."
+msgstr "Ha az értéke [code]true[/code], a szerkesztő automatikusan beszúrja a zárójelet, amikor begépeled a nyitójelet, vagy a kódkiegészítés beszúrja azt. A nyitójelnél a [kbd]Backspace[/kbd] megnyomásával a zárójel is törlődik. Ez vonatkozik a zárójelekre ([code]()[/code], [code][][/code], [code]{}[/code]), a szövegek idézőjeleire ([code]''[/code], [code]\"\"[/code]) és a megjegyzések határolóira ([code]/**/[/code]), amennyiben a nyelv támogatja őket."
 
 #: doc/classes/EditorSettings.xml
 msgid "The delay in seconds after which autocompletion suggestions should be displayed when the user stops typing."
